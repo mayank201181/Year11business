@@ -944,7 +944,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "financial-rewards",
           question:
-            "A PLC regional sales director earns:\n- Basic annual salary: **£65,000**\n- Performance-Related Pay (PRP) bonus: **15% of basic salary** if regional profit beats budget\n- Share-option dividend cash payout: **£2,250**\n\nHer region beats budget this year. Calculate her **total annual remuneration** in £.",
+            "A PLC regional sales director earns:\n- Basic annual salary: **£65,000**\n- Performance-Related Pay (PRP) bonus: **15% of basic salary** if regional profit beats budget\n- Dividend cash payout on her employee shares: **£2,250**\n\nHer region beats budget this year. Calculate her **total annual remuneration** in £.",
           answer: { type: "number", value: 77000, display: "£77,000" },
           traps: [
             {

@@ -950,7 +950,7 @@ export const practice: TopicPractice = {
             "Look for a transaction that converts a **Non-Current** item into a **Current Asset (cash)**.",
           ],
           explanation:
-            "Selling an unused **Non-Current Asset** (warehouse) brings **£1.2m cash into Current Assets** without adding any Current Liability, increasing Working Capital by £1.2m. All other options change CA and CL equally (net zero).",
+            "Selling an unused **Non-Current Asset** (warehouse) brings **£1.2m cash into Current Assets** without adding any Current Liability, increasing Working Capital by £1.2m. None of the other options changes Working Capital: each either moves CA and CL by the same amount or swaps one Current Asset for another.",
         },
         {
           id: "accounts-ratios-p2-q12",

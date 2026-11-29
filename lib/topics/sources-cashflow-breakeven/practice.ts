@@ -660,7 +660,7 @@ export const practice: TopicPractice = {
           guideRef: "internal-external-finance",
           marks: 9,
           question:
-            "**Case Study (Paper 1 — 9 staff):** *SolarWash*, a 2-year-old **private limited company (Ltd)** cleaning commercial solar farms with drones, has won a major contract and needs **£48,000** for two specialist thermal-imaging drones (expected asset life: 4 years). Bank interest rates are currently high at 7.5%, and the two founders own 50% of the shares each. They are choosing between:\n- **Option 1**: Taking out a **4-year Bank Loan** for £48,000\n- **Option 2**: Bringing in a **Venture Capitalist (Business Angel)** offering £48,000 in exchange for **30% of SolarWash Ltd's shares**\n\n**Justify** which option *SolarWash Ltd* should choose. *(9 marks — use AJIM)*",
+            "**Case Study (Paper 1 — 9 staff):** *SolarWash*, a 2-year-old **private limited company (Ltd)** cleaning commercial solar farms with drones, has won a major contract and needs **£48,000** for two specialist thermal-imaging drones (expected asset life: 4 years). Bank interest rates are currently high at 7.5%, and the two founders own 50% of the shares each. They are choosing between:\n- **Option 1**: Taking out a **4-year Bank Loan** for £48,000\n- **Option 2**: Bringing in a **Business Angel investor** offering £48,000 in exchange for **30% of SolarWash Ltd's shares**\n\n**Justify** which option *SolarWash Ltd* should choose. *(9 marks — use AJIM)*",
           modelAnswer:
             "SolarWash Ltd should choose Option 1 (the 4-year bank loan). Because SolarWash has already secured a confirmed commercial solar-farm contract, predictable client revenues can comfortably service fixed monthly loan instalments over the drones' exact 4-year working life. Crucially, once the loan is repaid after 4 years, the two founders retain 100% equity ownership and keep all future solar-cleaning profits rather than surrendering 30% of dividends forever.\n\nConversely, while Option 2's angel investor charges zero interest and brings sector contacts — easing cash outflows while interest rates sit at 7.5% — giving away 30% share capital permanently dilutes each founder from 50% down to 35% and lets an outsider block or steer board decisions. Admittedly, high 7.5% loan interest raises fixed finance costs and requires drone collateral if the young 2-year-old Ltd lacks credit history. Nevertheless, because a signed contract underpins cash inflows, paying 4 years of temporary interest is a far smaller price than losing nearly a third of a fast-growing drone company permanently.",
           markScheme: [
@@ -1120,7 +1120,7 @@ export const practice: TopicPractice = {
           question:
             "**Case Study (Paper 2 — 3,100 staff):** *GreenVolt Motors PLC* manufactures electric delivery vans. To build a **£150 million** automated gigafactory, the CFO must choose between:\n- **Method A**: Raising £150m via a **10-year Corporate Bank Loan** (current interest rate: 6.5% p.a.; *GreenVolt*'s existing debt gearing is already high at 58%)\n- **Method B**: Raising £150m by **issuing new Ordinary Shares** on the London Stock Exchange\n\n**Evaluate** which method *GreenVolt Motors PLC* should use to finance the £150m gigafactory. *(12 marks — Edexcel 4BS1 Evaluate, use AJIM)*",
           modelAnswer:
-            "Borrowing £150m via a 10-year bank loan (Method A) avoids issuing extra shares, protecting existing institutional shareholders and founders from voting dilution and keeping 100% of future electric-van profits once the gigafactory loan is repaid. However, with interest rates at 6.5% (adding £9.75m annual interest) and GreenVolt's gearing already stretched at 58%, piling on £150m of mandatory debt repayments dramatically raises Fixed Costs and break-even van output during the 2-year construction phase before a single van rolls off the line — risking cash-flow insolvency if EV subsidies dip.\n\nConversely, issuing £150m of new PLC share capital on the London Stock Exchange (Method B) provides permanent long-term capital matched to a 25-year gigafactory asset with zero mandatory interest outflows and zero repayment deadline, lowering financial risk and strengthening GreenVolt's balance sheet. On the other hand, floating £150m of new equity incurs millionaire underwriting fees, dilutes existing ownership stakes (exposing GreenVolt to potential hostile takeover bids if its share price dips), and creates shareholder expectations of higher future dividends.\n\nOverall, GreenVolt Motors PLC should choose Method B (new ordinary share capital). When gearing already sits at 58% amid 6.5% interest rates, financial survival during a multi-year factory build outweighs ownership dilution: equity protects cash liquidity while the gigafactory ramps up, whereas an extra £150m loan could push break-even and interest cover past safe limits.",
+            "Borrowing £150m via a 10-year bank loan (Method A) avoids issuing extra shares, protecting existing institutional shareholders and founders from voting dilution and keeping 100% of future electric-van profits once the gigafactory loan is repaid. However, with interest rates at 6.5% (adding £9.75m annual interest) and GreenVolt's gearing already stretched at 58%, piling on £150m of extra debt dramatically raises fixed interest costs and break-even van output during the multi-year construction phase before a single van rolls off the line — risking cash-flow insolvency if EV subsidies dip.\n\nConversely, issuing £150m of new PLC share capital on the London Stock Exchange (Method B) provides permanent long-term capital matched to a long-life gigafactory asset with zero mandatory interest outflows and zero repayment deadline, lowering financial risk and strengthening GreenVolt's balance sheet. On the other hand, floating £150m of new equity incurs multi-million-pound underwriting fees, dilutes existing ownership stakes (exposing GreenVolt to potential hostile takeover bids if its share price dips), and creates shareholder expectations of higher future dividends.\n\nOverall, GreenVolt Motors PLC should choose Method B (new ordinary share capital). When gearing already sits at 58% amid 6.5% interest rates, financial survival during a multi-year factory build outweighs ownership dilution: equity protects cash liquidity while the gigafactory ramps up, whereas an extra £150m loan could push break-even and interest cover past safe limits.",
           markScheme: [
             {
               point: "AO2 (1m): Applies Method A to £150m gigafactory / electric-van profits.",
@@ -1156,11 +1156,11 @@ export const practice: TopicPractice = {
             },
             {
               point: "AO4 (1m): Connects multi-year zero-revenue factory construction lag to why fixed interest is dangerous.",
-              keywords: ["2-year", "before a single", "subsidies"],
+              keywords: ["multi-year", "before a single", "subsidies"],
             },
             {
-              point: "AO4 (1m): Matches 25-year capital expenditure horizon to permanent share capital.",
-              keywords: ["25-year", "balance sheet"],
+              point: "AO4 (1m): Matches long-life capital expenditure horizon to permanent share capital.",
+              keywords: ["long-life", "balance sheet"],
             },
             {
               point: "AO4 (1m): Sustains balanced evaluative judgement across both options.",
@@ -1204,7 +1204,7 @@ export const practice: TopicPractice = {
       hints: [
         "Step 1: Feb NCF = 3,200 − 5,400 = −2,200 → Feb Closing = 1,500 − 2,200 = −700 (= Mar Opening).",
         "Step 2: Mar NCF = 4,000 − 6,100 = −2,100 → Mar Closing = −700 − 2,100 = −2,800 (= Apr Opening).",
-        "Step 3: Apr NCF = +1,600 → Apr Closing = −1,200 (= May Opening); add May NCF (+4,200) — or use the AoPS shortcut: Feb Opening + Total 4-month Inflows − Total 4-month Outflows!",
+        "Step 3: Apr NCF = +1,600 → Apr Closing = −1,200 (= May Opening); add May NCF (+4,200) — or use the shortcut: Feb Opening + Total 4-month Inflows − Total 4-month Outflows!",
       ],
       solution: [
         "Feb Closing = {{1500 + (3200 - 5400) = -700}}; Mar Closing = {{-700 + (4000 - 6100) = -2800}}.",

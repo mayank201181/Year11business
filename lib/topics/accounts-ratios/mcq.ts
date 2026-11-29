@@ -602,7 +602,7 @@ export const mcqPapers: Paper[] = [
           "Borrowing £500,000 via a long-term loan to buy vacant land that sits unused",
           "Selling an idle, underused warehouse and automating admin workflows to cut overhead expenses",
           "Hoarding £200,000 of extra buffer stock funded by a new 10-year debenture",
-          "Doubling shareholder dividend payouts from last year's Profit for the Year",
+          "Issuing £300,000 of new shares and holding the proceeds as idle cash in a current account",
         ],
         answerIndex: 1,
         hints: [

@@ -699,7 +699,7 @@ export const mcqPapers: Paper[] = [
         options: ["£1,125,000", "£6,300,000", "£7,200,000", "£11,250,000"],
         answerIndex: 2,
         explanation:
-          "Rearranging market share: Total Market Sales = {{£900000 / 0.125 = £7200000}} (since 12.5% is one-eighth, {{£900000 * 8 = £7200000}}). A common trap is multiplying £900,000 by 12.5 directly to get the £11,250,000 distractor or adding 12.5% to £900,000.",
+          "Rearranging market share: Total Market Sales = {{£900000 / 0.125 = £7200000}} (since 12.5% is one-eighth, {{£900000 * 8 = £7200000}}). A common trap is multiplying £900,000 by 12.5 directly to get the £11,250,000 distractor or multiplying £900,000 by 1.25 to get the £1,125,000 distractor.",
         hints: [
           "Recall that 12.5% equals one-eighth (0.125) of the entire market.",
           "Divide Zenith Cycles Ltd's £900,000 sales by 0.125 (or multiply £900,000 by 8).",
@@ -2247,7 +2247,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "In an **`Ltd`**, shares are transferred privately with **board/existing shareholder approval**, protecting control against hostile takeovers but capping equity scale; in a **`Plc`**, shares trade freely among the **general public and institutions on a stock exchange**. Only sole traders and partnerships cannot issue shares.",
+          "In an **`Ltd`**, shares are transferred privately with **board/existing shareholder approval**, protecting control against hostile takeovers but capping equity scale; in a **`Plc`**, shares trade freely among the **general public and institutions on a stock exchange**. Sole traders and ordinary partnerships cannot issue shares at all.",
         hints: [
           "Compare the 'Who Can Buy Shares?' row in the ownership comparison table.",
           "Why is an `Ltd` shielded from a hostile stock-market takeover while a `Plc` is vulnerable?",

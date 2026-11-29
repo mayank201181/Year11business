@@ -137,7 +137,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "The product is at Maturity and the company wants to prevent it entering Decline.",
-          "New flavours and new export markets classicly rejuvenate mature sales.",
+          "New flavours and new export markets classically rejuvenate mature sales.",
         ],
         explanation:
           "Launching product-line variations and entering new geographic markets at Maturity are classic **extension strategies** designed to prolong profitable sales and delay Decline.",
@@ -1103,7 +1103,7 @@ export const mcqPapers: Paper[] = [
           "With `|PED| = 2.0`, a 10% price cut boosts visitors by `2.0 × 10% = +20%` → `4,800` visitors at `£45 − £5 = £40` contribution!",
         ],
         explanation:
-          "Before: `4,000 × £45 − £100k = £80,000`. After 10% price cut, visitors rise 20% to `4,800`: Total Contribution = `4,800 × (£45 − £5) = £192,000`; subtracting £100k FC gives **£92,000 Operating Profit** (+£12,000)!",
+          "Before: `4,000 × (£50 − £5) − £100k = £80,000`. After 10% price cut, visitors rise 20% to `4,800`: Total Contribution = `4,800 × (£45 − £5) = £192,000`; subtracting £100k FC gives **£92,000 Operating Profit** (+£12,000)!",
       },
       {
         id: "marketing-and-operations-m3-q14",
@@ -2102,7 +2102,7 @@ export const mcqPapers: Paper[] = [
           "Factory West `AUC = (£120,000 ÷ 20,000) + £19 = £6 + £19`. Subtract West from East!",
         ],
         explanation:
-          "Factory East `AUC = £8.00 + £22.00 = £30.00/heater`; Factory West `AUC = £6.00 + £19.00 = £25.00/heater`, so Factory West is **£5.00 lower per heater** (`£2.00` technical fixed-cost spread + `£3.00` bulk-purchasing variable saving). Students frequently pick `£3.00` (forgetting fixed-cost spreading) or `£25.00` (giving West's AUC instead of the difference!).",
+          "Factory East `AUC = £8.00 + £22.00 = £30.00/heater`; Factory West `AUC = £6.00 + £19.00 = £25.00/heater`, so Factory West is **£5.00 lower per heater** (`£2.00` lower fixed cost per unit + `£3.00` lower variable cost per unit). Students frequently pick `£3.00` (forgetting fixed-cost spreading) or `£25.00` (giving West's AUC instead of the difference!).",
       },
     ],
   },
@@ -2244,7 +2244,7 @@ export const mcqPapers: Paper[] = [
         question:
           "When an independent cinema increases weekday matinee ticket prices by **25%**, ticket quantity demanded falls by **10%**. What is `|PED|`, and what pricing guidance follows to raise matinee Total Revenue?",
         options: [
-          "`|PED| = 0.4` (price inelastic); maintaining or modestly raising ticket prices increases Total Revenue",
+          "`|PED| = 0.4` (price inelastic); modestly raising ticket prices increases Total Revenue",
           "`|PED| = 2.5` (price elastic); cutting ticket prices sharply will generate higher Total Revenue",
           "`|PED| = 0.4` (price elastic); cutting ticket prices by 25% will double matinee Total Revenue",
           "`|PED| = 2.5` (price inelastic); raising ticket prices further will leave quantity demanded unchanged",

@@ -1022,7 +1022,7 @@ export const mcqPapers: Paper[] = [
           "New profit: 18,000 × (£1.60 − £0.80) − (£9,600 + £1,600) = £14,400 − £11,200 = £3,200!",
         ],
         explanation:
-          "Old profit = **£4,800**. Under the supermarket deal, Contribution halves from £1.20 to £0.80 (`18,000 × £0.80 = £14,400` total contribution), while Fixed Costs rise to £11,200 — **cutting monthly profit from £4,800 down to £3,200** despite 50% higher volume!",
+          "Old profit = **£4,800**. Under the supermarket deal, Contribution falls by a third from £1.20 to £0.80 (`18,000 × £0.80 = £14,400` total contribution), while Fixed Costs rise to £11,200 — **cutting monthly profit from £4,800 down to £3,200** despite 50% higher volume!",
       },
       {
         id: "sources-cashflow-breakeven-m3-q13",

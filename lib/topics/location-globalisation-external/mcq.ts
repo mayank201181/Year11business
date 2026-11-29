@@ -502,9 +502,9 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "globalisation-mncs",
         question:
-          "Why did several Asian electric-vehicle (EV) manufacturers announce plans in 2024–2025 to build assembly plants inside Hungary and Spain (both EU member states) after the EU raised import tariffs on Chinese-built EVs up to 35%?",
+          "Why have several Chinese electric-vehicle (EV) manufacturers built or planned assembly plants inside Hungary and Spain (both EU member states) as the EU added extra import duties of up to about 35% on Chinese-built EVs?",
         options: [
-          "Producing inside EU borders avoids the 35% external import tariff and cuts ocean shipping lead times to European drivers",
+          "Producing inside EU borders avoids the extra EU import duties and cuts ocean shipping lead times to European drivers",
           "Factory wages and industrial land in Western Europe are cheaper than anywhere in Asia",
           "EU member states abolish all consumer protection and environmental laws for foreign MNCs",
           "Building factories abroad turns an MNC back into an unincorporated sole trader",
@@ -513,7 +513,7 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Setting up production **inside a trade bloc** (`tariff-jumping FDI`) allows an MNC to sell tariff-free across all EU member countries while shortening delivery times.",
         hints: [
-          "What happens to the 35% EU *import* tariff if the car is assembled *inside* Hungary or Spain (which are in the EU)?",
+          "What happens to the extra EU *import* duties if the car is assembled *inside* Hungary or Spain (which are in the EU)?",
           "Bypassing trade bloc tariffs is one of the classic textbook reasons firms become MNCs!",
         ],
       },
@@ -541,7 +541,7 @@ export const mcqPapers: Paper[] = [
         question:
           "If the government increases **Value Added Tax (VAT)** from 20% to 23% on restaurant meals, how does this indirect tax hike affect a mid-market pizza chain facing **price-elastic** consumer demand?",
         options: [
-          "Passing the full 3% VAT rise onto menu prices causes a more-than-proportional drop in diners, or absorbing it squeezes profit margins",
+          "Passing the 3-percentage-point VAT rise onto prices causes a more-than-proportional drop in diners, or absorbing it squeezes profit margins",
           "Diner numbers jump by 23% because VAT is paid to the restaurant's shareholders",
           "Only corporations' retained profits are taxed while menu prices and demand stay untouched",
           "Variable ingredient costs fall by 3% automatically",
@@ -887,8 +887,8 @@ export const mcqPapers: Paper[] = [
           "**Yesterday:** £ revenue = {{$650 / 1.30 = £500}}; Swiss movement = {{180 / 1.20 = £150}}; UK assembly = £120 → Profit = {{£500 - £150 - £120 = £230}}. **Today (£1 = 1.00):** £ revenue from $650 = {{$650 / 1.00 = £650}}; Swiss movement = {{180 / 1.00 = £180}}; UK assembly = £120 → Profit = {{£650 - £180 - £120 = £350}}! Because the $650 export value exceeds the CHF 180 imported part, a weaker pound boosts £ revenue (+£150) far more than it raises £ import cost (+£30)!",
         hints: [
           "Careful: WatchMaker invoices US buyers in DOLLARS ($650), so convert $650 → £ by dividing!",
-          "Yesterday: (£650/1.30 = £500) − (180/1.20 = £150) − £120 = £230.",
-          "Today: (£650/1.00 = £650) − (180/1.00 = £180) − £120 = £350!",
+          "Yesterday: ($650/1.30 = £500) − (180/1.20 = £150) − £120 = £230.",
+          "Today: ($650/1.00 = £650) − (180/1.00 = £180) − £120 = £350!",
         ],
       },
       {
@@ -2009,7 +2009,7 @@ export const mcqPapers: Paper[] = [
         options: ["£27,500", "£15,000", "£51,000", "£71,000"],
         answerIndex: 1,
         explanation:
-          "The £500,000 **fixed-rate loan** stays locked at 4.0% (£0 increase!). Only the £600,000 **variable-rate overdraft** rises by 2.5 percentage points: {{£600000 * 0.025 = £15000}} extra annual interest. The £27,500 trap mistakenly applies the 2.5% hike to BOTH facilities (£1,100,000 × 2.5%), while £51,000 and £71,000 give total annual interest bills rather than the increase.",
+          "The £500,000 **fixed-rate loan** stays locked at 4.0% (£0 increase!). Only the £600,000 **variable-rate overdraft** rises by 2.5 percentage points: {{£600000 * 0.025 = £15000}} extra annual interest. The £27,500 trap mistakenly applies the 2.5% hike to BOTH facilities (£1,100,000 × 2.5%), while £51,000 (the new overdraft interest bill) and £71,000 (the new total interest bill) give totals rather than the increase.",
         hints: [
           "Check BOTH debt types carefully: does a 4.0% FIXED-rate loan change when base interest rates rise?",
           "Apply the 2.5 percentage point hike ONLY to the £600,000 variable-rate overdraft.",

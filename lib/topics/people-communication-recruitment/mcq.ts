@@ -83,7 +83,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Using specialist finance acronyms (*SKU, EBITDA*) that non-specialist café staff do not understand is the classic barrier of **technical jargon**.",
+          "Using specialist finance and stock-control acronyms (*SKU, EBITDA*) that non-specialist café staff do not understand is the classic barrier of **technical jargon**.",
         hints: [
           "Why couldn't the baristas act on the message even though they heard every word clearly?",
           "Specialist terminology unfamiliar to the audience is called jargon.",
@@ -184,7 +184,7 @@ export const mcqPapers: Paper[] = [
           "It always costs thousands of pounds in external national advertising and headhunter fees",
           "The promoted deputy already understands the store's EPOS till system and loyal regulars",
           "Promoting an internal deputy creates a knock-on vacancy to backfill and brings no fresh outside ideas",
-          "Existing shop-floor staff feel demotivated whenever they see loyal colleagues win promotions",
+          "Existing staff lose motivation because they can see no route to promotion from within the store",
         ],
         answerIndex: 2,
         explanation:
@@ -1226,7 +1226,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "effective-communication",
         question:
-          "In an Edexcel 4BS1 **9-mark 'Assess whether `EuroMed Plc` (4,500 staff across UK, Germany and India) should replace all international management meetings with email only'**, which **AJIM** verdict hits top-band evaluation?",
+          "In an Edexcel 4BS1 **12-mark 'Evaluate whether `EuroMed Plc` (4,500 staff across UK, Germany and India) should replace all international management meetings with email only'**, which **AJIM** verdict hits top-band evaluation?",
         options: [
           "Approve email-only because zero flight costs guarantee warm cross-cultural body language",
           "Reject email completely and fly every junior employee between India, Germany and the UK weekly",
@@ -2413,7 +2413,7 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Matching **communication media** to **unfair dismissal / redundancy law**: private **face-to-face** consultations preserve human dignity and allow two-way questions, while **formal written letters** provide authoritative legal documentation showing fair statutory redundancy procedure was followed! Relying solely on a mass email risks tribunal claims and staff walkouts.",
         hints: [
-          "Connect Strand 2.1 (choosing media) with Strand 2.3 (unfair dismissal & redundancy law)!",
+          "Connect Strand 2.1 (choosing media) with Strand 2.5 (unfair dismissal & redundancy law)!",
           "Face-to-face brings empathy/two-way Q&A; formal written letters bring legal audit proof.",
         ],
       },

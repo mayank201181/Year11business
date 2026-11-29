@@ -739,7 +739,7 @@ export const mcqPapers: Paper[] = [
           "Think about peer accountability inside a tight-knit 6-person cell versus an anonymous 200-person line.",
         ],
         explanation:
-          "Small **autonomous workgroups** satisfy **Maslow's social belonging need** and foster mutual peer accountability (**Kaizen**), making workers far less willing to take casual absences that burden teammates. Students sometimes mistakenly think cell production works through harsh pay fines or isolating staff, when it relies on team cohesion.",
+          "Small **autonomous workgroups** satisfy **Maslow's social belonging need** and foster mutual peer accountability, making workers far less willing to take casual absences that burden teammates. Students sometimes mistakenly think cell production works through harsh pay fines or isolating staff, when it relies on team cohesion.",
       },
       {
         id: "motivation-organisation-m2-q18",

@@ -228,18 +228,18 @@ export const morePapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "location-decisions",
         question:
-          "**Case Study — HarbourCatch Foods Ltd (48 employees):** HarbourCatch Foods Ltd processes fresh mackerel caught off Cornwall into tinned fillets for national supermarkets. The board is choosing between a factory directly beside Newlyn fishing harbour and an inland motorway depot 95 miles east near Bristol.\n\n**Analyse** two location factors HarbourCatch Foods Ltd should weigh before choosing its factory site. *(6 marks)*",
+          "**Case Study — HarbourCatch Foods Ltd (48 employees):** HarbourCatch Foods Ltd processes fresh mackerel caught off Cornwall into tinned fillets for national supermarkets. The board is choosing between a factory directly beside Newlyn fishing harbour and an inland motorway depot 190 miles east near Bristol.\n\n**Analyse** two location factors HarbourCatch Foods Ltd should weigh before choosing its factory site. *(6 marks)*",
         marks: 6,
         modelAnswer:
-          "First, HarbourCatch must weigh proximity to perishable raw materials. Freshly landed Cornish mackerel spoils quickly and includes heavy heads and bones discarded during filleting, making canning a bulk-reducing process. Locating right beside Newlyn harbour preserves fish quality and avoids expensive refrigerated haulage of raw waste 95 miles inland, keeping variable processing costs low.\n\nSecond, the board must analyse transport infrastructure and proximity to national supermarket distribution hubs. Bristol sits beside major M4/M5 motorway links serving nationwide grocery depots; locating near Bristol slashes outward freight times and diesel bills for finished tins compared with remote Cornish roads, speeding replenishment for major retail contracts.",
+          "First, HarbourCatch must weigh proximity to perishable raw materials. Freshly landed Cornish mackerel spoils quickly and includes heavy heads and bones discarded during filleting, making canning a bulk-reducing process. Locating right beside Newlyn harbour preserves fish quality and avoids expensive refrigerated haulage of raw waste 190 miles inland, keeping variable processing costs low.\n\nSecond, the board must analyse transport infrastructure and proximity to national supermarket distribution hubs. Bristol sits beside major M4/M5 motorway links serving nationwide grocery depots; locating near Bristol slashes outward freight times and diesel bills for finished tins compared with remote Cornish roads, speeding replenishment for major retail contracts.",
         markScheme: [
           {
             point: "Factor 1 identified: Proximity to perishable / bulk-reducing raw materials (fresh mackerel).",
             keywords: ["perishable", "bulk-reducing", "raw materials", "spoils"],
           },
           {
-            point: "Factor 1 AO2 context: Fresh Cornish mackerel, Newlyn harbour, filleting waste or 95 miles.",
-            keywords: ["mackerel", "newlyn", "filleting", "cornish", "95 miles"],
+            point: "Factor 1 AO2 context: Fresh Cornish mackerel, Newlyn harbour, filleting waste or 190 miles.",
+            keywords: ["mackerel", "newlyn", "filleting", "cornish", "190 miles"],
           },
           {
             point: "Factor 1 AO3 chain: Preserves freshness and cuts chilled haulage of discarded weight, lowering variable costs.",
