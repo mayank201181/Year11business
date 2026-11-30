@@ -43,6 +43,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Fra Luca Pacioli (1494): The Renaissance Friar Who Taught the World to Balance",
     story:
-      "In 1494 in Venice — while tutoring his friend **Leonardo da Vinci** in geometry — Franciscan friar **Luca Pacioli** published *Summa de Arithmetica*, containing the first printed manual of Venetian **double-entry bookkeeping**. Pacioli warned merchants that they should never go to sleep at night until debits equalled credits. Five centuries later, every Statement of Financial Position in Edexcel 4BS1 still rests on Pacioli's exact symmetry: **Total Assets − Total Liabilities = Total Equity**.",
+      "In 1494 in Venice, Franciscan friar **Luca Pacioli** — who soon afterwards taught mathematics to his friend **Leonardo da Vinci** — published *Summa de Arithmetica*, containing the first printed manual of Venetian **double-entry bookkeeping**. Pacioli warned merchants that they should never go to sleep at night until debits equalled credits. Five centuries later, every Statement of Financial Position in Edexcel 4BS1 still rests on Pacioli's exact symmetry: **Total Assets − Total Liabilities = Total Equity**.",
   },
 };

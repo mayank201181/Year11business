@@ -37,7 +37,7 @@ export const guide: TopicGuide = {
 |---|---|---|
 | **Short-term (< 1 yr)** | **Bank overdraft** | Permission for current account to go **negative** up to an agreed limit. Flexible (interest paid *only* on the exact daily overdrawn amount), ideal for seasonal cash dips — **but** carries high variable APR and is **repayable on demand** by the bank! |
 | **Short-term (< 1 yr)** | **Trade credit** | Buying stock/materials now and paying the supplier **30–90 days later**. Interest-free boost to cash flow, **but** late payment forfeits early-settlement cash discounts and damages supplier trust. |
-| **Short-term (< 1 yr)** | **Debt factoring** | Selling unpaid customer invoices (trade receivables) to a factoring company for ~85–90% immediate cash. Instant liquidity, **but** the factor keeps 10–15% of profit margin. |
+| **Short-term (< 1 yr)** | **Debt factoring** | Selling unpaid customer invoices (trade receivables) to a factoring company for ~85–90% immediate cash. Instant liquidity, **but** the factor charges a fee (the balance, less that fee, is paid over once the customer settles), which cuts the profit margin. |
 | **Long-term (> 1 yr)** | **Bank loan** | Lump sum borrowed and repaid in fixed monthly instalments + interest over 1–10 years. Predictable budgeting and no ownership loss, **but** banks often demand **collateral (security)** and high central-bank interest rates raise fixed finance costs. |
 | **Long-term (> 1 yr)** | **Commercial mortgage** | 15–30 year loan secured specifically on land/premises. Low interest rate, **but** bank repossesses property on default. |
 | **Long-term (> 1 yr)** | **Hire purchase (HP) vs Leasing** | **HP**: Deposit + monthly instalments; business **owns** the van/machine after the final payment. **Leasing**: Monthly rental; **never owns** the asset, *but* the lessor covers maintenance and upgrades obsolete tech! |
@@ -617,7 +617,7 @@ Notice **April**: even though April's **Net Cash Flow is positive (+£1,500)**, 
       },
       {
         front: "What is Debt Factoring, and what is its main trade-off?",
-        back: "Selling unpaid customer invoices (receivables) to a specialist factor for ~85–90% **immediate cash** — solves cash deficits fast, *but* sacrifices 10–15% profit margin to the factor's fee.",
+        back: "Selling unpaid customer invoices (receivables) to a specialist factor for ~85–90% **immediate cash** — solves cash deficits fast, *but* the factor's fee (deducted from the balance paid over once the customer settles) cuts the profit margin.",
       },
       {
         front: "What is Crowdfunding, and why is it doubly useful for consumer startups?",
@@ -696,9 +696,9 @@ Notice **April**: even though April's **Net Cash Flow is positive (+£1,500)**, 
       },
       {
         topic: "Internal Sources Trio",
-        device: "PROS Inside: Profit · Reserves/Savings · Old Assets",
+        device: "PROS Inside: Profit Retained · Old Assets · Savings",
         explanation:
-          "**P**rofit retained, **O**wner's **S**avings, and selling **O**ld surplus assets are the 3 internal sources.",
+          "**P**rofit **R**etained, **O**ld surplus assets sold, and the owner's **S**avings are the 3 internal sources.",
       },
       {
         topic: "HP vs Leasing Ownership",
@@ -711,7 +711,7 @@ Notice **April**: even though April's **Net Cash Flow is positive (+£1,500)**, 
       {
         title: "Carillion PLC Collapse — Profit on Paper, Cash Broke",
         detail:
-          "Construction giant Carillion reported £millions in accounting profits right before collapsing into liquidation with just £29m cash against £7bn liabilities — proving **cash-flow insolvency** kills even FTSE companies when client payments lag!",
+          "Construction giant Carillion reported £millions in accounting profits for 2016, then collapsed into liquidation in January 2018 with just £29m cash against £7bn liabilities — proving **cash-flow insolvency** kills even FTSE companies when client payments lag!",
         emoji: "🏗️",
       },
       {

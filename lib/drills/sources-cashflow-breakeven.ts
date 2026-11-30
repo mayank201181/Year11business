@@ -321,7 +321,7 @@ export const drills: Drill[] = [
         const oneMonthTrap = tr - (monthlyFC + annualQty * vc);
 
         return {
-          prompt: `**${firm}** pays **£${monthlyFC.toLocaleString("en-GB")} per month** in Fixed Costs, **£${vc}** Variable Cost per unit, and sells **${annualQty.toLocaleString("en-GB")} ${item} per year** at **£${sp}** each. Calculate **annual profit** in £.`,
+          prompt: `**${firm}** pays **£${monthlyFC.toLocaleString("en-GB")} per month** in Fixed Costs, **£${vc}** Variable Cost per unit, and sells **${annualQty.toLocaleString("en-GB")} ${item} per year** at **£${sp}** each. Calculate **annual profit (or loss)** in £ *(include a minus sign if negative)*.`,
           answer: {
             type: "number",
             value: profit,
@@ -557,7 +557,7 @@ export const drills: Drill[] = [
       const naiveProfit = oldQty * newContrib - fc;
 
       return {
-        prompt: `**${firm}** (**FC = £${fc.toLocaleString("en-GB")}**, **VC = £${vc}/unit**) raises Selling Price from **£${oldSP} to £${newSP}**. Because demand is price elastic, monthly sales fall from **${oldQty.toLocaleString("en-GB")}** down to **${newQty.toLocaleString("en-GB")} ${item}**. Calculate **${firm}**'s **new monthly profit (or loss)** in £.`,
+        prompt: `**${firm}** (**FC = £${fc.toLocaleString("en-GB")}**, **VC = £${vc}/unit**) raises Selling Price from **£${oldSP} to £${newSP}**. As some customers switch to rivals, monthly sales fall from **${oldQty.toLocaleString("en-GB")}** down to **${newQty.toLocaleString("en-GB")} ${item}**. Calculate **${firm}**'s **new monthly profit (or loss)** in £.`,
         answer: {
           type: "number",
           value: newProfit,

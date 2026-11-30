@@ -32,7 +32,7 @@ export const guide: TopicGuide = {
 
 1. **Frederick Winslow Taylor (Scientific Management, 1911)**
    - **Core belief**: Workers are motivated primarily by **money** ("economic man"). Left alone, workers "soldier" (work at the slowest acceptable pace).
-   - **Method**: Observe jobs using **time-and-motion studies**, break tasks into simple repetitive steps, provide specialist tools, set a daily output quota, and pay **differentiated piece-rate** wages (paid per unit produced, with a higher rate once the quota is beaten).
+   - **Method**: Observe jobs using **time-and-motion studies**, break tasks into simple repetitive steps, provide specialist tools, set a daily output quota, and pay **differential piece-rate** wages (paid per unit produced, with a higher rate once the quota is beaten).
    - **Evaluation**: Effective in standardised warehouse picking or garment assembly, where individual output is easy to count. However, workers can rush and **sacrifice quality**, repetitive division of labour causes boredom and alienation, and teamwork/service roles (nurses, teachers, R&D engineers) have no countable "unit" of output.
 
 2. **Abraham Maslow (Hierarchy of Needs, 1943)**
@@ -613,7 +613,7 @@ For a fixed workforce size, **layers of hierarchy** and **span of control** move
       },
       {
         front: "What did F.W. Taylor believe motivates workers, and what pay method did he champion?",
-        back: "Taylor (*Scientific Management*) believed workers are motivated primarily by **money**. He broke jobs into simple timed steps and paid **differentiated piece-rate** (paid per unit produced).",
+        back: "Taylor (*Scientific Management*) believed workers are motivated primarily by **money**. He broke jobs into simple timed steps and paid **differential piece-rate** (paid per unit produced).",
       },
       {
         front: "Why can pure piece-rate pay damage a business's brand reputation?",
@@ -760,7 +760,7 @@ For a fixed workforce size, **layers of hierarchy** and **span of control** move
       {
         title: "Toyota Lean Cells — Teamworking, Job Rotation & Kaizen",
         detail:
-          "Rather than pure isolated Taylorism, Toyota groups assembly workers into autonomous cells who rotate tasks every two hours, inspect quality at source and pull the *Andon* cord to suggest continuous improvements (empowerment + Maslow social/esteem).",
+          "Rather than pure isolated Taylorism, Toyota groups assembly workers into autonomous cells who rotate tasks every two hours, inspect quality at source and pull the *Andon* cord to flag problems, and suggest continuous improvements (empowerment + Maslow social/esteem).",
         emoji: "🚗",
       },
       {

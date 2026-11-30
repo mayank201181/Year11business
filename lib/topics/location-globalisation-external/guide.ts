@@ -357,7 +357,7 @@ Suppose the exchange rate is quoted as **£1 = $1.25** (1 unit of Home Currency 
 - **Environmental:** Carbon-net-zero targets, plastic packaging taxes, extreme weather disrupting primary harvests, circular/recyclable design.
 
 ### Business Ethics, Sustainability & Pressure Groups
-- **Ethical vs Profit Trade-Off:** Paying living wages across overseas factories, auditing supply chains against child labour, and eliminating single-use plastics **increases unit Variable Costs** in the short run — squeezing margins unless customers accept a **ethical price premium**.
+- **Ethical vs Profit Trade-Off:** Paying living wages across overseas factories, auditing supply chains against child labour, and eliminating single-use plastics **increases unit Variable Costs** in the short run — squeezing margins unless customers accept an **ethical price premium**.
 - **Greenwashing Trap:** Making exaggerated or unverified eco-claims in marketing without real supply-chain reform triggers regulatory fines and fierce consumer backlash.
 - **Pressure Groups:** Non-profit activist organisations (e.g. Greenpeace, Fairtrade campaigns, local resident coalitions) that influence business behaviour and government laws through:
   1. **Consumer boycotts** & viral social-media naming-and-shaming (hits revenue and brand equity directly).
@@ -479,7 +479,7 @@ Suppose the exchange rate is quoted as **£1 = $1.25** (1 unit of Home Currency 
         back: "Through **consumer boycotts**, viral social-media campaigns, public protests/direct action (threatening brand reputation and sales), and **lobbying** governments for stricter laws.",
       },
       {
-        front: "How should you structure a 9-mark (Assess) or 12-mark (Evaluate) Edexcel 4BS1 answer on exchange rates or interest rates?",
+        front: "How should you structure a 9-mark (Justify) or 12-mark (Evaluate) Edexcel 4BS1 answer on exchange rates or interest rates?",
         back: "Use **AJIM**: analyse both winners & losers **in AO2 context**, then evaluate that the net impact *depends on* **PED**, whether the firm **both imports inputs and exports output**, or its **level of debt gearing**!",
       },
     ],
@@ -492,7 +492,7 @@ Suppose the exchange rate is quoted as **£1 = $1.25** (1 unit of Home Currency 
       "Trace the full transmission chain of **central bank interest rate** rises or cuts across firm finance costs, capital investment, mortgages, saving and luxury vs budget consumer demand.",
       "Apply **PESTLE** shocks (demographic, tech, environmental, legal, competitive) to business strategy and 4Ps adjustments.",
       "Assess the **ethics vs profit** trade-off (living wages, sustainable packaging, avoiding greenwashing) and evaluate when **pressure groups** succeed.",
-      "Apply **Edexcel 4BS1 Command Words** cleanly: *State* (1), *Outline* (2 = point + **AO2 context**), *Explain* (3 = point + 2 linked AO3 steps), *Analyse* (6 = 2 contextual chains), *Assess* (9) & *Evaluate* (12).",
+      "Apply **Edexcel 4BS1 Command Words** cleanly: *State* (1), *Outline* (2 = point + **AO2 context**), *Explain* (3 = point + 2 linked AO3 steps), *Analyse* (6 = 2 contextual chains), *Justify* (9) & *Evaluate* (12).",
       "Use **AJIM** on 9/12-mark external-factor essays — e.g. showing how SPICED hurts export prices *unless* product demand is **price inelastic** or raw materials are imported!",
     ],
     misconceptions: [

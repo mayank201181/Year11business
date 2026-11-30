@@ -268,7 +268,7 @@ export const drills: Drill[] = [
       if (tier === 2) {
         const profitOut = outVol * contribPerUnit - outRent - fixedStaff;
         return {
-          prompt: `**${firm} Ltd** evaluates an **Out-of-Town Industrial Site** where annual rent is **£${big(outRent)}**, fixed staff wages are **£${big(fixedStaff)}**, forecast sales are **${big(outVol)} units**, and contribution per unit is **£${contribPerUnit}**. Calculate the annual **operating profit** at this site, in £.`,
+          prompt: `**${firm} Ltd** evaluates an **Out-of-Town Industrial Site** where annual rent is **£${big(outRent)}**, fixed staff wages are **£${big(fixedStaff)}**, forecast sales are **${big(outVol)} units**, and contribution per unit is **£${contribPerUnit}**. Calculate the annual **operating profit or loss** at this site, in £ (use a minus sign for a loss).`,
           answer: { type: "number", value: profitOut, display: `£${big(profitOut)}` },
           solution: [
             `Total contribution = ${big(outVol)} × £${contribPerUnit} = £${big(outVol * contribPerUnit)}.`,

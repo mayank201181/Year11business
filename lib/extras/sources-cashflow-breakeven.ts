@@ -2,7 +2,7 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "When Rolls-Royce unveiled its giant RB211 jet engine in 1971, airlines rushed to place billion-dollar orders — yet the company went bankrupt in weeks because towering R&D cash outflows drained its bank balance long before airlines paid on delivery!",
+    "When Rolls-Royce won the contract to build its giant RB211 jet engine in 1968, it looked like a billion-dollar triumph — yet by February 1971 the company was bankrupt because towering R&D cash outflows drained its bank balance long before airlines paid on delivery!",
   didYouKnow: [
     "According to U.S. Bank and UK insolvency studies, **82% of small businesses that fail cite cash-flow problems** — and nearly half were recording an accounting profit on their final tax return!",
     "Supermarket giants like **Tesco and Sainsbury's** collect cash from shoppers at the till in **0 days**, while paying big brand suppliers on **60-day trade credit** — turning negative working capital into an interest-free cash engine!",

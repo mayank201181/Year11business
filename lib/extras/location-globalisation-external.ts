@@ -20,7 +20,7 @@ export const extras: TopicExtras = {
         "Write two sentences explaining whether the retailer should absorb the weak-pound/tariff shock or raise its £50 retail price!",
       ],
       maths:
-        "At £1 = $1.25, $30 costs **£24.00**; at $1.50 (**SPICED**) it drops to **£20.00**; at $1.00 (**WPIDEC**) it jumps to **£30.00**; adding a 20% tariff pushes it to **£36.00** — cutting Gross Profit per item from £26 to £14!",
+        "At £1 = $1.25, $30 costs **£24.00**; at $1.50 (**SPICED**) it drops to **£20.00**; at $1.00 (**WPIDEC**) it jumps to **£30.00**; adding a 20% tariff on top of that weak-pound cost pushes it to **£36.00** — cutting Gross Profit per item from £26 to £14!",
     },
     {
       title: "High-Street vs Cloud Location Trade-Off Audit",

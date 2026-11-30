@@ -630,7 +630,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       marks: 9,
       question:
-        "**Severn Flow Heating** is a 16-employee plumbing and heat-pump partnership in Worcester. Clean-air zones are expanding next month, so the partners need **three new electric vans** costing **£90,000** in total. The partnership holds £95,000 in retained cash reserves.\n\nThe two options are:\n- **Option 1**: Pay £90,000 upfront using **retained profit**.\n- **Option 2**: Acquire the three electric vans via a 4-year **leasing** agreement (£2,150 per month including servicing and battery warranty).\n\n**Assess** which funding method Severn Flow Heating should choose. *(9 marks)*",
+        "**Severn Flow Heating** is a 16-employee plumbing and heat-pump partnership in Worcester. Clean-air zones are expanding next month, so the partners need **three new electric vans** costing **£90,000** in total. The partnership holds £95,000 in retained cash reserves.\n\nThe two options are:\n- **Option 1**: Pay £90,000 upfront using **retained profit**.\n- **Option 2**: Acquire the three electric vans via a 4-year **leasing** agreement (£2,150 per month including servicing and battery warranty).\n\n**Justify** which funding method Severn Flow Heating should choose. *(9 marks)*",
       hints: [
         "Weigh Option 1 (zero interest/monthly obligations, full asset ownership vs draining £90k of the £95k liquidity cushion!) against Option 2 (smooth cash outflows + maintenance/battery cover vs higher total cost £103,200 and never owning the vans).",
         "Finish with a clear, contextualised recommendation for this 16-employee partnership.",

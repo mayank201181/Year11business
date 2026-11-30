@@ -392,7 +392,7 @@ export const drills: Drill[] = [
       }
 
       // Tier 3: Net saving from introducing two-way EPOS/intranet communication system
-      const wrongOrdersBefore = rng.int(180, 500);
+      const wrongOrdersBefore = rng.int(9, 25) * 20;
       const cutPct = rng.pick([60, 70, 75, 80, 85]);
       const costPerError = rng.pick([20, 25, 30, 35, 40]);
       const softwareSub = rng.int(12, 32) * 100;
@@ -400,7 +400,7 @@ export const drills: Drill[] = [
       const grossSaved = roundTo(errorsAvoided * costPerError, 2);
       const netSaved = roundTo(grossSaved - softwareSub, 2);
       return {
-        prompt: `Poor horizontal communication between sales and warehouse staff at **${firm} Ltd** caused **${wrongOrdersBefore} dispatch errors** last year, costing **£${costPerError} per error** to fix. Installing a shared cloud intranet & two-way feedback scanner costs **£${big(softwareSub)}/year** and cuts dispatch errors by **${cutPct}%**. Calculate the **net annual cost saving (£)** (to 2 d.p. if needed).`,
+        prompt: `Poor horizontal communication between sales and warehouse staff at **${firm} Ltd** caused **${wrongOrdersBefore} dispatch errors** last year, costing **£${costPerError} per error** to fix. Installing a shared cloud intranet & two-way feedback scanner costs **£${big(softwareSub)}/year** and cuts dispatch errors by **${cutPct}%**. Calculate the **net annual cost saving (£)** (use a minus sign if the system costs more than it saves).`,
         answer: { type: "number", value: netSaved, tolerance: 0.01, display: `£${big(netSaved)}` },
         solution: [
           `Dispatch errors eliminated = ${wrongOrdersBefore} × ${cutPct}% = ${errorsAvoided} errors.`,

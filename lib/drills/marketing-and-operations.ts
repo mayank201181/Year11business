@@ -126,7 +126,7 @@ export const drills: Drill[] = [
       }
 
       // Tier 3: New Total Revenue after a PED price change
-      const oldP = rng.pick([10, 20, 25, 40, 50, 80, 100]);
+      const oldP = rng.pick([10, 20, 30, 40, 50, 80, 100]);
       const oldQ = rng.int(12, 60) * 100;
       const ped = rng.pick([0.4, 0.5, 1.5, 2.0, 2.5]);
       const hike = ped < 1;
@@ -391,7 +391,7 @@ export const drills: Drill[] = [
     guideRef: "market-research-segmentation",
     generate(rng: Rng, tier: 1 | 2 | 3): DrillItem {
       const brand = rng.pick(MKT_BRANDS);
-      const sample = rng.pick([200, 250, 400, 500, 600, 800, 1000]);
+      const sample = rng.pick([200, 300, 400, 500, 600, 800, 1000]);
       const p1 = rng.pick([40, 45, 50, 55, 60, 65, 70, 75, 80]);
       const g1 = Math.round((sample * p1) / 100);
 
@@ -409,7 +409,7 @@ export const drills: Drill[] = [
         };
       }
 
-      const p2 = rng.pick([20, 25, 40, 50]);
+      const p2 = rng.pick([20, 30, 40, 50]);
       // Multiple of 400 guarantees sample * p1 * p2 / 10000 is an exact integer!
       const cleanSample = rng.int(1, 15) * 400;
       const cleanG1 = Math.round((cleanSample * p1) / 100);

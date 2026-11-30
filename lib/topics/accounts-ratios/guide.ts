@@ -15,7 +15,7 @@ export const guide: TopicGuide = {
       heading: "Statement of Comprehensive Income (profit & loss)",
       discovery: {
         problem:
-          "Vani's artisan gelato parlour takes £120,000 at the till this year. Milk, cream, cones and toppings cost £42,000. Shop rent, staff salaries, electricity and marketing total £50,000, and bank loan interest plus corporation tax come to £8,000. Her dad boasts: 'We made £78,000 profit to spend on a new van!' How much profit is *actually* left for the owners at the end of the year, and what is the £78,000 figure properly called?",
+          "Leila's artisan gelato parlour takes £120,000 at the till this year. Milk, cream, cones and toppings cost £42,000. Shop rent, staff salaries, electricity and marketing total £50,000, and bank loan interest plus corporation tax come to £8,000. Her dad boasts: 'We made £78,000 profit to spend on a new van!' How much profit is *actually* left for the owners at the end of the year, and what is the £78,000 figure properly called?",
         idea:
           "£120,000 minus £42,000 equals **£78,000 Gross Profit** — that only deducts direct **Cost of Sales**! Subtracting £50,000 of overheads leaves **£28,000 Operating Profit**, and deducting £8,000 of interest and tax leaves **£20,000 Profit for the Year** (Net Profit). Spending £78,000 on a van would ignore rent, wages and tax!",
       },
@@ -85,7 +85,7 @@ export const guide: TopicGuide = {
       heading: "Statement of Financial Position (balance sheet)",
       discovery: {
         problem:
-          "Vani's uncle owns delivery vans and ovens worth £90,000, stock and cash of £30,000, owes suppliers £20,000 next month, and has a £40,000 5-year bank loan. How much day-to-day liquidity cushion (**Working Capital**) does he have, and how much is the business actually worth net of all debts (**Net Assets**)?",
+          "Leila's uncle owns delivery vans and ovens worth £90,000, stock and cash of £30,000, owes suppliers £20,000 next month, and has a £40,000 5-year bank loan. How much day-to-day liquidity cushion (**Working Capital**) does he have, and how much is the business actually worth net of all debts (**Net Assets**)?",
         idea:
           "Day-to-day **Working Capital** compares short-term **Current Assets** (£30,000) minus **Current Liabilities** (£20,000) = **£10,000**. Total Assets (£90,000 + £30,000 = £120,000) minus Total Liabilities (£20,000 + £40,000 = £60,000) leaves **£60,000 Net Assets**, which balances **Total Equity** pound-for-pound!",
       },
@@ -137,7 +137,7 @@ export const guide: TopicGuide = {
       heading: "Gross Profit Margin, Operating Profit Margin & Markup",
       discovery: {
         problem:
-          "Vani buys an artisan candle from a wholesaler for **£8** (Cost of Sales) and sells it in her gift shop for **£10** (Revenue), making **£2** Gross Profit. Her dad yells: '£2 on £8 is 25% — our Gross Profit Margin is 25%!' Vani shakes her head: 'No Dad, 25% is the **Markup**! Our **Gross Profit Margin** is only 20%!' Verify both numbers and spot the exact denominator difference.",
+          "Leila buys an artisan candle from a wholesaler for **£8** (Cost of Sales) and sells it in her gift shop for **£10** (Revenue), making **£2** Gross Profit. Her dad yells: '£2 on £8 is 25% — our Gross Profit Margin is 25%!' Leila shakes her head: 'No Dad, 25% is the **Markup**! Our **Gross Profit Margin** is only 20%!' Verify both numbers and spot the exact denominator difference.",
         idea:
           "**Markup** divides Gross Profit by **Cost of Sales**: {{2 / 8 * 100 = 25%}} (how much you *mark up* the buying cost). **Gross Profit Margin (GPM)** divides Gross Profit by **Revenue**: {{2 / 10 * 100 = 20%}} (how many pence of every £1 of sales stay as gross profit). Because Revenue > Cost of Sales whenever GP > 0, **Markup % is always numerically larger than GPM %**!",
       },
@@ -186,7 +186,7 @@ export const guide: TopicGuide = {
       heading: "Return on Capital Employed (ROCE)",
       discovery: {
         problem:
-          "Vani has £200,000 to invest. Business X earns £30,000 Operating Profit using £150,000 of Capital Employed. Business Y earns £45,000 Operating Profit, so it makes more money in pounds — right? Wait: Business Y tied up £900,000 of Capital Employed, and a risk-free bank savings account currently pays 5.5% interest! Which business is genuinely outperforming the bank?",
+          "Leila has £200,000 to invest. Business X earns £30,000 Operating Profit using £150,000 of Capital Employed. Business Y earns £45,000 Operating Profit, so it makes more money in pounds — right? Wait: Business Y tied up £900,000 of Capital Employed, and a risk-free bank savings account currently pays 5.5% interest! Which business is genuinely outperforming the bank?",
         idea:
           "Business X achieves **ROCE = (£30k ÷ £150k) × 100 = 20%**, comfortably beating the 5.5% risk-free bank rate. Business Y achieves **ROCE = (£45k ÷ £900k) × 100 = 5%** — its investors endured commercial risk to earn *less* per £100 than leaving cash safely in a savings account!",
       },
@@ -357,7 +357,7 @@ export const guide: TopicGuide = {
       "Calculate **ROCE** (`Operating Profit ÷ Capital Employed × 100`) and evaluate it against central bank interest rates, past trends and industry rivals.",
       "Calculate **Current Ratio** and **Acid-Test Ratio**, express as `X : 1`, and explain why inventory-heavy retailers face far higher liquidity risk than cash-rich supermarkets.",
       "Evaluate the **limitations of published financial accounts** (historical snapshots, window dressing, inflation, qualitative factors).",
-      "Master Edexcel 4BS1 command words: **Calculate** (2 marks: show formula/working + 2 d.p. unit `%` or `: 1`), **Analyse** (6 marks: two linked AO2/AO3 chains of reasoning in context), **Assess** (9 marks) and **Evaluate** (12 marks).",
+      "Master Edexcel 4BS1 command words: **Calculate** (2 marks: show formula/working + 2 d.p. unit `%` or `: 1`), **Analyse** (6 marks: two linked AO2/AO3 chains of reasoning in context), **Justify** (9 marks) and **Evaluate** (12 marks).",
       "Use the **AJIM Grade 9 framework** on 9- and 12-mark financial questions: **A**nswer the exact option/judgement upfront, **J**ustify with calculated ratios from the case extract (AO2), **I**t depends on (industry model, elasticity, window dressing, qualitative factors), **M**ost important driver in this specific business context.",
       "Distinguish Paper 1 (< 50 staff SMEs with thin cash buffers and unincorporated accounts) from Paper 2 (> 250 staff PLCs publishing audited statutory statements for institutional shareholders).",
     ],
@@ -411,14 +411,14 @@ export const guide: TopicGuide = {
       "Including **Current Liabilities** inside Capital Employed (`Capital Employed = Equity + Non-Current Liabilities` ONLY).",
       "Quoting raw data in 9/12-mark essays ('Revenue rose from £2m to £2.5m') instead of **calculating the ratio** (`GPM fell from 40% to 32%`) to unlock top-band AO2/AO3 marks.",
       "Recommending 'just increase prices to raise GPM' without evaluating **Price Elasticity of Demand (PED)** and competitor retaliation.",
-      "Writing generic textbook definitions in **Analyse (6)**, **Assess (9)** and **Evaluate (12)** questions with zero reference to the named business's products, sector or size.",
+      "Writing generic textbook definitions in **Analyse (6)**, **Justify (9)** and **Evaluate (12)** questions with zero reference to the named business's products, sector or size.",
       "Forgetting that brackets `(45)` on financial statements represent **negative / subtracted** numbers.",
       "Evaluating a single year's ratios in isolation without asking for prior-year trends, competitor benchmarks, and qualitative context.",
     ],
     mnemonics: [
       {
         topic: "Income Statement Ladder (top to bottom)",
-        device: "R-C-G-E-O-I-P — 'Real Chefs Grill Every Onion In Butter/Pan'",
+        device: "R-C-G-E-O-I-P — 'Real Chefs Grill Every Onion In Pans'",
         explanation:
           "**R**evenue − **C**ost of Sales = **G**ross Profit − **E**xpenses = **O**perating Profit − **I**nterest & Tax = **P**rofit for the Year.",
       },

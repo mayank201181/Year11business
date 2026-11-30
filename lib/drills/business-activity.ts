@@ -376,7 +376,7 @@ export const drills: Drill[] = [
 
       if (tier === 2) {
         return {
-          prompt: `**${firm} Ltd** employs **${staff} workers** on an average annual salary of **£${big(avgWage)}**. Current annual operating profit is **£${big(curOpProfit)}**. Trade union representatives negotiate a **${wageRisePct}% pay rise** for all staff. Assuming revenue and other costs stay constant in the short run, calculate **new operating profit** in £.`,
+          prompt: `**${firm} Ltd** employs **${staff} workers** on an average annual salary of **£${big(avgWage)}**. Current annual operating profit is **£${big(curOpProfit)}**. Trade union representatives negotiate a **${wageRisePct}% pay rise** for all staff. Assuming revenue and other costs stay constant in the short run, calculate **new operating profit** in £ (use a minus sign for a loss).`,
           answer: { type: "number", value: newOpProfit, display: `£${big(newOpProfit)}` },
           solution: [
             `Current annual wage bill = ${staff} × £${big(avgWage)} = £${big(wageBill)}.`,
@@ -403,7 +403,7 @@ export const drills: Drill[] = [
       const revGain = clean((curRev * revGainPct) / 100);
       const netProfitAfterBoth = curOpProfit - extraWage + revGain;
       return {
-        prompt: `**${firm} Ltd** (${staff} employees on **£${big(avgWage)}** average pay; current revenue **£${big(curRev)}**; current operating profit **£${big(curOpProfit)}**) awards a **${wageRisePct}% pay rise**. Higher morale cuts staff mistakes and lifts annual revenue by **${revGainPct}%** with zero extra material costs. Calculate **${firm} Ltd**'s new operating profit, in £.`,
+        prompt: `**${firm} Ltd** (${staff} employees on **£${big(avgWage)}** average pay; current revenue **£${big(curRev)}**; current operating profit **£${big(curOpProfit)}**) awards a **${wageRisePct}% pay rise**. Higher morale cuts staff mistakes and lifts annual revenue by **${revGainPct}%** with zero extra material costs. Calculate **${firm} Ltd**'s new operating profit, in £ (use a minus sign for a loss).`,
         answer: { type: "number", value: netProfitAfterBoth, display: `£${big(netProfitAfterBoth)}` },
         solution: [
           `Extra wage cost = (${staff} × £${big(avgWage)}) × ${wageRisePct}% = £${big(wageBill)} × ${wageRisePct}% = £${big(extraWage)}.`,

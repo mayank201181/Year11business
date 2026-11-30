@@ -2042,7 +2042,7 @@ export const SHORTS: ShortClip[] = [
     "index": 4,
     "totalInTopic": 4,
     "title": "Profit Rich, Cash Broke — Part 4",
-    "summary": "Dad celebrates ten thousand pounds of paper profit on ninety-day credit while his bank account hits zero on rent day—and he bought a van on an overdraft! Vani, Ledger and Examiner Sterling master finance sources, cash-flow forecasts and break-even.",
+    "summary": "Dad celebrates ten thousand pounds of sales on ninety-day credit while his bank account is overdrawn on rent day—and he bought a van on an overdraft! Vani, Ledger and Examiner Sterling master finance sources, cash-flow forecasts and break-even.",
     "startSec": 325.3,
     "endSec": 405.1,
     "durationSec": 79.8,
@@ -2740,7 +2740,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 292.96,
         "who": "Examiner Sterling",
-        "text": "Use AO2 context, two step chains, and A J I M evaluation, and Vanishree will smash Edexcel 4BS1!"
+        "text": "Use AO2 context, two step chains, and A J I M evaluation, and you will smash Edexcel 4BS1!"
       },
       {
         "t": 302.46,
@@ -2775,7 +2775,7 @@ export const SHORTS: ShortClip[] = [
     "index": 4,
     "totalInTopic": 4,
     "title": "Just In Time For Chaos — Part 4",
-    "summary": "Dad launches fifty-pound Glow-in-the-Dark Banana Soup without asking a single customer, runs zero buffer stock under Just-in-Time during a port strike, and only checks quality after customers gag. Vani, Ledger and Examiner Sterling unite Marketing and Operations for the Season Finale!",
+    "summary": "Dad launches fifty-pound Glow-in-the-Dark Banana Soup without asking a single customer, runs zero buffer stock under Just-in-Time during a motorway closure, and only checks quality after customers gag. Vani, Ledger and Examiner Sterling unite Marketing and Operations for the Season Finale!",
     "startSec": 320.6,
     "endSec": 387.8,
     "durationSec": 67.2,

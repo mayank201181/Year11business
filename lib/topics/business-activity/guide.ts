@@ -545,7 +545,7 @@ Examiners accept four valid size metrics:
         back: "**Valid:** number of employees, revenue/turnover, capital employed, market share. **Invalid:** **profit** (depends on efficiency and market cycle, not scale!).",
       },
       {
-        front: "What does AJIM stand for in 9-mark (Assess) and 12-mark (Evaluate) Edexcel 4BS1 answers?",
+        front: "What does AJIM stand for in 9-mark (Justify) and 12-mark (Evaluate) Edexcel 4BS1 answers?",
         back: "**A**nswer the question directly → **J**ustify with two sided chains of reasoning in case-study context → **I**t depends on (key contingency/time horizon) → **M**ost important factor weighing why your chosen option wins.",
       },
     ],
@@ -559,7 +559,7 @@ Examiners accept four valid size metrics:
       "Classify businesses into **primary, secondary and tertiary** sectors, calculate sector % shares, and explain **industrialisation**, **de-industrialisation** and **interdependence**.",
       "Evaluate causes of **business success and failure** for both new start-ups (cash-flow insolvency, under-capitalisation, poor research) and established firms (failure to innovate, competition, external shocks).",
       "Master **Edexcel 4BS1 AO1–AO4 Command Words**: *State/Define* (AO1 pure recall, no context needed on generic stems), *Outline* (2 marks: 1 point + **1 case-study AO2 link**!), *Explain* (3 marks: 1 point + 2 linked AO3 steps, generic unless the business is named), *Analyse* (6 marks: 2 developed chains **in AO2 context**).",
-      "Nail **9-mark (*Assess*)** and **12-mark (*Evaluate*)** essays using **AJIM**: balanced pros & cons anchored tightly to the case study's numbers, staff count and product, capped by an *'It depends on...'* judgement!",
+      "Nail **9-mark (*Justify*)** and **12-mark (*Evaluate*)** essays using **AJIM**: balanced pros & cons anchored tightly to the case study's numbers, staff count and product, capped by an *'It depends on...'* judgement!",
     ],
     misconceptions: [
       {
@@ -583,7 +583,7 @@ Examiners accept four valid size metrics:
         right: "Write instead (Grade 9): 'A social enterprise is a **commercial trading business** that generates revenue by selling goods or services competitively, but reinvests the majority of its profit into a social or environmental mission rather than paying maximum dividends.'",
       },
       {
-        wrong: "Never write generic textbook sentences like 'This increases sales, customers and revenue for the business' on 2-mark Outline, 6-mark Analyse, 9-mark Assess or 12-mark Evaluate questions.",
+        wrong: "Never write generic textbook sentences like 'This increases sales, customers and revenue for the business' on 2-mark Outline, 6-mark Analyse, 9-mark Justify or 12-mark Evaluate questions.",
         right: "Write instead (Grade 9): 'Weave **AO2 case-study context** into every paragraph — quote the exact product (e.g. artisan sourdough loaves), employee count (14 bakers), competitor threat, or financial figures from the extract so your answer could ONLY apply to that business!'",
       },
       {
@@ -596,7 +596,7 @@ Examiners accept four valid size metrics:
       "**Confusing 3-mark *Explain* rules:** Standard 4BS1 *'Explain one advantage of being a sole trader (3)'* does NOT name the case-study firm — it requires 1 point + **2 linked strands of reasoning** (e.g. keeps 100% of profit → no need to consult partners → faster decision-making). Don't stop after one 'because'!",
       "**Mixing up Franchisor and Franchisee:** Circle the last two letters (`-OR` vs `-EE`) in the question stem before writing a single word.",
       "**Saying 'unlimited liability means you lose everything':** Be precise — write *'owners have no separate legal identity from the business, so personal assets (such as their house or savings) can be seized to settle unpaid business debts'*.",
-      "**Writing one-sided 9-mark (*Assess*) or 12-mark (*Evaluate*) essays:** Without counter-arguments AND a weighed **AJIM** conclusion (*It depends on...*), examiners cap your response below the top level band even if your knowledge is accurate.",
+      "**Writing one-sided 9-mark (*Justify*) or 12-mark (*Evaluate*) essays:** Without counter-arguments AND a weighed **AJIM** conclusion (*It depends on...*), examiners cap your response below the top level band even if your knowledge is accurate.",
       "**Treating Cash and Profit as identical when explaining business failure:** Always specify **cash-flow insolvency** (inability to pay short-term payables/wages on time despite profitable credit sales).",
       "**Recommending equal profit splits without mentioning a Deed of Partnership:** Always cite a **Deed of Partnership** as the legal tool to prevent partner disputes over workload, capital and profit share.",
       "**Assuming non-financial objectives mean zero need for profit:** Even social enterprises and lifestyle sole traders must cover total costs (**break even / survive**) over time to stay solvent!",

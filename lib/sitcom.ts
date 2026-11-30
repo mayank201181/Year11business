@@ -58,7 +58,7 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "topicId": "sources-cashflow-breakeven",
     "topicShort": "Cash Flow & Break-Even",
     "title": "Profit Rich, Cash Broke",
-    "logline": "Dad celebrates ten thousand pounds of paper profit on ninety-day credit while his bank account hits zero on rent day—and he bought a van on an overdraft! Vani, Ledger and Examiner Sterling master finance sources, cash-flow forecasts and break-even.",
+    "logline": "Dad celebrates ten thousand pounds of sales on ninety-day credit while his bank account is overdrawn on rent day—and he bought a van on an overdraft! Vani, Ledger and Examiner Sterling master finance sources, cash-flow forecasts and break-even.",
     "durationSec": 405,
     "src": "/videos/sources-cashflow-breakeven.mp4",
     "poster": "/videos/posters/sources-cashflow-breakeven.jpg"
@@ -78,7 +78,7 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "topicId": "marketing-and-operations",
     "topicShort": "Marketing & Operations",
     "title": "Just In Time For Chaos",
-    "logline": "Dad launches fifty-pound Glow-in-the-Dark Banana Soup without asking a single customer, runs zero buffer stock under Just-in-Time during a port strike, and only checks quality after customers gag. Vani, Ledger and Examiner Sterling unite Marketing and Operations for the Season Finale!",
+    "logline": "Dad launches fifty-pound Glow-in-the-Dark Banana Soup without asking a single customer, runs zero buffer stock under Just-in-Time during a motorway closure, and only checks quality after customers gag. Vani, Ledger and Examiner Sterling unite Marketing and Operations for the Season Finale!",
     "durationSec": 388,
     "src": "/videos/marketing-and-operations.mp4",
     "poster": "/videos/posters/marketing-and-operations.jpg"

@@ -42,7 +42,7 @@ export const extras: TopicExtras = {
         "Count how many critical numbers/facts survived intact in the Tall vs Flat structure!",
       ],
       maths:
-        "If each layer transmits 90% of detail accurately, after 1 link {{0.9^1 = 90%}} survives, whereas after 6 links {{0.9^6 = 53.1%}} survives — nearly half the message is distorted!",
+        "If each layer transmits 90% of detail accurately, after 1 link {{0.9^1 = 90%}} survives, whereas after the 5 links of a 6-layer chain {{0.9^5 = 59.0%}} survives — about two-fifths of the message is distorted!",
     },
   ],
   history: {

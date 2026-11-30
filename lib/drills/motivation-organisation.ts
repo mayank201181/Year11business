@@ -100,7 +100,7 @@ export const drills: Drill[] = [
       if (tier === 2) {
         // Turnover cost calculation
         const staff = rng.pick([40, 50, 60, 80, 120, 150, 200, 250]);
-        const pct = rng.pick([10, 15, 20, 25, 30]);
+        const pct = rng.pick([10, 20, 30, 40]);
         const leavers = (staff * pct) / 100;
         const costPer = rng.int(12, 38) * 100;
         const totalCost = leavers * costPer;
@@ -494,7 +494,7 @@ export const drills: Drill[] = [
         const hubCost = rng.int(15, 65) * 100;
         const netSave = round2(grossSave - hubCost);
         return {
-          prompt: `Across **${branches} stores**, **${firm}** spends **£${spendPer.toLocaleString("en-GB")} per store per month** under decentralised buying. Moving to **centralised** Head Office purchasing cuts supplier prices by **${discPct}%**, while central van distribution costs **£${hubCost.toLocaleString("en-GB")} per month**. Calculate the **net monthly saving** in £.`,
+          prompt: `Across **${branches} stores**, **${firm}** spends **£${spendPer.toLocaleString("en-GB")} per store per month** under decentralised buying. Moving to **centralised** Head Office purchasing cuts supplier prices by **${discPct}%**, while central van distribution costs **£${hubCost.toLocaleString("en-GB")} per month**. Calculate the **net monthly saving** in £ (use a minus sign if centralising costs more).`,
           answer: { type: "number", value: netSave, display: `£${netSave.toLocaleString("en-GB")}` },
           hint: "Calculate the gross bulk-buying discount across all stores, then subtract the monthly central distribution cost.",
           solution: [

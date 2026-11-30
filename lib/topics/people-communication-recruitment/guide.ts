@@ -416,7 +416,7 @@ Governments pass **employment legislation** to protect workers from exploitation
       "Explain selection tools (**CVs, application forms, shortlisting, interviews, aptitude/psychometric tests, references**).",
       "Evaluate **Induction**, **On-the-job** and **Off-the-job** training across direct fees, lost output, bad habits, specialist expertise and poaching risk.",
       "Analyse **employment legislation** impacts: anti-discrimination (gender, race, disability, age, religion), National Minimum/Living Wage, Health & Safety, and unfair dismissal.",
-      "Apply **Edexcel 4BS1 Command Words**: *State* (1), *Outline* (2 = point + **AO2 context**), *Explain* (3 = 1 point + 2 linked AO3 steps), *Analyse* (6 = 2 contextual chains), *Assess* (9) & *Evaluate* (12).",
+      "Apply **Edexcel 4BS1 Command Words**: *State* (1), *Outline* (2 = point + **AO2 context**), *Explain* (3 = 1 point + 2 linked AO3 steps), *Analyse* (6 = 2 contextual chains), *Justify* (9) & *Evaluate* (12).",
       "Deploy **AJIM** in 9/12-mark HR essays — e.g. weighing recruitment/training upfront costs against long-term **labour productivity** and **staff retention**!",
     ],
     misconceptions: [
