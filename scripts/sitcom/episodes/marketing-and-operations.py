@@ -3,7 +3,7 @@
 
 EP = dict(
     topic="marketing-and-operations",
-    logline="Dad launches fifty-pound Glow-in-the-Dark Banana Soup without asking a single customer, runs zero buffer stock under Just-in-Time during a port strike, and only checks quality after customers gag. "
+    logline="Dad launches fifty-pound Glow-in-the-Dark Banana Soup without asking a single customer, runs zero buffer stock under Just-in-Time during a motorway closure, and only checks quality after customers gag. "
             "Vani, Ledger and Examiner Sterling unite Marketing and Operations for the Season Finale!"
 )
 
@@ -149,7 +149,7 @@ L("teacher", "Two, never praise Just in Time without checking supplier reliabili
   boardClear=True, board="TRAP: Evaluate JIT supplier reliability!", diagram=D_TRAP7)
 L("vani", "Three, separate end of line Quality Control from every stage T Q M, weighing zero waste against staff training costs!", mood="happy", shot="close",
   board="TQM: zero waste & brand ↑ vs training cost")
-L("teacher", "Use A O two context, two step chains, and A J I M evaluation, and Vanishree will smash Edexcel four B S one!", mood="excited", shot="close", gap=0.5)
+L("teacher", "Use A O two context, two step chains, and A J I M evaluation, and you will smash Edexcel four B S one!", mood="excited", shot="close", gap=0.5)
 
 # ---------------- BUTTON ----------------
 scene("living", [("vani", 260), ("mum", 580), ("dad", 920)])

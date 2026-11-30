@@ -3,7 +3,7 @@
 
 EP = dict(
     topic="sources-cashflow-breakeven",
-    logline="Dad celebrates ten thousand pounds of paper profit on ninety-day credit while his bank account hits zero on rent day—and he bought a van on an overdraft! "
+    logline="Dad celebrates ten thousand pounds of sales on ninety-day credit while his bank account is overdrawn on rent day—and he bought a van on an overdraft! "
             "Vani, Ledger and Examiner Sterling master finance sources, cash-flow forecasts and break-even."
 )
 
