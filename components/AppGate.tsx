@@ -7,12 +7,16 @@ import { AuthGate } from "./AuthGate";
 import { ProfilePicker } from "./ProfilePicker";
 import { SiteHeader, MobileNav } from "./SiteHeader";
 import { ErrorBoundary } from "./ErrorBoundary";
+import { NameGate } from "./NameGate";
+
+/** Repo name, reported with the visit log. */
+const APP_NAME = "Year11business";
 
 function Loading() {
   return (
     <div className="flex min-h-[60vh] flex-col items-center justify-center gap-3 text-ink-2" role="status">
       <div className="h-10 w-10 animate-spin rounded-full border-4 border-brand-soft border-t-brand" aria-hidden />
-      <span>Opening Vanishree&apos;s IGCSE Business Studio…</span>
+      <span>Opening your IGCSE Business Studio…</span>
     </div>
   );
 }
@@ -55,7 +59,14 @@ export function AppGate({ children }: { children: ReactNode }) {
   else body = children;
   const showChrome = status === "ready" || status === "anon" || (status === "no-profile" && parentRoute);
   return (
-    <>
+    <NameGate
+      app={APP_NAME}
+      fallback={
+        <main className="mx-auto w-full max-w-5xl px-4 pt-4 pb-12">
+          <Loading />
+        </main>
+      }
+    >
       {showChrome ? (
         <ErrorBoundary silent>
           <SiteHeader />
@@ -68,6 +79,6 @@ export function AppGate({ children }: { children: ReactNode }) {
         </ErrorBoundary>
       ) : null}
       {authModalOpen ? <AuthGate onClose={closeAuthModal} /> : null}
-    </>
+    </NameGate>
   );
 }

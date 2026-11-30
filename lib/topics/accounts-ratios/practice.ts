@@ -643,7 +643,7 @@ export const practice: TopicPractice = {
           guideRef: "roce-performance",
           marks: 6,
           question:
-            "A local gym chain achieved a **ROCE of 13.5%** in 2025 when bank savings interest rates were **4.5%**. Justify whether the directors should rely on this ROCE figure alone before opening three new gyms. (6 marks)",
+            "A local gym chain achieved a **ROCE of 13.5%** in 2025 when bank savings interest rates were **4.5%**. Justify whether the directors should rely on this ROCE figure alone before opening three new gyms. (6 marks — shortened practice; in the 4BS1 exam a Justify question carries 9 marks)",
           modelAnswer:
             "Earning 13.5% triples the 4.5% risk-free bank deposit benchmark, proving existing gym equipment and long-term capital generate a strong operating return. However, published ROCE is historical and ignores liquidity: if cash is tied up or overdrafts are stretched, funding three new sites could trigger insolvency. Ultimately, directors must check acid-test liquidity, local competitor openings and staff retention alongside ROCE before expanding.",
           markScheme: [
@@ -1055,7 +1055,7 @@ export const practice: TopicPractice = {
           guideRef: "roce-performance",
           marks: 6,
           question:
-            "Evaluate whether **cutting overhead marketing and staff training budgets** is the best way for a luxury hotel chain to improve its **Operating Profit Margin and ROCE**. (6 marks)",
+            "Evaluate whether **cutting overhead marketing and staff training budgets** is the best way for a luxury hotel chain to improve its **Operating Profit Margin and ROCE**. (6 marks — shortened practice; in the 4BS1 exam an Evaluate question carries 12 marks)",
           modelAnswer:
             "Trimming training and marketing overheads immediately lowers annual expenses, boosting operating profit and lifting both OPM and ROCE in the short run without extra capital employed. However, five-star hotel guests pay premium inelastic room rates for impeccable personal service; under-trained concierge teams damage TripAdvisor reviews and occupancy. Ultimately, efficiency savings in back-office energy or admin beat cutting guest-facing training, because service quality sustains long-term luxury revenue.",
           markScheme: [
@@ -1314,7 +1314,7 @@ export const practice: TopicPractice = {
       guideRef: "liquidity-ratios",
       marks: 6,
       question:
-        "Two clothing retailers are up for sale. **TrendFast** has **ROCE of 21%** and an **Acid-Test Ratio of 0.35 : 1**. **ClassicWear** has **ROCE of 11%** and an **Acid-Test Ratio of 1.25 : 1**. Evaluate which company is the safer acquisition for a risk-averse investor. (6 marks)",
+        "Two clothing retailers are up for sale. **TrendFast** has **ROCE of 21%** and an **Acid-Test Ratio of 0.35 : 1**. **ClassicWear** has **ROCE of 11%** and an **Acid-Test Ratio of 1.25 : 1**. Evaluate which company is the safer acquisition for a risk-averse investor. (6 marks — shortened practice; in the 4BS1 exam an Evaluate question carries 12 marks)",
       modelAnswer:
         "TrendFast delivers superior capital efficiency at 21%, nearly doubling ClassicWear's return per pound invested. However, an acid-test of 0.35 : 1 signals severe illiquidity, likely caused by fast-fashion garments piling up unsold while supplier payables fall due. For a risk-averse buyer, ClassicWear is the wiser choice: its 11% return still comfortably beats bank deposit rates while 1.25 : 1 liquid cover shields against sudden insolvency, provided accounts were not window-dressed.",
       markScheme: [

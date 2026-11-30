@@ -21,7 +21,6 @@ const DAY_LONG = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Satur
 /** A day counts towards the weekly goal after an answer or two minutes on task. */
 const ACTIVE_MS = 2 * 60 * 1000;
 const GUEST_NOTE_KEY = "y11bus.guestNote.dismissed";
-const BDAY_NOTE_KEY = "y11bus.bday.dismissed";
 const TIP_PREFIX = "y11bus.tip.";
 
 const QUICK_LINKS = [
@@ -310,7 +309,6 @@ export function HomeDashboard({ summaries }: { summaries: TopicSummary[] }) {
   const tipKey = `${TIP_PREFIX}${today}`;
   const tipHidden = useDismissed("local", tipKey);
   const guestNoteHidden = useDismissed("session", GUEST_NOTE_KEY);
-  const bdayHidden = useDismissed("local", BDAY_NOTE_KEY);
 
   // ---- today ----
   const daily = data.daily[today];
@@ -387,7 +385,7 @@ export function HomeDashboard({ summaries }: { summaries: TopicSummary[] }) {
   // ---- focus topics ----
   const focusList = focusTopics.map((id) => byId.get(id)).filter((s): s is TopicSummary => !!s?.ready);
 
-  const name = activeProfile?.name ?? "Vanishree";
+  const name = activeProfile?.name ?? "there";
   const avatar = activeProfile?.avatar ?? "💼";
   const showGuestNote = mode === "guest" && accountsAvailable && !guestNoteHidden;
 
@@ -419,21 +417,6 @@ export function HomeDashboard({ summaries }: { summaries: TopicSummary[] }) {
           ) : null}
         </div>
       </header>
-
-      {/* ------------------------------------------------ birthday gift note */}
-      {!bdayHidden ? (
-        <div role="note" className="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-2xl border border-brand/30 bg-gradient-to-r from-brand-soft via-surface to-accent-soft px-4 py-3 text-sm text-ink shadow-sm">
-          <span aria-hidden className="text-2xl">
-            🎂
-          </span>
-          <p className="min-w-0 flex-1 basis-60">
-            <strong className="font-extrabold">Happy Birthday, Vanishree!</strong> Your custom Edexcel 4BS1 Business Studio is ready — zero login, saved automatically on your iPad/laptop, with interactive finance labs, <em>Boardroom Bananas</em> sitcoms, and every Grade 9 exam mark-saver built in.
-          </p>
-          <button type="button" className="btn btn-ghost h-9 w-9 p-0" onClick={() => dismiss("local", BDAY_NOTE_KEY)} aria-label="Hide birthday banner">
-            <span aria-hidden>✕</span>
-          </button>
-        </div>
-      ) : null}
 
       {/* ------------------------------------------------ Grade 9 Exam Marks-Saver Spotlight */}
       <section aria-labelledby="marksaver-h" className="card border-l-4 border-brand p-4 sm:p-5">

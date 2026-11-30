@@ -632,7 +632,7 @@ export const practice: TopicPractice = {
           guideRef: "production-lean-jit",
           marks: 6,
           question:
-            "A successful 15-employee handmade leather-boot workshop has a 6-week waiting list. Evaluate whether it should switch from **Job production** to **Batch production** using semi-automated cutting machines. (6 marks)",
+            "A successful 15-employee handmade leather-boot workshop has a 6-week waiting list. Evaluate whether it should switch from **Job production** to **Batch production** using semi-automated cutting machines. (6 marks — shortened practice; in the 4BS1 exam an Evaluate question carries 12 marks)",
           modelAnswer:
             "Switching to batch production with cutting machinery raises boot output per cobbler and lowers average unit cost, clearing the six-week waiting list to capture waiting revenue. However, investing in leather-cutting machines drains cash reserves, and standardised sizes risk diluting the bespoke handmade USP that justifies premium inelastic prices. Ultimately, using batch cutting for standard boot soles while keeping hand-stitched custom uppers balances capacity growth with artisan brand equity.",
           markScheme: [
@@ -1049,7 +1049,7 @@ export const practice: TopicPractice = {
           guideRef: "economies-scale-quality",
           marks: 6,
           question:
-            "Evaluate whether introducing **Total Quality Management (TQM)** is more effective than **penetration pricing** for an electric-vehicle Plc entering the European family-car market. (6 marks)",
+            "Evaluate whether introducing **Total Quality Management (TQM)** is more effective than **penetration pricing** for an electric-vehicle Plc entering the European family-car market. (6 marks — shortened practice; in the 4BS1 exam an Evaluate question carries 12 marks)",
           modelAnswer:
             "Penetration pricing undercuts established petrol and EV rivals to win rapid mass-market share and unlock flow-production economies of scale. However, families spending £30,000 prioritize battery safety and reliability; low prices squeeze gross profit margins and fail if battery recalls destroy trust. Ultimately, embedding zero-defect TQM across battery cells and assembly is decisive first, because safety credibility makes demand more inelastic and sustains long-term market share.",
           markScheme: [
@@ -1303,7 +1303,7 @@ export const practice: TopicPractice = {
       guideRef: "marketing-mix-4ps",
       marks: 6,
       question:
-        "**VelvetCocoa Plc** sells luxury boxed Belgian chocolates in mature UK gift shops (**Cash Cow**). Sales growth has stalled at 1% a year. Evaluate whether launching a **low-price supermarket snack bar** under the *VelvetCocoa* brand is better than **expanding luxury online gifting into Japan and South Korea** as an extension strategy. (6 marks)",
+        "**VelvetCocoa Plc** sells luxury boxed Belgian chocolates in mature UK gift shops (**Cash Cow**). Sales growth has stalled at 1% a year. Evaluate whether launching a **low-price supermarket snack bar** under the *VelvetCocoa* brand is better than **expanding luxury online gifting into Japan and South Korea** as an extension strategy. (6 marks — shortened practice; in the 4BS1 exam an Evaluate question carries 12 marks)",
       modelAnswer:
         "Launching a budget supermarket bar unlocks mass-market volume and flow-production economies of scale rapidly in domestic aisles. However, stamping the VelvetCocoa name onto cheap everyday snacks clashes violently with its luxury 4Ps positioning, eroding exclusivity and making core gift-box demand more price elastic. Ultimately, exporting luxury gift boxes online into wealthy Japanese and Korean gifting cultures is superior: it extends the product life cycle while preserving brand equity and wide gross profit margins.",
       markScheme: [

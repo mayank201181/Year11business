@@ -2,11 +2,13 @@
 // Optional Cloud Family Sync modal over the running zero-login app — never blocks local study.
 import { useEffect, useState } from "react";
 import { useStore } from "@/lib/store";
+import { useVisitorName } from "./NameGate";
 
 type Tab = "welcome" | "login" | "signup";
 
 export function AuthGate({ onClose }: { onClose?: () => void }) {
   const { login, signup, startGuest, closeAuthModal, accountsAvailable } = useStore();
+  const who = useVisitorName();
   const dismiss = onClose ?? closeAuthModal;
   const [tab, setTab] = useState<Tab>("welcome");
   const [name, setName] = useState("");
@@ -60,7 +62,7 @@ export function AuthGate({ onClose }: { onClose?: () => void }) {
             Optional Cloud Family Sync
           </h2>
           <p className="mt-1.5 text-sm text-ink-2">
-            Your progress is already saved automatically on this device for <strong>Vanishree</strong>. Sign in only if you want cross-device cloud backup.
+            Your progress is already saved automatically on this device{who ? <> for <strong>{who}</strong></> : null}. Sign in only if you want cross-device cloud backup.
           </p>
         </div>
 
@@ -88,7 +90,7 @@ export function AuthGate({ onClose }: { onClose?: () => void }) {
                 dismiss();
               }}
             >
-              Continue on this device (Vanishree)
+              {who ? `Continue on this device (${who})` : "Continue on this device"}
             </button>
           </div>
         ) : (
