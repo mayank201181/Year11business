@@ -557,7 +557,7 @@ export const drills: Drill[] = [
       const naiveProfit = oldQty * newContrib - fc;
 
       return {
-        prompt: `**${firm}** (**FC = £${fc.toLocaleString("en-GB")}**, **VC = £${vc}/unit**) raises Selling Price from **£${oldSP} to £${newSP}**. As some customers switch to rivals, monthly sales fall from **${oldQty.toLocaleString("en-GB")}** down to **${newQty.toLocaleString("en-GB")} ${item}**. Calculate **${firm}**'s **new monthly profit (or loss)** in £.`,
+        prompt: `**${firm}** (**FC = £${fc.toLocaleString("en-GB")}**, **VC = £${vc}/unit**) raises Selling Price from **£${oldSP} to £${newSP}**. As some customers switch to rivals, monthly sales fall from **${oldQty.toLocaleString("en-GB")}** down to **${newQty.toLocaleString("en-GB")} ${item}**. Calculate **${firm}**'s **new monthly profit (or loss)** in £ *(include a minus sign if negative)*.`,
         answer: {
           type: "number",
           value: newProfit,
@@ -572,7 +572,7 @@ export const drills: Drill[] = [
         traps: [
           {
             spec: { type: "number", value: naiveProfit },
-            feedback: `You used the OLD quantity (${oldQty}) — elastic demand reduced actual sales to ${newQty} units!`,
+            feedback: `You used the OLD quantity (${oldQty}) — the price rise reduced actual sales to ${newQty} units!`,
           },
         ],
       };

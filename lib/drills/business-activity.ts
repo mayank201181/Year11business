@@ -1,6 +1,9 @@
 import type { Drill } from "./types.ts";
 import { big, clean, roundTo } from "./helpers.ts";
 
+/** £ amount with the minus sign before the £: −£12,000. */
+const signedGbp = (n: number) => `${n < 0 ? "−" : ""}£${big(Math.abs(n))}`;
+
 const FIRMS = [
   "Maple Bakehouse",
   "Harbour Cycles",
@@ -208,7 +211,6 @@ export const drills: Drill[] = [
       const curSales = rng.int(10, 35) * 10000;
       const neededSales = clean((nextMarket * targetShare) / 100);
       if (neededSales <= curSales) {
-        const adjustedNeeded = curSales + 120000;
         const simpleMarket = rng.pick([3000000, 5000000, 6000000]);
         const shareReq = rng.pick([15, 20, 25]);
         const reqRev = clean((simpleMarket * shareReq) / 100);
@@ -221,7 +223,7 @@ export const drills: Drill[] = [
           hint: `Find ${shareReq}% of the £${big(simpleMarket)} forecast market.`,
           traps: [
             {
-              spec: { type: "number", value: adjustedNeeded },
+              spec: { type: "number", value: simpleMarket * shareReq },
               feedback: "Multiply total forecast market sales by the target percentage divided by 100.",
             },
           ],
@@ -377,11 +379,11 @@ export const drills: Drill[] = [
       if (tier === 2) {
         return {
           prompt: `**${firm} Ltd** employs **${staff} workers** on an average annual salary of **£${big(avgWage)}**. Current annual operating profit is **£${big(curOpProfit)}**. Trade union representatives negotiate a **${wageRisePct}% pay rise** for all staff. Assuming revenue and other costs stay constant in the short run, calculate **new operating profit** in £ (use a minus sign for a loss).`,
-          answer: { type: "number", value: newOpProfit, display: `£${big(newOpProfit)}` },
+          answer: { type: "number", value: newOpProfit, display: signedGbp(newOpProfit) },
           solution: [
             `Current annual wage bill = ${staff} × £${big(avgWage)} = £${big(wageBill)}.`,
             `Extra cost of a ${wageRisePct}% pay rise = £${big(wageBill)} × ${wageRisePct}% = £${big(extraWage)}.`,
-            `New operating profit = £${big(curOpProfit)} − £${big(extraWage)} = **£${big(newOpProfit)}**.`,
+            `New operating profit = £${big(curOpProfit)} − £${big(extraWage)} = **${signedGbp(newOpProfit)}**.`,
           ],
           hint: "Multiply staff count by average salary to get the total wage bill, take the % rise, and subtract from operating profit.",
           traps: [
@@ -404,11 +406,11 @@ export const drills: Drill[] = [
       const netProfitAfterBoth = curOpProfit - extraWage + revGain;
       return {
         prompt: `**${firm} Ltd** (${staff} employees on **£${big(avgWage)}** average pay; current revenue **£${big(curRev)}**; current operating profit **£${big(curOpProfit)}**) awards a **${wageRisePct}% pay rise**. Higher morale cuts staff mistakes and lifts annual revenue by **${revGainPct}%** with zero extra material costs. Calculate **${firm} Ltd**'s new operating profit, in £ (use a minus sign for a loss).`,
-        answer: { type: "number", value: netProfitAfterBoth, display: `£${big(netProfitAfterBoth)}` },
+        answer: { type: "number", value: netProfitAfterBoth, display: signedGbp(netProfitAfterBoth) },
         solution: [
           `Extra wage cost = (${staff} × £${big(avgWage)}) × ${wageRisePct}% = £${big(wageBill)} × ${wageRisePct}% = £${big(extraWage)}.`,
           `Extra revenue from higher morale = £${big(curRev)} × ${revGainPct}% = £${big(revGain)}.`,
-          `New operating profit = £${big(curOpProfit)} − £${big(extraWage)} + £${big(revGain)} = **£${big(netProfitAfterBoth)}**.`,
+          `New operating profit = £${big(curOpProfit)} − £${big(extraWage)} + £${big(revGain)} = **${signedGbp(netProfitAfterBoth)}**.`,
         ],
         hint: "Adjust current operating profit by subtracting the extra wage bill cost and adding the extra revenue gained.",
         traps: [

@@ -633,7 +633,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       marks: 9,
       question:
-        "**PeakTrail Custom Bikes** (11 employees) plans to invest £24,000 in welding jigs to launch a titanium gravel bike priced at £2,800. Partner Dev constructs a **break-even chart** showing a break-even point of 20 bikes per year and a forecast Margin of Safety of 12 bikes.\n\n**Assess** the usefulness of break-even analysis to PeakTrail Custom Bikes when making this launch decision. *(9 marks)*",
+        "**PeakTrail Custom Bikes** (11 employees) plans to invest £24,000 in welding jigs to launch a titanium gravel bike priced at £2,800. Partner Dev constructs a **break-even chart** showing a break-even point of 20 bikes per year and a forecast Margin of Safety of 12 bikes.\n\n**Justify** whether PeakTrail Custom Bikes should make this launch decision using the break-even analysis alone, or carry out further research and forecasting first. *(9 marks)*",
       hints: [
         "Analyse the *benefits* (visual target of 20 bikes, Margin of Safety cushion of 12 bikes = 37.5% buffer, quick 'what-if' modelling if titanium tubing prices rise and bank loan persuasion).",
         "Analyse the *limitations* in context (assumes every bike is sold at one identical £2,800 price whereas custom bikes vary in spec/discounts; assumes linear variable costs; static snapshot ignoring seasonal cycling demand), then weigh up an overall judgement!",

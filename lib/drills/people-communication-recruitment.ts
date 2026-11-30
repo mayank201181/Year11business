@@ -1,6 +1,9 @@
 import type { Drill } from "./types.ts";
 import { big, clean, roundTo } from "./helpers.ts";
 
+/** £ amount with the minus sign before the £: −£12,000. */
+const signedGbp = (n: number) => `${n < 0 ? "−" : ""}£${big(Math.abs(n))}`;
+
 const FIRMS = [
   "Harbour Dental",
   "Velo Courier",
@@ -401,11 +404,11 @@ export const drills: Drill[] = [
       const netSaved = roundTo(grossSaved - softwareSub, 2);
       return {
         prompt: `Poor horizontal communication between sales and warehouse staff at **${firm} Ltd** caused **${wrongOrdersBefore} dispatch errors** last year, costing **£${costPerError} per error** to fix. Installing a shared cloud intranet & two-way feedback scanner costs **£${big(softwareSub)}/year** and cuts dispatch errors by **${cutPct}%**. Calculate the **net annual cost saving (£)** (use a minus sign if the system costs more than it saves).`,
-        answer: { type: "number", value: netSaved, tolerance: 0.01, display: `£${big(netSaved)}` },
+        answer: { type: "number", value: netSaved, tolerance: 0.01, display: signedGbp(netSaved) },
         solution: [
           `Dispatch errors eliminated = ${wrongOrdersBefore} × ${cutPct}% = ${errorsAvoided} errors.`,
           `Gross error-rework money saved = ${errorsAvoided} × £${costPerError} = £${big(grossSaved)}.`,
-          `Subtract £${big(softwareSub)} annual software subscription: £${big(grossSaved)} − £${big(softwareSub)} = **£${big(netSaved)}**.`,
+          `Subtract £${big(softwareSub)} annual software subscription: £${big(grossSaved)} − £${big(softwareSub)} = **${signedGbp(netSaved)}**.`,
         ],
         hint: "Find errors avoided × £ cost per error, then subtract the annual software subscription cost.",
         traps: [

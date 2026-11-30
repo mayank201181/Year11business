@@ -824,7 +824,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       marks: 9,
       question:
-        "**Cedar & Stitch Upholstery Ltd** employs 26 craftspeople restoring boutique hotel furniture. Its directors apply to a regional bank for a **£65,000 5-year expansion loan**, submitting last year's ratios:\n\n- **Operating Profit Margin**: 13.5% (up from 9.8% the year before)\n- **Current Ratio**: 1.8 : 1\n- **Acid-Test Ratio**: 0.65 : 1\n\n**Assess** how useful these financial ratios are to the bank manager when deciding whether to approve the £65,000 loan. *(9 marks)*",
+        "**Cedar & Stitch Upholstery Ltd** employs 26 craftspeople restoring boutique hotel furniture. Its directors apply to a regional bank for a **£65,000 5-year expansion loan**, submitting last year's ratios:\n\n- **Operating Profit Margin**: 13.5% (up from 9.8% the year before)\n- **Current Ratio**: 1.8 : 1\n- **Acid-Test Ratio**: 0.65 : 1\n\n**Justify** whether the bank manager should decide on the £65,000 loan using these financial ratios alone, or ask for further information before deciding. *(9 marks)*",
       hints: [
         "Explain what the ratios *do* reveal (rising OPM shows debt-servicing profitability; gap between Current Ratio 1.8 and Acid-Test 0.65 shows heavy working capital tied up in upholstery fabrics/work-in-progress!).",
         "Then critique the *limitations* of ratios alone (historical backward-looking snapshot, window dressing, missing qualitative data like hotel order book, existing gearing/collateral, economic outlook) and conclude!",

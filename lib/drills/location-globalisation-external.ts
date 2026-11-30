@@ -1,6 +1,9 @@
 import type { Drill } from "./types.ts";
 import { big, clean, roundTo } from "./helpers.ts";
 
+/** £ amount with the minus sign before the £: −£12,000. */
+const signedGbp = (n: number) => `${n < 0 ? "−" : ""}£${big(Math.abs(n))}`;
+
 const UK_FIRMS = [
   "Cotswold Knitwear",
   "Severn Robotics",
@@ -269,11 +272,11 @@ export const drills: Drill[] = [
         const profitOut = outVol * contribPerUnit - outRent - fixedStaff;
         return {
           prompt: `**${firm} Ltd** evaluates an **Out-of-Town Industrial Site** where annual rent is **£${big(outRent)}**, fixed staff wages are **£${big(fixedStaff)}**, forecast sales are **${big(outVol)} units**, and contribution per unit is **£${contribPerUnit}**. Calculate the annual **operating profit or loss** at this site, in £ (use a minus sign for a loss).`,
-          answer: { type: "number", value: profitOut, display: `£${big(profitOut)}` },
+          answer: { type: "number", value: profitOut, display: signedGbp(profitOut) },
           solution: [
             `Total contribution = ${big(outVol)} × £${contribPerUnit} = £${big(outVol * contribPerUnit)}.`,
             `Total fixed costs = £${big(outRent)} + £${big(fixedStaff)} = £${big(outRent + fixedStaff)}.`,
-            `Operating profit = £${big(outVol * contribPerUnit)} − £${big(outRent + fixedStaff)} = **£${big(profitOut)}**.`,
+            `Operating profit = £${big(outVol * contribPerUnit)} − £${big(outRent + fixedStaff)} = **${signedGbp(profitOut)}**.`,
           ],
           hint: "Total Contribution (units × £ contribution) minus Total Fixed Costs (rent + staff wages).",
           traps: [
@@ -297,9 +300,9 @@ export const drills: Drill[] = [
         prompt: `**${firm} Ltd** earns **£${contribPerUnit} contribution per unit** (fixed wages **£${big(fixedStaff)}** at both sites). **Site Central** costs **£${big(adjHighRent)}** rent and sells **${big(highStVol)} units**; **Site Park** costs **£${big(outRent)}** rent and sells **${big(outVol)} units**. Calculate the **positive difference in annual operating profit (£)** between the two sites.`,
         answer: { type: "number", value: absDiff, display: `£${big(absDiff)}` },
         solution: [
-          `Site Central profit = (${big(highStVol)} × £${contribPerUnit}) − £${big(adjHighRent)} − £${big(fixedStaff)} = £${big(actualHigh)}.`,
-          `Site Park profit = (${big(outVol)} × £${contribPerUnit}) − £${big(outRent)} − £${big(fixedStaff)} = £${big(profitOut)}.`,
-          `Difference between sites = |£${big(actualHigh)} − £${big(profitOut)}| = **£${big(absDiff)}**.`,
+          `Site Central profit = (${big(highStVol)} × £${contribPerUnit}) − £${big(adjHighRent)} − £${big(fixedStaff)} = ${signedGbp(actualHigh)}.`,
+          `Site Park profit = (${big(outVol)} × £${contribPerUnit}) − £${big(outRent)} − £${big(fixedStaff)} = ${signedGbp(profitOut)}.`,
+          `Difference between sites = |${signedGbp(actualHigh)} − ${signedGbp(profitOut)}| = **£${big(absDiff)}**.`,
         ],
         hint: "Calculate operating profit at Site Central and at Site Park, then find the £ gap between them.",
         traps: [

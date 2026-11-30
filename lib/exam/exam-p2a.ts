@@ -592,7 +592,7 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       marks: 9,
       question:
-        "**VoltDrive Motors Plc** (3,200 employees) plans to build a **£240 million solid-state battery assembly hall** in Sunderland. Existing long-term debt already stands at 48% of capital employed, and central bank interest rates are 5.25%. The Board is comparing:\n\n- **Source 1**: Raising £240 million via a **new ordinary share issue** on the stock exchange.\n- **Source 2**: Borrowing £240 million via a **10-year fixed-interest bank syndicate loan**.\n\n**Assess** which source of finance VoltDrive Motors Plc should choose. *(9 marks)*",
+        "**VoltDrive Motors Plc** (3,200 employees) plans to build a **£240 million solid-state battery assembly hall** in Sunderland. Existing long-term debt already stands at 48% of capital employed, and central bank interest rates are 5.25%. The Board is comparing:\n\n- **Source 1**: Raising £240 million via a **new ordinary share issue** on the stock exchange.\n- **Source 2**: Borrowing £240 million via a **10-year fixed-interest bank syndicate loan**.\n\n**Justify** which source of finance VoltDrive Motors Plc should choose. *(9 marks)*",
       hints: [
         "Use the crucial Paper 2 clues in the stem: **existing gearing is already 48%** and **interest rates are high at 5.25%**!",
         "Weigh Source 1 (permanent interest-free equity that lowers gearing vs dilution of existing shareholders' control/hostile takeover vulnerability + underwriting fees + future dividend expectations) against Source 2 (no ownership dilution vs heavy annual fixed interest ~£12.6m+/yr regardless of EV sales cycles), and conclude!",
@@ -807,13 +807,13 @@ export const paper: ExamPaper = {
       difficulty: "challenge",
       marks: 9,
       question:
-        "A financial newspaper warns investors to sell shares in **FreshMart Supermarkets Plc** (45,000 employees, 620 stores) because its **Acid-Test Ratio is only 0.45 : 1**, far below the textbook 1 : 1 benchmark.\n\n**Assess** whether an Acid-Test Ratio of 0.45 : 1 means FreshMart Supermarkets Plc is at serious risk of insolvency. *(9 marks)*",
+        "A financial newspaper warns investors to sell shares in **FreshMart Supermarkets Plc** (45,000 employees, 620 stores) because its **Acid-Test Ratio is only 0.45 : 1**, far below the textbook 1 : 1 benchmark.\n\n**Justify** whether investors should sell or keep their shares in FreshMart Supermarkets Plc, given its Acid-Test Ratio of 0.45 : 1. *(9 marks)*",
       hints: [
         "First show why 0.45 : 1 *looks* alarming on textbook theory (only 45p of cash/receivables per £1 of short-term debt if all suppliers demanded payment today).",
         "Then unleash the **supermarket working-capital model**: shoppers pay instant cash/debit card at checkouts (tiny receivables), grocery inventory turns into cash in days (unlike slow-moving machinery!), and giant supermarkets enjoy 60-day supplier trade credit due to buyer power!",
       ],
       modelAnswer:
-        "At face value, an Acid-Test Ratio of 0.45 : 1 sits well below the standard 1 : 1 textbook benchmark, showing FreshMart holds only 45p of cash and receivables for every £1 of current liabilities. If food suppliers lost confidence and demanded immediate cash on delivery, or if a sudden IT outage halted store checkouts, FreshMart could face an acute short-term liquidity squeeze.\n\nHowever, applying manufacturing benchmarks blindly to a 620-store supermarket chain is misleading because grocery retail operates a structurally negative working-capital cycle. Millions of shoppers pay instantly by card or cash at checkouts while perishable food inventory turns into cash within days — meaning FreshMart's inventory is almost as liquid as cash itself. Meanwhile, a 45,000-employee chain wields immense buyer power to negotiate 45-to-60-day trade credit from suppliers, inflating current liabilities interest-free long after the groceries have already been sold for cash.\n\nOverall, 0.45 : 1 does NOT signal imminent insolvency for FreshMart Supermarkets Plc, provided it is in line with rival supermarket chains and daily checkout cash inflows remain strong; investors should compare FreshMart against grocery-sector peers rather than a rigid 1 : 1 manufacturing rule.",
+        "At face value, an Acid-Test Ratio of 0.45 : 1 sits well below the standard 1 : 1 textbook benchmark, showing FreshMart holds only 45p of cash and receivables for every £1 of current liabilities. If food suppliers lost confidence and demanded immediate cash on delivery, or if a sudden IT outage halted store checkouts, FreshMart could face an acute short-term liquidity squeeze.\n\nHowever, applying manufacturing benchmarks blindly to a 620-store supermarket chain is misleading because grocery retail operates a structurally negative working-capital cycle. Millions of shoppers pay instantly by card or cash at checkouts while perishable food inventory turns into cash within days — meaning FreshMart's inventory is almost as liquid as cash itself. Meanwhile, a 45,000-employee chain wields immense buyer power to negotiate 45-to-60-day trade credit from suppliers, inflating current liabilities interest-free long after the groceries have already been sold for cash.\n\nOverall, investors should keep their shares rather than sell on this ratio alone: 0.45 : 1 does NOT signal imminent insolvency for FreshMart Supermarkets Plc, provided it is in line with rival supermarket chains and daily checkout cash inflows remain strong; investors should compare FreshMart against grocery-sector peers rather than a rigid 1 : 1 manufacturing rule.",
       markScheme: [
         {
           point: "Interprets 0.45 : 1 accurately (45p of liquid assets per £1 of current liabilities, below the 1 : 1 textbook norm).",
@@ -844,8 +844,8 @@ export const paper: ExamPaper = {
           keywords: ["peer", "rival supermarket", "trend", "sector"],
         },
         {
-          point: "Forms a clear overall judgement rejecting the newspaper's panic claim.",
-          keywords: ["overall", "does not signal", "misleading", "not at serious"],
+          point: "Forms a clear overall judgement (keep rather than sell on this ratio alone), rejecting the newspaper's panic claim.",
+          keywords: ["overall", "keep", "hold", "not sell", "does not signal", "misleading", "not at serious"],
         },
         {
           point: "Qualifies judgement (safe provided daily sales velocity holds and suppliers retain confidence).",

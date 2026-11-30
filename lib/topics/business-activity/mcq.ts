@@ -2184,7 +2184,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "On Edexcel 4BS1 **6-mark Analyse** (as well as 2-mark Outline, 9-mark Assess and 12-mark Evaluate), examiners require **woven AO2 case-study context** — naming specific products, staff counts or numbers so the paragraph could *only* fit that business. Generic *'sales, customers, revenue'* boilerplate caps marks below the top band!",
+          "On Edexcel 4BS1 **6-mark Analyse** (as well as 2-mark Outline, 9-mark Justify and 12-mark Evaluate), examiners require **woven AO2 case-study context** — naming specific products, staff counts or numbers so the paragraph could *only* fit that business. Generic *'sales, customers, revenue'* boilerplate caps marks below the top band!",
         hints: [
           "Recall the Grade 9 exam rule from the guide's Misconceptions and Must Know sections on AO2 context.",
           "Does a 6-mark Analyse question test pure generic recall, or developed chains applied to the case study?",

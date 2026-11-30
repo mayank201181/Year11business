@@ -643,7 +643,7 @@ export const practice: TopicPractice = {
           guideRef: "roce-performance",
           marks: 6,
           question:
-            "A local gym chain achieved a **ROCE of 13.5%** in 2025 when bank savings interest rates were **4.5%**. Assess whether the directors should rely on this ROCE figure alone before opening three new gyms. (6 marks)",
+            "A local gym chain achieved a **ROCE of 13.5%** in 2025 when bank savings interest rates were **4.5%**. Justify whether the directors should rely on this ROCE figure alone before opening three new gyms. (6 marks)",
           modelAnswer:
             "Earning 13.5% triples the 4.5% risk-free bank deposit benchmark, proving existing gym equipment and long-term capital generate a strong operating return. However, published ROCE is historical and ignores liquidity: if cash is tied up or overdrafts are stretched, funding three new sites could trigger insolvency. Ultimately, directors must check acid-test liquidity, local competitor openings and staff retention alongside ROCE before expanding.",
           markScheme: [

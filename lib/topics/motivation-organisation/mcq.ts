@@ -109,7 +109,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "financial-rewards",
         question:
-          "A warehouse packer is paid under a differentiated piece-rate scheme:\n\n| Weekly Output Band | Piece Rate per Box |\n|---|---|\n| First 200 boxes | £1.20 per box |\n| Every box above 200 | £1.60 per box |\n\nIf Samir packs **260 boxes** in a week, what is his gross pay?",
+          "A warehouse packer is paid under a differential piece-rate scheme:\n\n| Weekly Output Band | Piece Rate per Box |\n|---|---|\n| First 200 boxes | £1.20 per box |\n| Every box above 200 | £1.60 per box |\n\nIf Samir packs **260 boxes** in a week, what is his gross pay?",
         options: ["£312", "£336", "£392", "£416"],
         answerIndex: 1,
         hints: [

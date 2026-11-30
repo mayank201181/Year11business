@@ -51,7 +51,7 @@ const COMMAND_WORDS = [
     rule: "Develop TWO distinct points (or one deeply chained argument) anchored heavily in the business's product, finances, and market — NO evaluation/conclusion needed.",
   },
   {
-    cmd: "Assess / Justify (9m)",
+    cmd: "Justify (9m)",
     ao: "3 AO2 + 3 AO3 + 3 AO4",
     rule: "Compare Option 1 vs Option 2 (or pros vs cons) IN CONTEXT, then finish with an AJIM judgement: Answer + Justify why one wins + It Depends On + Most important factor.",
   },

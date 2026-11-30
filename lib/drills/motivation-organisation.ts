@@ -495,12 +495,12 @@ export const drills: Drill[] = [
         const netSave = round2(grossSave - hubCost);
         return {
           prompt: `Across **${branches} stores**, **${firm}** spends **£${spendPer.toLocaleString("en-GB")} per store per month** under decentralised buying. Moving to **centralised** Head Office purchasing cuts supplier prices by **${discPct}%**, while central van distribution costs **£${hubCost.toLocaleString("en-GB")} per month**. Calculate the **net monthly saving** in £ (use a minus sign if centralising costs more).`,
-          answer: { type: "number", value: netSave, display: `£${netSave.toLocaleString("en-GB")}` },
+          answer: { type: "number", value: netSave, display: `${netSave < 0 ? "−" : ""}£${Math.abs(netSave).toLocaleString("en-GB")}` },
           hint: "Calculate the gross bulk-buying discount across all stores, then subtract the monthly central distribution cost.",
           solution: [
             `Total decentralised spend = {{${branches} * ${spendPer} = ${branches * spendPer}}}.`,
             `Gross ${discPct}% discount = £${grossSave.toLocaleString("en-GB")}.`,
-            `Subtract £${hubCost.toLocaleString("en-GB")} distribution cost = **£${netSave.toLocaleString("en-GB")}**.`,
+            `Subtract £${hubCost.toLocaleString("en-GB")} distribution cost = **${netSave < 0 ? "−" : ""}£${Math.abs(netSave).toLocaleString("en-GB")}**.`,
           ],
           traps: [
             {

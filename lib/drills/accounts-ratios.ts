@@ -142,20 +142,20 @@ export const drills: Drill[] = [
     guideRef: "financial-position",
     generate(rng: Rng, tier: 1 | 2 | 3): DrillItem {
       const firm = rng.pick(FIRMS);
-      const nca = rng.int(180, 650) * 1000;
+      const nca = rng.int(300, 650) * 1000;
       const inv = rng.int(20, 90) * 1000;
       const rec = rng.int(15, 70) * 1000;
       const cash = rng.int(10, 50) * 1000;
       const ca = inv + rec + cash;
       const cl = rng.int(30, 140) * 1000;
-      const ncl = rng.int(60, 260) * 1000;
+      const ncl = rng.int(60, Math.min(260, (nca + ca - cl) / 1000 - 20)) * 1000; // keeps Net Assets positive
       const wc = ca - cl;
       const netAssets = nca + wc - ncl;
       const capEmp = netAssets + ncl; // = nca + ca - cl
 
       if (tier === 1) {
         return {
-          prompt: `${firm} holds **Current Assets of ${gbp(ca)}** and **Current Liabilities of ${gbp(cl)}** (plus Non-Current Assets of ${gbp(nca)}). Calculate **Working Capital** (in £).`,
+          prompt: `${firm} holds **Current Assets of ${gbp(ca)}** and **Current Liabilities of ${gbp(cl)}** (plus Non-Current Assets of ${gbp(nca)}). Calculate **Working Capital** (in £; use a minus sign if it is negative).`,
           answer: { type: "number", value: wc, display: gbp(wc) },
           traps: safeTraps(wc, [
             { val: ca + cl, feedback: "Subtract Current Liabilities from Current Assets (`CA − CL`), do not add!" },
