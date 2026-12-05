@@ -268,7 +268,7 @@ export function ExamView({ papers, topicTitles, practiceTopics = [] }: ExamViewP
             {[
               { n: 1, title: "Choose Paper 1 or Paper 2", text: "Small Business (< 50 staff) or Large Business (> 250 staff) — timed (90 min) or untimed." },
               { n: 2, title: "Answer everything", text: "Nothing is marked as you go — jump between MCQs, calculations and case-study questions freely." },
-              { n: 3, title: "Mark & review", text: "Get your score, self-mark 6/9/12-mark responses against the AO1–AO4 rubric, and spot weak topics." },
+              { n: 3, title: "Mark & review", text: "Get your score, have 6/9/12-mark responses AI-marked against the AO1–AO4 rubric in review, and spot weak topics." },
             ].map((s) => (
               <li key={s.n} className="flex gap-3 rounded-xl border border-line bg-surface-2 p-3">
                 <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand text-sm font-black text-brand-ink" aria-hidden>
@@ -324,7 +324,7 @@ export function ExamView({ papers, topicTitles, practiceTopics = [] }: ExamViewP
                           <Bar value={st.pct} tone={st.pct >= 70 ? "good" : st.pct >= 40 ? "warn" : "bad"} label={`${paper.title}: score`} />
                           <p className="text-xs text-ink-2">
                             Scored {st.pct}%
-                            {st.toMark ? ` · ${st.toMark} written answer${st.toMark === 1 ? "" : "s"} still to self-mark` : ""}
+                            {st.toMark ? ` · ${st.toMark} written answer${st.toMark === 1 ? "" : "s"} still to mark in review` : ""}
                           </p>
                         </div>
                       ) : null}
@@ -348,7 +348,7 @@ export function ExamView({ papers, topicTitles, practiceTopics = [] }: ExamViewP
                           </div>
                           <ul className="mt-3 list-disc space-y-0.5 pl-5 text-sm text-ink-2">
                             <li>{paper.calculator ? "You may use a calculator. Have scrap paper and a pencil ready for break-even charts and ratio working." : "No calculator — have scrap paper and a pencil ready."}</li>
-                            <li>Answers are marked when you press “Finish & mark”. Written answers are marked by you against the mark scheme.</li>
+                            <li>MCQ and short answers are marked when you press “Finish & mark”. Written answers are AI-marked against the mark scheme when you review them.</li>
                           </ul>
                           <div className="mt-4 flex flex-wrap gap-2">
                             <button type="button" className="btn btn-primary" autoFocus onClick={() => launch(paper, useTimer && timerAvailable, open.restart)}>
