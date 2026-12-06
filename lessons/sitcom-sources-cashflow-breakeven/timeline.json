@@ -1,0 +1,507 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Profit Rich, Cash Broke",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 51.757,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.189,
+     "cap": "Room B4, Singapore. Enterprise Studio. Friday morning — wages are due at five.",
+     "who": "narr"
+    },
+    {
+     "id": "kai1",
+     "start": 6.529,
+     "end": 16.663,
+     "cap": "**Kai:** Celebrate, Ms Ng! My catering order booked **£18,000 profit**, so I'm putting a **£45,000** van on an overdraft and floating shares!",
+     "who": "kai"
+    },
+    {
+     "id": "ng1",
+     "start": 17.003,
+     "end": 22.997,
+     "cap": "**Ms Ng:** Freeze, Kai. Every episode you confuse **cash flow** with **profit** — today it caught up with you. Check your bank!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "margin1",
+     "start": 23.337,
+     "end": 31.06,
+     "cap": "**Margin:** Zero pounds in the till! Your client pays in **60 days**, so your **liquidity** — cash ready for bills — is red!",
+     "who": "margin"
+    },
+    {
+     "id": "stake1",
+     "start": 31.4,
+     "end": 36.605,
+     "cap": "**Stakeholder:** Suppliers want cash, banks want collateral, and selling shares dilutes control!",
+     "who": "stake"
+    },
+    {
+     "id": "chart1",
+     "start": 36.945,
+     "end": 45.756,
+     "cap": "**Break-Even:** My starring episode! Let's fix your **finance sources**, **cash-flow forecast**, **costs**, **contribution**, **break-even chart**, and **margin of safety**!",
+     "who": "chart"
+    },
+    {
+     "id": "title",
+     "start": 46.096,
+     "end": 49.957,
+     "cap": "**MARGIN CALLERS** — Episode 5: Profit Rich, Cash Broke.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "title": "Internal & external sources of finance",
+   "short": "Finance",
+   "card": true,
+   "start": 51.757,
+   "end": 176.199,
+   "lines": [
+    {
+     "id": "van",
+     "start": 53.557,
+     "end": 64.245,
+     "cap": "**Ms Ng:** Spot two fatal errors for a sole-trader food van: a **7-year mortgage** for **£800** of weekend ingredients, and floating shares for a **£45,000** six-year van!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "caprev",
+     "start": 64.585,
+     "end": 77.279,
+     "cap": "**Break-Even:** Match term to spend! **Revenue expenditure** — running costs under one year like stock or wages — uses **short-term finance**. **Capital expenditure** — fixed assets lasting over one year — needs **long-term finance**!",
+     "who": "chart"
+    },
+    {
+     "id": "internal",
+     "start": 77.619,
+     "end": 93.448,
+     "cap": "**Margin:** **Internal sources** — **PROS Inside**: **P**rofit **R**etained (zero interest, yet carries an **opportunity cost** of lost dividends and unavailable to startups), **O**ld surplus assets sold (or sale-and-leaseback), and personal **S**avings!",
+     "who": "margin"
+    },
+    {
+     "id": "grid",
+     "start": 93.788,
+     "end": 111.623,
+     "cap": "**Ms Ng:** **Short-term external finance** covers cash dips: a **bank overdraft** (high variable APR, **repayable on demand**), **trade credit** (pay suppliers 30 to 90 days later, losing early discounts), and **debt factoring** (sell unpaid invoices for 85 to 90% cash minus a fee).",
+     "who": "ms_ng"
+    },
+    {
+     "id": "equity",
+     "start": 111.963,
+     "end": 131.227,
+     "cap": "**Stakeholder:** Check ownership for **equity**! Sole traders **never** issue shares; **Ltds** sell privately; **only PLCs** float publicly, risking **dilution of control**! Growth firms also use **venture capital** (20 to 40% stake plus expertise), **crowdfunding** like BrewDog, or **grants**.",
+     "who": "stake"
+    },
+    {
+     "id": "press",
+     "start": 131.567,
+     "end": 156.633,
+     "cap": "**Margin:** On a **£30,000** press over **48 months**, a **Bank Loan** at £740 a month totals **£35,520** (**£5,520** interest, often needing **collateral** — security). **Leasing** at £790 totals **£37,920** (**£2,400** extra; never owned, yet the leasing firm handles maintenance)!",
+     "who": "margin"
+    },
+    {
+     "id": "hp",
+     "start": 156.973,
+     "end": 175.299,
+     "cap": "**Kai:** **Hire Purchase** gives ownership at the end! On a **£22,000** van, a **15% deposit** (**£3,300**) plus **36 × £610** (**£21,960**) equals **£25,260** (**£3,260** charge). For **AJIM** — plus **commercial mortgages** — weigh ownership, profit, gearing, interest rates, and control!",
+     "who": "kai"
+    }
+   ]
+  },
+  {
+   "id": "cashflow",
+   "title": "Cash vs profit & cash-flow forecasts",
+   "short": "Cash flow",
+   "card": true,
+   "start": 176.199,
+   "end": 296.843,
+   "lines": [
+    {
+     "id": "apex",
+     "start": 177.999,
+     "end": 195.535,
+     "cap": "**Ms Ng:** **Apex Catering** delivers a **£40,000** March banquet on **60-day credit** after **£22,000** cash costs. March **profit** is **+£18,000**, yet cash inflow is **£0** — **−£22,000** net cash flow, risking **insolvency**, inability to pay bills!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "reasons",
+     "start": 195.875,
+     "end": 214.584,
+     "cap": "**Margin:** **Profit** is invoiced revenue minus costs; **cash** is bank money now. **Credit sales**, **capital expenditure**, and **seasonal stock** split them — like **Carillion PLC**, collapsing in 2018 with **£29 million** cash against **£7 billion** liabilities!",
+     "who": "margin"
+    },
+    {
+     "id": "eqs",
+     "start": 214.924,
+     "end": 228.705,
+     "cap": "**Break-Even:** Three golden equations: **Net Cash Flow = Inflows − Outflows**; **Closing = Opening + Net**; **next Opening = this Closing**. Exam rule: **brackets (1,800) always mean −£1,800**!",
+     "who": "chart"
+    },
+    {
+     "id": "table",
+     "start": 229.045,
+     "end": 250.059,
+     "cap": "**Margin:** Track **March to May**! March opens **£1,400**, suffers **(£3,200)** Net (£6,800 − £10,000), closing **(£1,800)** — sliding to **April Opening**. April earns **+£1,500** Net, yet still closes **(£300)**! May adds **+£4,200** Net, recovering to **£3,900**!",
+     "who": "margin"
+    },
+    {
+     "id": "surf",
+     "start": 250.399,
+     "end": 267.06,
+     "cap": "**Kai:** Surf shop: October opens **(£1,200)** — write **−£1,200**! Inflows **£8,500** minus Outflows **£6,900** = **+£1,600** Net. Add **−£1,200 + £1,600 = £400** Closing — **£400** November Opening!",
+     "who": "kai"
+    },
+    {
+     "id": "glamp",
+     "start": 267.4,
+     "end": 282.184,
+     "cap": "**Ms Ng:** Reverse it! August opens **£3,400**, Inflows **£11,000**, Closing **£5,100**. Net Cash Flow is **+£1,700**, so Outflows equal **£11,000 − £1,700 = £9,300**!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "cures",
+     "start": 282.524,
+     "end": 295.943,
+     "cap": "**Stakeholder:** Cure deficits early: arrange an **overdraft**, shorten credit or use **debt factoring**, extend **supplier credit**, or **lease**. Beware **overtrading** — growing too fast without cash — as forecasts are **estimates**!",
+     "who": "stake"
+    }
+   ]
+  },
+  {
+   "id": "costs",
+   "title": "Fixed, variable, total costs & revenue",
+   "short": "Costs & revenue",
+   "card": true,
+   "start": 296.843,
+   "end": 383.397,
+   "lines": [
+    {
+     "id": "gelato",
+     "start": 298.643,
+     "end": 314.835,
+     "cap": "**Break-Even:** A gelato kiosk pays **£2,400** rent plus **£0.80** per scoop. Average cost falls from **£3.20** at 1,000 scoops in November to **£1.20** at 6,000 in July — spreading fixed costs cuts fixed cost per scoop from **£2.40** to **£0.40**: **economies of scale**!",
+     "who": "chart"
+    },
+    {
+     "id": "types",
+     "start": 315.175,
+     "end": 330.727,
+     "cap": "**Ms Ng:** **Fixed costs** stay constant in the short run — rent, salaries, insurance, loan interest — even at zero output. **Variable costs** equal **VC per unit × Output**. **Semi-variable costs** mix a standing fee plus usage, like electricity.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "graph",
+     "start": 331.067,
+     "end": 343.675,
+     "cap": "**Break-Even:** On the cost graph, **FC** runs flat at **£FC**; **VC** climbs from **£0**; **TC = FC + Total VC**. At zero output, **TC starts at £FC** — never £0!",
+     "who": "chart"
+    },
+    {
+     "id": "revprof",
+     "start": 344.015,
+     "end": 357.113,
+     "cap": "**Margin:** **Total Revenue** — turnover — equals **Selling Price × Quantity**, never profit! **Average Cost** is **TC ÷ Output**, and **Profit** is **TR − TC**.",
+     "who": "margin"
+    },
+    {
+     "id": "candle",
+     "start": 357.453,
+     "end": 374.52,
+     "cap": "**Kai:** Candle workshop: **£3,600** FC, **£4.50** VC, **£12** price, **800 candles**. Total VC **£3,600**; TC **£7,200**; Average Cost **£9.00**; Revenue **£9,600**; Profit **£2,400**!",
+     "who": "kai"
+    },
+    {
+     "id": "period",
+     "start": 374.86,
+     "end": 382.497,
+     "cap": "**Ms Ng:** Check **time periods**! If Fixed Costs are **£2,000 a month** and output is **annual**, multiply Fixed Costs by **12** first!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "breakeven",
+   "title": "Contribution & break-even output",
+   "short": "Break-even",
+   "card": true,
+   "start": 383.397,
+   "end": 474.113,
+   "lines": [
+    {
+     "id": "smoothie",
+     "start": 385.197,
+     "end": 395.971,
+     "cap": "**Kai:** A smoothie stall pays **£1,800** rent, charges **£5**, and spends **£2** on fruit. Divide £1,800 by £5 — breaks even at **360 smoothies**, boom!",
+     "who": "kai"
+    },
+    {
+     "id": "bricks",
+     "start": 396.311,
+     "end": 418.561,
+     "cap": "**Break-Even:** Alarm! At 360 smoothies, £1,800 pays rent but leaves **£720** of fruit unpaid — a **£720 loss**! Subtract £2 VC first for **£3 Contribution** (**SP − VC**): **£1,800 ÷ £3 = 600 smoothies**! Like £5.50 popcorn minus £0.50 VC leaving a **£5** brick!",
+     "who": "chart"
+    },
+    {
+     "id": "formulas",
+     "start": 418.901,
+     "end": 439.104,
+     "cap": "**Break-Even:** **Break-even** is where **TR = TC** (**£0 profit**). **Break-Even Output = FC ÷ Contribution** — round decimals like **416.2 cakes UP to 417**! Multiply by price for **Break-Even Revenue**, and **Total Contribution − FC = Profit**!",
+     "who": "chart"
+    },
+    {
+     "id": "cases",
+     "start": 439.444,
+     "end": 459.241,
+     "cap": "**Margin:** Phone-case printer: **£6,300** FC, **£3** VC, **£10** price. Contribution **£7**; Break-Even **900 cases**. For **£2,800 target profit**: **(£6,300 + £2,800) ÷ £7 = 1,300 cases**!",
+     "who": "margin"
+    },
+    {
+     "id": "jam",
+     "start": 459.581,
+     "end": 473.213,
+     "cap": "**Ms Ng:** Reverse it! Jam maker: **£18,000** FC, **£1.50** VC, target **6,000** break-even jars. Needed Contribution is **£3.00**; add £1.50 VC for a **£4.50** price!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "charts",
+   "title": "Break-even charts & margin of safety",
+   "short": "Charts & MoS",
+   "card": true,
+   "start": 474.113,
+   "end": 572.38,
+   "lines": [
+    {
+     "id": "cafes",
+     "start": 475.913,
+     "end": 495.711,
+     "cap": "**Break-Even:** Two cafés forecast **1,000 coffees**: Alpha breaks even at **950**, Beta at **550**. Roadworks cut sales **20%** to **800**! Alpha drops **150 into loss**; Beta stays **250 in profit** thanks to its wider **Margin of Safety** — how far sales can fall before losses start!",
+     "who": "chart"
+    },
+    {
+     "id": "chartbuild",
+     "start": 496.051,
+     "end": 512.648,
+     "cap": "**Break-Even:** Behold a **Break-Even Chart**! **FC** sits flat at **£4,000**; **VC** is **£10**; **Price** **£20**. **TC** rises from **£4,000**, **TR** from **£0**, crossing at **400 units and £8,000** — splitting the red **Loss** from green **Profit** wedge!",
+     "who": "chart"
+    },
+    {
+     "id": "mos",
+     "start": 512.988,
+     "end": 526.087,
+     "cap": "**Margin:** Plot **700 forecast units**! **Margin of Safety = 700 − 400 = 300 units**! Shortcut check: **Profit = 300 × £10 = £3,000**!",
+     "who": "margin"
+    },
+    {
+     "id": "kayak",
+     "start": 526.427,
+     "end": 542.832,
+     "cap": "**Kai:** Kayak hub: **£12,000** FC, **£8** VC, **£28** price, **850 bookings**. Contribution **£20**; Break-Even **600**; Margin of Safety **250**; Profit **£5,000** — matching £23,800 minus £18,800!",
+     "who": "kai"
+    },
+    {
+     "id": "shifts",
+     "start": 543.172,
+     "end": 558.959,
+     "cap": "**Break-Even:** Line shifts! Higher **Price** pivots TR steeper, **lowering** Break-Even — **caveat**: price-elastic demand may cut sales! Higher **FC** shifts TC parallel up, and higher **VC** pivots TC steeper — both **raising** Break-Even!",
+     "who": "chart"
+    },
+    {
+     "id": "limits",
+     "start": 559.299,
+     "end": 571.48,
+     "cap": "**Ms Ng:** Four **AO4 limitations**: assumes **all output is sold** (zero wastage); assumes **linear lines**, ignoring bulk discounts and price cuts; fits a **single product**; and relies on **static forecasts**!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 572.38,
+   "end": 644.788,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 574.18,
+     "end": 579.065,
+     "cap": "**Ms Ng:** Four memory hooks and six Edexcel 4BS1 Finance traps — lock these in!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "hooks",
+     "start": 579.405,
+     "end": 596.131,
+     "cap": "**Kai:** **PROS Inside**: Profit Retained, Old Assets, Savings. Cash: **I − O = N, O + N = C**! Break-even: **FC ÷ (SP − VC)**. **HP = Home Permanently**; **Lease = Loaned**!",
+     "who": "kai"
+    },
+    {
+     "id": "t1",
+     "start": 596.471,
+     "end": 603.084,
+     "cap": "**Ms Ng:** Trap 1: claiming profit means cash. **Profit is not cash** — 60-day credit still triggers **insolvency**!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "t2",
+     "start": 603.424,
+     "end": 611.189,
+     "cap": "**Break-Even:** Trap 2: dividing FC by **Selling Price**! Subtract VC first for **Contribution** — and round decimals **UP**!",
+     "who": "chart"
+    },
+    {
+     "id": "t3",
+     "start": 611.529,
+     "end": 620.937,
+     "cap": "**Margin:** Trap 3: treating **(1,800)** as positive! Rewrite brackets as **−1,800** before adding Opening + Net!",
+     "who": "margin"
+    },
+    {
+     "id": "t4",
+     "start": 621.277,
+     "end": 629.363,
+     "cap": "**Stakeholder:** Trap 4: floating a sole trader, suggesting **retained profit** to a startup, or funding an 8-year machine with an **overdraft**!",
+     "who": "stake"
+    },
+    {
+     "id": "t5",
+     "start": 629.703,
+     "end": 637.148,
+     "cap": "**Kai:** Trap 5: starting **TC** at £0, calling **Revenue** profit, or forgetting **× 12** for annual Fixed Costs!",
+     "who": "kai"
+    },
+    {
+     "id": "t6",
+     "start": 637.488,
+     "end": 643.888,
+     "cap": "**Ms Ng:** Trap 6: skipping **opportunity cost** on retained profit, **dilution**, **gearing and rates**, or **price elasticity**!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 644.788,
+   "end": 781.691,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 646.588,
+     "end": 652.497,
+     "cap": "**Kai:** Five rapid 4BS1 Finance questions! Say each answer before the ring closes.",
+     "who": "kai"
+    },
+    {
+     "id": "q1",
+     "start": 652.837,
+     "end": 659.408,
+     "cap": "**Stakeholder:** Question 1: Can a sole trader float shares for a £45,000 van — and what fits instead?",
+     "who": "stake"
+    },
+    {
+     "id": "a1",
+     "start": 663.748,
+     "end": 669.401,
+     "cap": "**Stakeholder:** **No!** Only **PLCs** float publicly. Use a **bank loan**, **hire purchase**, or **leasing**!",
+     "who": "stake"
+    },
+    {
+     "id": "q2",
+     "start": 669.741,
+     "end": 680.131,
+     "cap": "**Margin:** Question 2: Opening **(£900)**, Inflows **£7,400**, Outflows **£5,800**. What is Closing Balance?",
+     "who": "margin"
+    },
+    {
+     "id": "a2",
+     "start": 684.471,
+     "end": 694.135,
+     "cap": "**Margin:** **£700**! Net Cash Flow = **+£1,600**, then **−£900 + £1,600 = £700**.",
+     "who": "margin"
+    },
+    {
+     "id": "q3",
+     "start": 694.475,
+     "end": 703.264,
+     "cap": "**Break-Even:** Question 3: A studio making tote bags has FC **£4,800**, VC **£4**, Price **£12**. Break-even in bags?",
+     "who": "chart"
+    },
+    {
+     "id": "a3",
+     "start": 707.604,
+     "end": 714.665,
+     "cap": "**Break-Even:** **600 bags**! Contribution **£8** (£12 − £4); **£4,800 ÷ £8 = 600 bags**.",
+     "who": "chart"
+    },
+    {
+     "id": "q4",
+     "start": 715.005,
+     "end": 724.2,
+     "cap": "**Break-Even:** Question 4: FC **£5,400**, VC **£6**, Price **£15**, sales **780 planters**. Margin of Safety?",
+     "who": "chart"
+    },
+    {
+     "id": "a4",
+     "start": 728.54,
+     "end": 738.972,
+     "cap": "**Kai:** **180 planters**! Contribution **£9**; Break-Even **600**; **780 − 600 = 180 planters**!",
+     "who": "kai"
+    },
+    {
+     "id": "q5",
+     "start": 739.312,
+     "end": 744.901,
+     "cap": "**Ms Ng:** Question 5: Where does **TC** start at zero output, plus one **limitation** of break-even?",
+     "who": "ms_ng"
+    },
+    {
+     "id": "a5",
+     "start": 749.241,
+     "end": 755.919,
+     "cap": "**Ms Ng:** **At Fixed Costs** (never £0!) — and it assumes **all output is sold** or **linear lines** ignoring bulk discounts!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "outro",
+     "start": 756.259,
+     "end": 762.659,
+     "cap": "**Ms Ng:** Sharp finance work! Open **Practise** for drills and AI-marked Edexcel 4BS1 questions.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting1",
+     "start": 762.999,
+     "end": 772.748,
+     "cap": "**Kai:** Revised plan: trade credit for stock, a 5-year loan for the van, break-even at 600 cups — AND that 60-day invoice is **profit, NOT cash**!",
+     "who": "kai"
+    },
+    {
+     "id": "sting2",
+     "start": 773.088,
+     "end": 780.491,
+     "cap": "**Margin:** Wait… Kai finally separated cash from profit?! Look, everyone — my balance sheet is glowing happy emerald!",
+     "who": "margin"
+    }
+   ]
+  }
+ ],
+ "total": 781.691
+}

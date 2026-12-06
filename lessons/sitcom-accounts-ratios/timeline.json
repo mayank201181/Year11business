@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Margin of Error",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 79.029,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.32,
+     "cap": "Room B4, Singapore. Enterprise Studio. Mock finance audit day for Edexcel 4BS1.",
+     "who": "narr"
+    },
+    {
+     "id": "kai1",
+     "start": 7.64,
+     "end": 22.381,
+     "cap": "**Kai:** Good news, Ms Ng! My gelato shop took £120,000 with £42,000 of milk and cones, so I am buying a **£78,000 van** — plus £2 profit on an £8 candle is **25% GPM**!",
+     "who": "kai"
+    },
+    {
+     "id": "margin1",
+     "start": 22.701,
+     "end": 31.939,
+     "cap": "**Margin:** Step away from that ledger, Kai! Finally — MY episode! You just spent rent, wages, and tax on a van, and confused **Margin** with **Markup**!",
+     "who": "margin"
+    },
+    {
+     "id": "ng1",
+     "start": 32.259,
+     "end": 41.987,
+     "cap": "**Ms Ng:** Firms publish two statutory accounts: the **Statement of Comprehensive Income** — a **12-month video** — and the **Statement of Financial Position** — a **single-date photograph**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "ng2",
+     "start": 42.307,
+     "end": 53.208,
+     "cap": "**Ms Ng:** Raw pounds mislead! **£100k** profit is huge for a bakery employing **£250k**, yet dismal for a supermarket using **£20m** — so we compute **ratios**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "stake1",
+     "start": 53.528,
+     "end": 63.619,
+     "cap": "**Stakeholder:** Every stakeholder checks them — from a **Paper 1** café under 50 staff seeking a bank loan to a **Paper 2** investor judging a **FTSE 100** retailer!",
+     "who": "stake"
+    },
+    {
+     "id": "chart1",
+     "start": 63.939,
+     "end": 73.56,
+     "cap": "**Break-Even:** Tonight's audit: **Income Waterfall**, **Balance Sheet Mirror**, **GPM, OPM, Markup, ROCE**, **Current and Acid-Test**, plus **AJIM limitations**!",
+     "who": "chart"
+    },
+    {
+     "id": "title",
+     "start": 73.88,
+     "end": 77.229,
+     "cap": "**MARGIN CALLERS** — Episode 6: Margin of Error.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "income",
+   "title": "Statement of Comprehensive Income",
+   "short": "Income Statement",
+   "card": true,
+   "start": 79.029,
+   "end": 198.231,
+   "lines": [
+    {
+     "id": "gelato",
+     "start": 80.829,
+     "end": 98.835,
+     "cap": "**Margin:** Fix Leila's gelato parlour! **Revenue** (price × quantity) £120k minus £42k **Cost of Sales** leaves **£78k Gross Profit**; minus £50k **Expenses** leaves **£28k Operating**; minus £8k interest and tax leaves **£20,000 Profit for the Year**!",
+     "who": "margin"
+    },
+    {
+     "id": "water",
+     "start": 99.155,
+     "end": 114.536,
+     "cap": "**Margin:** Watch my **Income Waterfall** (£000)! **500** Revenue less **(200)** Cost of Sales = **300 GP**; less **(180)** Expenses = **120 Operating**; less **(30)** interest and tax = **£90k Net Profit**. Brackets mean subtract!",
+     "who": "margin"
+    },
+    {
+     "id": "ladder",
+     "start": 114.856,
+     "end": 127.656,
+     "cap": "**Kai:** Lock the order with **R-C-G-E-O-I-P** — **Real Chefs Grill Every Onion In Pans**: Revenue, Cost of Sales, Gross Profit, Expenses, Operating, Interest and Tax, Profit for the Year!",
+     "who": "kai"
+    },
+    {
+     "id": "sort",
+     "start": 127.976,
+     "end": 139.773,
+     "cap": "**Ms Ng:** **Cost of Sales** varies directly with trading volume — flour, wholesale trainers, packaging. **Expenses** (overheads) are running costs: rent, admin salaries, insurance, advertising, and depreciation.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "approp",
+     "start": 140.093,
+     "end": 151.741,
+     "cap": "**Stakeholder:** In an Ltd or PLC, **Profit for the Year** splits into **Dividends** — cash paid to shareholders — and **Retained Profit**, zero-interest internal finance kept inside!",
+     "who": "stake"
+    },
+    {
+     "id": "bikes",
+     "start": 152.061,
+     "end": 171.581,
+     "cap": "**Margin:** **NorthStar Bikes Ltd**: 1,200 × £800 = **£960k** Revenue → **£480k GP** → **£190k Operating** → minus £25k interest and £33k tax = **£132k Net** → minus £52k dividends = **£80,000 Retained Profit**!",
+     "who": "margin"
+    },
+    {
+     "id": "back",
+     "start": 171.901,
+     "end": 184.787,
+     "cap": "**Break-Even:** Blank cell? Climb **backwards**! Florist Revenue **£185k**, Operating **£38k**, Expenses **£67k**. Add back for **£105k GP**, so **Cost of Sales = £80,000**!",
+     "who": "chart"
+    },
+    {
+     "id": "cash",
+     "start": 185.107,
+     "end": 197.331,
+     "cap": "**Ms Ng:** Profit uses the **accruals basis** — logged when invoiced, not paid. **Carillion Plc** reported profits before collapsing in **2018** with **£7 billion** in liabilities. **Profit is not cash!**",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "title": "Statement of Financial Position",
+   "short": "Balance Sheet",
+   "card": true,
+   "start": 198.231,
+   "end": 307.064,
+   "lines": [
+    {
+     "id": "uncle",
+     "start": 200.031,
+     "end": 213.257,
+     "cap": "**Kai:** On a **Statement of Financial Position** (Balance Sheet), Leila's uncle holds £90k vans and ovens, £30k stock and cash, owes £20k short-term, plus a £40k loan — what is it worth?",
+     "who": "kai"
+    },
+    {
+     "id": "uncle2",
+     "start": 213.577,
+     "end": 228.511,
+     "cap": "**Margin:** **Working Capital** = Current Assets **£30k** − Current Liabilities **£20k** = **£10,000**. Total Assets (**£120k**) minus Liabilities (**£60k**) leaves **£60,000 Net Assets**, balancing **Total Equity**!",
+     "who": "margin"
+    },
+    {
+     "id": "mirror",
+     "start": 228.831,
+     "end": 248.649,
+     "cap": "**Margin:** Behold my **Balance Sheet Mirror** (£000)! **Assets** (**420 Non-Current + 150 Current = 570**) less **90** Current Liabilities (**60 Working Capital**) and **160** long-term debt leave **£320k Net Assets** = **200 Share Capital + 120 Retained Profit** (**£320k Equity**)!",
+     "who": "margin"
+    },
+    {
+     "id": "rule12",
+     "start": 248.969,
+     "end": 261.236,
+     "cap": "**Ms Ng:** Apply the **12-month rule**! Over one year = **Non-Current** (property, vans, loans). Under one year = **Current**: **Inventory** (stock), **Trade Receivables** (customers owe US), cash, versus **Trade Payables** and **overdraft**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "capemp",
+     "start": 261.556,
+     "end": 274.377,
+     "cap": "**Break-Even:** **Capital Employed** is long-term funds invested: **Total Equity + Non-Current Liabilities**, equalling **Total Assets − Current Liabilities**. Here **£320k + £160k = £480k**, matching **£570k − £90k**!",
+     "who": "chart"
+    },
+    {
+     "id": "apex",
+     "start": 274.697,
+     "end": 295.156,
+     "cap": "**Margin:** Audit **Apex Packaging Ltd**: Non-Current **£350k**; Current Assets (**£45k** stock + **£35k** receivables + **£20k** cash = **£100k**) minus Current Liabilities (**£55k**) = **£45k Working Capital**! Less **£125k** mortgage = **£270k Net Assets**; **Capital Employed = £395k**!",
+     "who": "margin"
+    },
+    {
+     "id": "double",
+     "start": 295.476,
+     "end": 306.164,
+     "cap": "**Kai:** **Double-entry bookkeeping** keeps both halves equal! Yet buying £30k of winter coats with £30k bank cash leaves **Working Capital unchanged** — while emptying the till before payday!",
+     "who": "kai"
+    }
+   ]
+  },
+  {
+   "id": "profitability",
+   "title": "GPM, OPM & Markup ratios",
+   "short": "Margins & Markup",
+   "card": true,
+   "start": 307.064,
+   "end": 410.884,
+   "lines": [
+    {
+     "id": "candle",
+     "start": 308.864,
+     "end": 323.051,
+     "cap": "**Margin:** Your candle, Kai! **£8** Cost of Sales sold for **£10** Revenue gives **£2 Gross Profit**. **GPM** = (£2 ÷ **£10 Revenue**) × 100 = **20%**. **Markup** = (£2 ÷ **£8 Cost of Sales**) × 100 = **25%**!",
+     "who": "margin"
+    },
+    {
+     "id": "hook",
+     "start": 323.371,
+     "end": 333.632,
+     "cap": "**Ms Ng:** Remember **Mar-GIN = Reve-NUE**, while **Mark-UP** divides by the **Cost of Sales** you marked UP! For positive profit, **Markup % > GPM % > OPM %**!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "velvet",
+     "start": 333.952,
+     "end": 354.475,
+     "cap": "**Margin:** Watch my **Profitability Gauges** for **Velvet Bean Café Ltd**! £250k Revenue minus £100k CoS = **£150k GP**; minus £95k overheads = **£55k Operating**. **GPM = 60%**; **Markup = 150%**!",
+     "who": "margin"
+    },
+    {
+     "id": "opm",
+     "start": 354.795,
+     "end": 373.184,
+     "cap": "**Margin:** **Operating Profit Margin (OPM)** — also called Net Profit Margin, NPM — is **(Operating Profit ÷ Revenue) × 100**: £55k ÷ £250k = **22%** (22p per £1)! Round decimal answers to **2 decimal places**, like **33.33%**.",
+     "who": "margin"
+    },
+    {
+     "id": "gap",
+     "start": 373.504,
+     "end": 385.813,
+     "cap": "**Break-Even:** Exam clue! If **GPM rises 42% to 45%** while **OPM plunges 14% to 8%**, core trading improved — but **overheads** like flagship rent, salaries, or TV ads spiralled!",
+     "who": "chart"
+    },
+    {
+     "id": "levers",
+     "start": 386.133,
+     "end": 397.824,
+     "cap": "**Ms Ng:** Add **AO4 'It depends'**! Raising prices lifts margins only if demand is **price inelastic**. Cheaper materials cut Cost of Sales if quality holds. Cutting overheads boosts **OPM only**!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "real",
+     "start": 398.144,
+     "end": 409.984,
+     "cap": "**Stakeholder:** Compare models! Luxury house **LVMH** earns **over 68% GPM** via brand heritage, whereas **Aldi** wins on thin margins across rapid stock turnover.",
+     "who": "stake"
+    }
+   ]
+  },
+  {
+   "id": "roce",
+   "title": "Return on Capital Employed (ROCE)",
+   "short": "ROCE",
+   "card": true,
+   "start": 410.884,
+   "end": 504.187,
+   "lines": [
+    {
+     "id": "vs",
+     "start": 412.684,
+     "end": 427.383,
+     "cap": "**Kai:** **Firm X** makes £30k Operating Profit on £150k Capital Employed. **Firm Y** makes **£45k** — bigger, right? Wait: Firm Y tied up **£900k**, while a safe bank pays **5.5%**!",
+     "who": "kai"
+    },
+    {
+     "id": "chart",
+     "start": 427.703,
+     "end": 443.831,
+     "cap": "**Margin:** Enter **ROCE** — **Return on Capital Employed**, the primary efficiency ratio! **Firm X** hits **20%**, beating the **12% sector average** and **5.5%** bank hurdle! **Firm Y** scores **5%** — worse than a bank!",
+     "who": "margin"
+    },
+    {
+     "id": "formula",
+     "start": 444.151,
+     "end": 460.279,
+     "cap": "**Ms Ng:** **ROCE = (Operating Profit ÷ Capital Employed) × 100**, uniting both statements! Pull Operating Profit from the Income Statement and **Equity + Non-Current Liabilities** from the Balance Sheet — NEVER divide by Revenue or add Current Liabilities!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "solaris",
+     "start": 460.599,
+     "end": 474.039,
+     "cap": "**Margin:** **Solaris Tech Plc**: GP £420k − Overheads £240k = **£180k Operating**. Equity £850k + Non-Current Liabilities £350k = **£1.2m Capital Employed**. (£180k ÷ £1.2m) × 100 = **15% ROCE**!",
+     "who": "margin"
+    },
+    {
+     "id": "bench",
+     "start": 474.359,
+     "end": 489.143,
+     "cap": "**Stakeholder:** Benchmark ROCE three ways: **bank rates** (when **Bank of England** rates jumped from **0.1% to over 5%**, 5% ROCE failed the hurdle), **past trends** (new factory loans dip ROCE on Day 1), and **industry rivals**!",
+     "who": "stake"
+    },
+    {
+     "id": "levers",
+     "start": 489.463,
+     "end": 503.287,
+     "cap": "**Break-Even:** Lift ROCE two ways: raise **Operating Profit** (second shift, lower overheads) OR cut **Capital Employed** (sell idle assets, repay debt) — like **Next Plc** closing weak leases and scaling online!",
+     "who": "chart"
+    }
+   ]
+  },
+  {
+   "id": "liquidity",
+   "title": "Liquidity ratios & limitations",
+   "short": "Liquidity & AO4",
+   "card": true,
+   "start": 504.187,
+   "end": 617.564,
+   "lines": [
+    {
+     "id": "boutique",
+     "start": 505.987,
+     "end": 521.795,
+     "cap": "Crisis at **Fashion-haus Boutique**: Current Assets **£180k**, Current Liabilities **£100k** — a **1.8 : 1 Current Ratio** — yet bailiffs arrive over £60k because **£150k** is unsold winter coats!",
+     "who": "narr"
+    },
+    {
+     "id": "thermo",
+     "start": 522.115,
+     "end": 539.843,
+     "cap": "**Margin:** **Liquidity** tests paying short-term debts within 12 months! **Current Ratio** = CA ÷ CL (**1.8 : 1**). **Acid-Test (Quick) Ratio** = **(CA − Inventory) ÷ CL**. **ACID melts STOCK!** £30k ÷ £100k = **0.3 : 1** — just **30p** liquid per £1!",
+     "who": "margin"
+    },
+    {
+     "id": "zones",
+     "start": 540.163,
+     "end": 552.92,
+     "cap": "**Ms Ng:** Healthy **Current Ratio**: **1.5 : 1 to 2 : 1**; **Acid-Test**: near **1 : 1**. Below **1 : 1** warns of stress — yet **4.5 : 1 or 5 : 1** traps idle cash or bloated stock, hurting **ROCE**!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "kestrel",
+     "start": 553.24,
+     "end": 573.784,
+     "cap": "**Margin:** **Kestrel Electronics Ltd**: £90k Inventory + £66k Receivables + £24k Cash = **£180k CA**; **£120k CL**. **Current = 1.5 : 1**; **Acid-Test** = £90k ÷ £120k = **0.75 : 1** — ageing tech stock! Never subtract Inventory twice!",
+     "who": "margin"
+    },
+    {
+     "id": "tesco",
+     "start": 574.104,
+     "end": 588.483,
+     "cap": "**Stakeholder:** Context rules! **Tesco Plc** thrives near **0.6 : 1** Acid-Test and **4% OPM** via instant checkout cash plus **60 to 90 days** supplier credit — unlike a bespoke yacht builder!",
+     "who": "stake"
+    },
+    {
+     "id": "fix",
+     "start": 588.803,
+     "end": 600.963,
+     "cap": "**Kai:** Four liquidity fixes: sell surplus non-current assets, swap a short-term **overdraft** for a **long-term loan** (cutting Current Liabilities!), chase overdue receivables, or use **Just-in-Time** stock control!",
+     "who": "kai"
+    },
+    {
+     "id": "limits",
+     "start": 601.283,
+     "end": 616.664,
+     "cap": "**Ms Ng:** Clinch Grade-9 **AJIM** essays with four **limitations**: **historical** data; **window dressing** (delaying bills or flash sales before 31 December); **qualitative blind spots** (morale, brand loyalty, research); and differing **accounting policies**!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 617.564,
+   "end": 697.192,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 619.364,
+     "end": 626.703,
+     "cap": "**Margin:** Four memory hooks and six Edexcel 4BS1 traps — lock these in and avoid a Margin of Error!",
+     "who": "margin"
+    },
+    {
+     "id": "hooks",
+     "start": 627.023,
+     "end": 642.148,
+     "cap": "**Kai:** **R-C-G-E-O-I-P** — Real Chefs Grill Every Onion In Pans. **Mar-GIN = Reve-NUE · Mark-UP = Cost Built UP**. **ACID melts STOCK!** And **AJIM** — Answer, Justify with Ratios, It depends, Most important!",
+     "who": "kai"
+    },
+    {
+     "id": "t1",
+     "start": 642.468,
+     "end": 650.767,
+     "cap": "**Margin:** Trap 1: swapping **GPM** (÷ Revenue) and **Markup** (÷ Cost of Sales), or forgetting **2 decimal places** and units (**%** vs **: 1**)!",
+     "who": "margin"
+    },
+    {
+     "id": "t2",
+     "start": 651.087,
+     "end": 658.575,
+     "cap": "**Break-Even:** Trap 2: skipping Inventory subtraction in Acid-Test — OR subtracting it **twice** when Receivables and Cash are listed separately!",
+     "who": "chart"
+    },
+    {
+     "id": "t3",
+     "start": 658.895,
+     "end": 667.321,
+     "cap": "**Ms Ng:** Trap 3: dividing Operating Profit by Revenue for **ROCE** (that is OPM!) or adding **Current Liabilities** to Capital Employed!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "t4",
+     "start": 667.641,
+     "end": 678.5,
+     "cap": "**Stakeholder:** Trap 4: praising **5 : 1** Current Ratio (idle cash hurts ROCE) or calling **0.6 : 1** bankrupt (supermarkets thrive there!).",
+     "who": "stake"
+    },
+    {
+     "id": "t5",
+     "start": 678.82,
+     "end": 687.033,
+     "cap": "**Kai:** Trap 5: treating **Gross Profit** as final profit, missing brackets **(45)** as minus, or assuming **Profit equals Cash**!",
+     "who": "kai"
+    },
+    {
+     "id": "t6",
+     "start": 687.353,
+     "end": 696.292,
+     "cap": "**Ms Ng:** Trap 6: quoting raw pounds in essays instead of **calculating ratios** — or skipping **PED**, **window dressing**, and **qualitative limitations**!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 697.192,
+   "end": 845.099,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 698.992,
+     "end": 706.416,
+     "cap": "**Margin:** Five rapid IGCSE Finance questions! Call out each answer — with units — before the ring closes.",
+     "who": "margin"
+    },
+    {
+     "id": "q1",
+     "start": 706.736,
+     "end": 719.771,
+     "cap": "**Margin:** Question 1: **Harbour Roasters Ltd** has £640k Revenue, £260k Cost of Sales, £210k Expenses, and £45k Interest plus Tax. Find **Profit for the Year**!",
+     "who": "margin"
+    },
+    {
+     "id": "a1",
+     "start": 724.091,
+     "end": 734.651,
+     "cap": "**Margin:** **£125,000**! £380k GP − £210k Expenses = £170k Operating; − £45k = **£125,000**!",
+     "who": "margin"
+    },
+    {
+     "id": "q2",
+     "start": 734.971,
+     "end": 742.651,
+     "cap": "**Ms Ng:** Question 2: A furniture maker earns £400k Revenue with £250k Cost of Sales. Calculate **Markup**!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "a2",
+     "start": 746.971,
+     "end": 754.651,
+     "cap": "**Kai:** **60%**! £150k Gross Profit ÷ **£250k Cost of Sales** × 100 = **60%** (NOT 37.5% GPM)!",
+     "who": "kai"
+    },
+    {
+     "id": "q3",
+     "start": 754.971,
+     "end": 766.747,
+     "cap": "**Break-Even:** Question 3: **Orchard Foods Ltd** earns £96k Operating Profit, with £460k Equity and £180k Non-Current Liabilities. Calculate its **ROCE**!",
+     "who": "chart"
+    },
+    {
+     "id": "a3",
+     "start": 771.067,
+     "end": 778.0,
+     "cap": "**Break-Even:** **15%**! Capital Employed = £640k; (£96k ÷ £640k) × 100 = **15%**!",
+     "who": "chart"
+    },
+    {
+     "id": "q4",
+     "start": 778.32,
+     "end": 791.44,
+     "cap": "**Margin:** Question 4: A garden centre holds £154k Current Assets (including £66k Inventory) and £80k Current Liabilities. Find its **Acid-Test Ratio**!",
+     "who": "margin"
+    },
+    {
+     "id": "a4",
+     "start": 795.76,
+     "end": 801.093,
+     "cap": "**Margin:** **1.1 : 1**! Remove £66k Inventory for £88k liquid assets; £88k ÷ £80k = **1.1 : 1**!",
+     "who": "margin"
+    },
+    {
+     "id": "q5",
+     "start": 801.413,
+     "end": 809.349,
+     "cap": "**Stakeholder:** Question 5: What limitation describes delaying supplier bills or flash sales before 31 December to flatter cash?",
+     "who": "stake"
+    },
+    {
+     "id": "a5",
+     "start": 813.669,
+     "end": 819.685,
+     "cap": "**Stakeholder:** **Window dressing** — a top AO4 point alongside historical data and qualitative factors!",
+     "who": "stake"
+    },
+    {
+     "id": "outro",
+     "start": 820.005,
+     "end": 825.808,
+     "cap": "**Ms Ng:** Audited and approved! Open **Practise** for the Quick check, drills, and AI-marked Edexcel 4BS1 questions.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting1",
+     "start": 826.128,
+     "end": 834.704,
+     "cap": "**Ms Ng:** Well done, Kai — corrected gelato accounts show **£20,000 Profit for the Year**, **20% GPM** on candles, and zero window dressing!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting2",
+     "start": 835.024,
+     "end": 843.899,
+     "cap": "**Kai:** Thanks, Ms Ng! Wait — Margin, if I delay my milk bill until January first, December cash doubles, right? …Uh-oh, Margin is glowing red!",
+     "who": "kai"
+    }
+   ]
+  }
+ ],
+ "total": 845.099
+}

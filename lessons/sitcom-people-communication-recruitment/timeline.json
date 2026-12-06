@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Reply All at Midnight",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 55.575,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.067,
+     "cap": "Room B4, Singapore. Enterprise and Case-Study Studio. Five weeks before Edexcel 4BS1.",
+     "who": "narr"
+    },
+    {
+     "id": "kai1",
+     "start": 8.407,
+     "end": 20.588,
+     "cap": "**Kai:** Ms Ng, pure CEO energy! I sent a 2,400-word group email at 11:45 p.m., put a degree in the Job Description, and cut training to zero!",
+     "who": "kai"
+    },
+    {
+     "id": "ng1",
+     "start": 20.928,
+     "end": 27.072,
+     "cap": "**Ms Ng:** Well done, Kai. Two breakfast chefs just blocked the fire exit and the reception team walked out in fury.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "kai2",
+     "start": 27.412,
+     "end": 31.081,
+     "cap": "**Kai:** Wait — how did one midnight email ruin a Paper 1 business?",
+     "who": "kai"
+    },
+    {
+     "id": "mar1",
+     "start": 31.421,
+     "end": 38.077,
+     "cap": "**Margin:** People are often a firm's **largest single operating expense** — and its greatest competitive edge!",
+     "who": "margin"
+    },
+    {
+     "id": "stk1",
+     "start": 38.417,
+     "end": 42.983,
+     "cap": "**Stakeholder:** As your receptionist, I quit — and as your customer at check-in, one star!",
+     "who": "stake"
+    },
+    {
+     "id": "cht1",
+     "start": 43.323,
+     "end": 49.531,
+     "cap": "**Break-Even:** Strand 2 HR intervention: channels, barriers, contracts, recruitment, training, and employment law!",
+     "who": "chart"
+    },
+    {
+     "id": "title",
+     "start": 49.871,
+     "end": 53.775,
+     "cap": "**MARGIN CALLERS** — Episode 3: Reply All at Midnight.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "channels",
+   "title": "Communication channels & feedback",
+   "short": "Channels",
+   "card": true,
+   "start": 55.575,
+   "end": 171.673,
+   "lines": [
+    {
+     "id": "def",
+     "start": 57.375,
+     "end": 65.844,
+     "cap": "**Ms Ng:** **Communication** sends a message from a **sender** to a **receiver** via a **channel**, confirmed by **two-way feedback** — a reply proving understanding.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "hotel",
+     "start": 66.184,
+     "end": 85.341,
+     "cap": "**Stakeholder:** That's why an **11:45 p.m. 2,400-word email** failed both jobs! A 6:00 a.m. fire-exit change needs clear signs plus a brief **face-to-face handover**, while redundancy talks for three receptionists demand **private one-to-one meetings** with empathy.",
+     "who": "stake"
+    },
+    {
+     "id": "dir",
+     "start": 85.681,
+     "end": 101.361,
+     "cap": "**Ms Ng:** **Internal** communication stays inside: **downward** from bosses to staff, **upward** from staff to bosses — hazards, grievances, or **Kaizen** improvement ideas — and **horizontal** across departments. **External** reaches customers, suppliers, banks, and tax authorities.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "form",
+     "start": 101.701,
+     "end": 106.501,
+     "cap": "**Kai:** What separates **formal** channels like board minutes from **informal** corridor chat?",
+     "who": "kai"
+    },
+    {
+     "id": "grape",
+     "start": 106.841,
+     "end": 115.183,
+     "cap": "**Stakeholder:** Informal chatter — **the grapevine** — spreads fast when leaders only send rare top-down memos, sparking rumours and inaccuracy!",
+     "who": "stake"
+    },
+    {
+     "id": "med1",
+     "start": 115.523,
+     "end": 129.965,
+     "cap": "**Ms Ng:** Match the **medium**: **face-to-face** gives instant body-language feedback for sensitive HR, though unminuted. **Video conferencing** cuts Paper 2 global travel — pair it with **written summaries** — and **formal reports** give legally binding precision.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "med2",
+     "start": 130.305,
+     "end": 147.031,
+     "cap": "**Break-Even:** **Email** gives a searchable trail for schedules, but risks **information overload** and never reaches kitchen or warehouse staff without desks. Use **noticeboards or intranets** for rotas and safety signs, and **social media** externally — though mishandled complaints go viral.",
+     "who": "chart"
+    },
+    {
+     "id": "fresh",
+     "start": 147.371,
+     "end": 170.773,
+     "cap": "**Margin:** Poor communication triggers errors, low morale, and lost buyers. At **FreshBite Foods Ltd**, failed **horizontal communication** caused **8,000** stocked-out sandwich packs at **£1.75** lost contribution (**£14,000**) plus **£4,200** spoiled stock — an **£18,200** operating-profit hit!",
+     "who": "margin"
+    }
+   ]
+  },
+  {
+   "id": "barriers",
+   "title": "Barriers & how to break them",
+   "short": "Barriers",
+   "card": true,
+   "start": 171.673,
+   "end": 274.397,
+   "lines": [
+    {
+     "id": "def",
+     "start": 173.473,
+     "end": 179.767,
+     "cap": "**Ms Ng:** A **barrier to communication** is anything that blocks, delays, or distorts a message between sender and receiver.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "jarg",
+     "start": 180.107,
+     "end": 198.069,
+     "cap": "An IT director emails 60 delivery drivers: 'Ensure OAuth2 MFA tokens are re-provisioned on MDM endpoints prior to 08:00 UTC rollover.' By 8:05 a.m., 1,400 parcels sit stranded!",
+     "who": "narr"
+    },
+    {
+     "id": "plain",
+     "start": 198.409,
+     "end": 210.911,
+     "cap": "**Kai:** That's **technical jargon** — specialist acronyms non-specialists can't decode! Plain-language fix: 'Open your van scanner before 8 a.m. and enter your SMS code — tap Confirm.'",
+     "who": "kai"
+    },
+    {
+     "id": "tall",
+     "start": 211.251,
+     "end": 233.608,
+     "cap": "**Margin:** Next, an **excessively tall hierarchy** with a long **chain of command** — the line of authority orders pass down. Four handoffs at **85%** clarity drop accuracy to **52.2%**! **Delayering** — cutting middle layers — to two handoffs lifts it to **72.3%**, and a checklist approaches 100%!",
+     "who": "margin"
+    },
+    {
+     "id": "over",
+     "start": 233.948,
+     "end": 249.159,
+     "cap": "**Break-Even:** **Information overload** — 120 daily emails hiding urgent alerts — is fixed by urgent channels, 5-minute huddles, and curbing Reply All. **Tech failure or noisy timing** needs backup SMS, printed guides, and quiet handovers.",
+     "who": "chart"
+    },
+    {
+     "id": "glob",
+     "start": 249.499,
+     "end": 265.029,
+     "cap": "**Ms Ng:** Paper 2 multinationals face **time-zone distance** and **cultural or language gaps**. **GitLab**, across 60-plus countries and 24 time zones, uses plain-English handbooks and recorded video handovers, while multilingual safety signs prevent mix-ups.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "rule",
+     "start": 265.369,
+     "end": 273.497,
+     "cap": "**Stakeholder:** Never write vague 'bad communication' in exams! Name the **exact barrier**, match its **fix**, and verify with **two-way feedback**.",
+     "who": "stake"
+    }
+   ]
+  },
+  {
+   "id": "recruit",
+   "title": "Contracts, recruitment & selection",
+   "short": "Recruitment",
+   "card": true,
+   "start": 274.397,
+   "end": 417.44,
+   "lines": [
+    {
+     "id": "cont1",
+     "start": 276.197,
+     "end": 295.888,
+     "cap": "**Ms Ng:** Match contracts to demand. **Full-time** (35-plus hours) builds loyalty with high fixed wages. **Part-time** (under 30 hours) and **job shares** — two workers doing 20 hours each, equalling **1.0 FTE** (Full-Time Equivalent) — cover peaks like **McDonald's**, while **temporary, seasonal, or freelance** staff cover fixed rushes.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "cont2",
+     "start": 296.228,
+     "end": 310.009,
+     "cap": "**Stakeholder:** Never confuse **part-time** with **zero-hours**! Part-time guarantees fixed weekly hours; **zero-hours** guarantees **zero minimum hours** — flexible for bosses, but insecure with higher staff turnover!",
+     "who": "stake"
+    },
+    {
+     "id": "doc",
+     "start": 310.349,
+     "end": 328.589,
+     "cap": "**Ms Ng:** Where do applicants check if they need an accounting degree and 3 years of Excel? The **Person Specification**! **Job Description** equals the **role** — title, duties, hours, pay, location, line manager. **Person Specification** equals the **human** — essential and desirable qualifications, experience, and skills.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "pipe1",
+     "start": 328.929,
+     "end": 345.847,
+     "cap": "**Kai:** So the **6-stage recruitment pipeline** runs: 1, **job analysis** — checking if we must replace someone who leaves. 2, **Job Description and Person Specification**. 3, **advertise** internally or externally and collect **CVs, cover letters, and application forms**.",
+     "who": "kai"
+    },
+    {
+     "id": "pipe2",
+     "start": 346.187,
+     "end": 362.741,
+     "cap": "**Break-Even:** 4, **shortlist** strictly against the **Person Specification**. 5, **interviews** plus **aptitude tests** for practical skills — like **Pret A Manger's** paid 1-day shop trial — and **psychometric tests** for personality. 6, check **references** and issue the **job offer**!",
+     "who": "chart"
+    },
+    {
+     "id": "ie",
+     "start": 363.081,
+     "end": 381.769,
+     "cap": "**Ms Ng:** **Internal recruitment** is cheaper, faster, knows company culture, and motivates — but brings **no fresh outside ideas**, risks resentment, and creates a **knock-on vacancy**! **External** widens the pool and brings fresh skills, yet agencies charge **15% to 25%** of Year 1 salary and risk culture clash.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "apex1",
+     "start": 382.109,
+     "end": 407.944,
+     "cap": "**Margin:** At **Apex Dental Ltd**, hiring a **£40,000** Practice Manager externally costs **£7,200** (18% agency), **£900** ads, and **£800** (5 days at £160) — **£8,900** total. Promoting internally costs **£1,400** to backfill the receptionist, saving **£7,500**!",
+     "who": "margin"
+    },
+    {
+     "id": "apex2",
+     "start": 408.284,
+     "end": 416.54,
+     "cap": "**Ms Ng:** Still, if a struggling firm needs brand-new digital skills nobody inside possesses, external recruitment wins despite the agency fee!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "training",
+   "title": "Induction, on & off-the-job training",
+   "short": "Training",
+   "card": true,
+   "start": 417.44,
+   "end": 514.64,
+   "lines": [
+    {
+     "id": "ben",
+     "start": 419.24,
+     "end": 440.723,
+     "cap": "Garage owner Ben refuses £4,500 — three mechanics at £1,500 each — for an EV course: 'What if I pay £4,500 to train them and they leave for a rival garage?' His lead mechanic replies: 'What if you DON'T train us — and we STAY while half our customers switch to EVs we can't fix?'",
+     "who": "narr"
+    },
+    {
+     "id": "ind",
+     "start": 441.063,
+     "end": 457.34,
+     "cap": "**Ms Ng:** Learn **I - ON - OFF**. **Induction training** is strictly Day-1 orientation for **brand-new starters** — tour, fire and safety rules, IT logins, and team intros. It cuts early quitting despite low Day-1 output. Never confuse it with teaching existing staff a new machine!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "on",
+     "start": 457.68,
+     "end": 472.507,
+     "cap": "**Kai:** **On-the-job training** happens at the workstation via **shadowing**, coaching, mentoring, or job rotation — like **McDonald's** checklists or **Timpson** mentoring. It's cheap and produces output, but slows the mentor and copies **bad habits**!",
+     "who": "kai"
+    },
+    {
+     "id": "off",
+     "start": 472.847,
+     "end": 489.401,
+     "cap": "**Break-Even:** **Off-the-job training** uses external courses or simulators — like **British Airways** flight simulators, since pilots can't practise mistakes with 300 passengers! It adds specialist skills, but costs **fees, travel, and lost output days** — plus **poaching risk** by rivals!",
+     "who": "chart"
+    },
+    {
+     "id": "prod",
+     "start": 489.741,
+     "end": 502.456,
+     "cap": "**Margin:** Training raises **labour productivity** — output per worker, Total Output divided by Workers, NOT merely total output — cutting unit labour costs and boosting Herzberg motivation.",
+     "who": "margin"
+    },
+    {
+     "id": "ajim",
+     "start": 502.796,
+     "end": 513.74,
+     "cap": "**Ms Ng:** For 9- and 12-mark answers, check **skill availability and safety risk**: barista pouring fits **on-the-job**; high-voltage EV repair or pilot certification needs **off-the-job**!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "law",
+   "title": "Employment law & HR calculations",
+   "short": "Law & numbers",
+   "card": true,
+   "start": 514.64,
+   "end": 624.617,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 516.44,
+     "end": 525.272,
+     "cap": "**Ms Ng:** **Employment legislation** protects workers from exploitation and ensures fair, safe workplaces — never claim it only creates bad costs!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "disc",
+     "start": 525.612,
+     "end": 544.769,
+     "cap": "**Stakeholder:** **Equal Opportunities Laws** ban discrimination by **gender, race, disability, age, religion, or sexual orientation** — hiring on merit widens talent and avoids tribunals. **Unfair Dismissal** laws stop arbitrary sacking without fair warnings or redundancy steps.",
+     "who": "stake"
+    },
+    {
+     "id": "hs",
+     "start": 545.109,
+     "end": 557.077,
+     "cap": "**Break-Even:** **Health and Safety Legislation** mandates protective equipment (**PPE**), risk assessments, machine guards, and safety training — costing money upfront, yet cutting injuries, sick pay, fines, and scandals.",
+     "who": "chart"
+    },
+    {
+     "id": "nmw",
+     "start": 557.417,
+     "end": 569.599,
+     "cap": "**Kai:** The **National Minimum Wage** sets a legal hourly pay floor — raising Paper 1 café wage bills unless prices or productivity rise, while lifting staff morale and local spending.",
+     "who": "kai"
+    },
+    {
+     "id": "sunny1",
+     "start": 569.939,
+     "end": 586.301,
+     "cap": "**Margin:** **SunnySide Café Ltd** employs **12** baristas working **20** hours for **50** weeks — **12,000 hours**. A **£1.00** wage rise (£10.50 to £11.50) adds **£12,000** to annual wages!",
+     "who": "margin"
+    },
+    {
+     "id": "sunny2",
+     "start": 586.641,
+     "end": 606.993,
+     "cap": "**Margin:** Yet spending **£1,800** on barista training lifts weekly contribution by **£340** across 50 weeks (**£17,000**), a **£15,200** net gain. Minus £12,000: annual profit still RISES **£3,200**!",
+     "who": "margin"
+    },
+    {
+     "id": "turn",
+     "start": 607.333,
+     "end": 623.717,
+     "cap": "**Ms Ng:** Track **Labour Turnover (%)**: Staff Leaving divided by Average Staff, times 100. And deploy **AJIM** — Answer, Justify in **AO2 role context**, It depends on, Most important factor — because a forklift driver differs totally from a barista!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 624.617,
+   "end": 697.26,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 626.417,
+     "end": 632.647,
+     "cap": "**Ms Ng:** Four memory hooks and six Edexcel 4BS1 HR traps — lock these in before Exam Day.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "hooks",
+     "start": 632.987,
+     "end": 645.467,
+     "cap": "**Kai:** **S → M → C → R → F**. **JD = Duties · PS = Person's Skills**. **I - ON - OFF** for training. And **AJIM** for 9- and 12-mark evaluation!",
+     "who": "kai"
+    },
+    {
+     "id": "t1",
+     "start": 645.807,
+     "end": 653.103,
+     "cap": "**Ms Ng:** Trap 1: swapping **Job Description** (duties, hours, pay) and **Person Specification** (qualifications, experience, skills)!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "t2",
+     "start": 653.443,
+     "end": 662.509,
+     "cap": "**Break-Even:** Trap 2: calling retraining **Induction** — induction is for new starters only! And cite **bad habits** on On-the-Job plus **poaching risk** on Off-the-Job.",
+     "who": "chart"
+    },
+    {
+     "id": "t3",
+     "start": 662.849,
+     "end": 669.463,
+     "cap": "**Margin:** Trap 3: forgetting the **knock-on vacancy** left one rung down whenever you promote internally!",
+     "who": "margin"
+    },
+    {
+     "id": "t4",
+     "start": 669.803,
+     "end": 676.224,
+     "cap": "**Stakeholder:** Trap 4: mixing up **part-time** (fixed weekly hours) with **zero-hours** (zero guaranteed hours)!",
+     "who": "stake"
+    },
+    {
+     "id": "t5",
+     "start": 676.564,
+     "end": 686.228,
+     "cap": "**Kai:** Trap 5: writing vague 'bad communication' instead of naming **jargon**, **tall chain**, **overload**, or **time zones** — or assuming email fits kitchen staff!",
+     "who": "kai"
+    },
+    {
+     "id": "t6",
+     "start": 686.568,
+     "end": 696.36,
+     "cap": "**Ms Ng:** Trap 6: ignoring **AO2 scale and role context** — no headhunters for a 5-staff café — and never confusing **labour productivity** with total output!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 697.26,
+   "end": 828.829,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 699.06,
+     "end": 705.524,
+     "cap": "**Kai:** Five rapid 4BS1 HR questions! Call out your answer before the timer ring closes.",
+     "who": "kai"
+    },
+    {
+     "id": "q1",
+     "start": 705.864,
+     "end": 713.48,
+     "cap": "**Ms Ng:** Question 1: Which document lists required qualifications, experience, and skills — Job Description or Person Specification?",
+     "who": "ms_ng"
+    },
+    {
+     "id": "a1",
+     "start": 717.82,
+     "end": 725.137,
+     "cap": "**Ms Ng:** The **Person Specification**! Job Description lists role duties and pay; Person Specification lists the human's skills.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "q2",
+     "start": 725.477,
+     "end": 736.272,
+     "cap": "**Margin:** Question 2: Four management handoffs at 85% clarity drop accuracy to 52.2%. Name the barrier and structural fix.",
+     "who": "margin"
+    },
+    {
+     "id": "a2",
+     "start": 740.612,
+     "end": 748.783,
+     "cap": "**Margin:** An **excessively tall chain of command** — fixed by **delayering**, direct intranet broadcasts, and feedback checks!",
+     "who": "margin"
+    },
+    {
+     "id": "q3",
+     "start": 749.123,
+     "end": 753.987,
+     "cap": "**Stakeholder:** Question 3: Contrast a **part-time contract** with a **zero-hours contract**.",
+     "who": "stake"
+    },
+    {
+     "id": "a3",
+     "start": 758.327,
+     "end": 767.393,
+     "cap": "**Stakeholder:** **Part-time** guarantees fixed weekly hours; **zero-hours** guarantees **zero** minimum hours, offering shifts only when demand arises.",
+     "who": "stake"
+    },
+    {
+     "id": "q4",
+     "start": 767.733,
+     "end": 774.048,
+     "cap": "**Break-Even:** Question 4: State TWO drawbacks of **on-the-job training** and ONE major drawback of **off-the-job training**.",
+     "who": "chart"
+    },
+    {
+     "id": "a4",
+     "start": 778.388,
+     "end": 786.921,
+     "cap": "**Break-Even:** On-the-job slows the **mentor** and passes on **bad habits**; off-the-job brings high fees, zero output on course days, and **poaching risk**!",
+     "who": "chart"
+    },
+    {
+     "id": "q5",
+     "start": 787.261,
+     "end": 794.003,
+     "cap": "**Ms Ng:** Question 5: Give the **Labour Turnover (%)** formula, and name the legal control setting an hourly pay floor.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "a5",
+     "start": 798.343,
+     "end": 805.959,
+     "cap": "**Kai:** Staff Leaving divided by Average Staff times 100 — and the **National Minimum Wage** sets the legal hourly floor!",
+     "who": "kai"
+    },
+    {
+     "id": "outro",
+     "start": 806.299,
+     "end": 812.123,
+     "cap": "**Ms Ng:** Crisp work. Open **Practise** for the Quick check, drills, and AI-marked 4BS1 questions!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting1",
+     "start": 812.463,
+     "end": 820.185,
+     "cap": "**Ms Ng:** Kai — zero jargon, separate Job Description and Person Specification, and a quiet shift handover. You actually passed HR!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting2",
+     "start": 820.525,
+     "end": 827.629,
+     "cap": "**Kai:** Yes! Let me send an OAuth2 MFA thank-you memo at midnight — I mean, thank you **face-to-face**, Ms Ng!",
+     "who": "kai"
+    }
+   ]
+  }
+ ],
+ "total": 828.829
+}

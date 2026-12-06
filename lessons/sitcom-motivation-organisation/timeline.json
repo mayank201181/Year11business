@@ -1,0 +1,570 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Delegation Dodge",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 61.74,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.92,
+     "cap": "Room B4, Singapore. Enterprise Studio. Four weeks before Edexcel IGCSE Business 4BS1.",
+     "who": "narr"
+    },
+    {
+     "id": "kai1",
+     "start": 9.26,
+     "end": 19.351,
+     "cap": "**Kai:** Ms Ng, genius People plan! I enriched cashiers with trolley sweeping, gave sole-trader shares, and delegated stock orders so empty shelves aren't my fault!",
+     "who": "kai"
+    },
+    {
+     "id": "ng1",
+     "start": 19.691,
+     "end": 27.669,
+     "cap": "**Ms Ng:** Three syllabus errors, Kai. Sweeping is **job enlargement**, sole traders have **no shares**, and **delegation** never passes away responsibility!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "kai2",
+     "start": 28.009,
+     "end": 33.513,
+     "cap": "**Kai:** Wait — I raised pay 15% and added air conditioning! Why are staff still yawning?",
+     "who": "kai"
+    },
+    {
+     "id": "mar1",
+     "start": 33.853,
+     "end": 43.539,
+     "cap": "**Margin:** In **4BS1 Topics 2.4–2.5**, People choices drive **labour productivity**, **turnover**, **unit costs**, and margins!",
+     "who": "margin"
+    },
+    {
+     "id": "stk1",
+     "start": 43.879,
+     "end": 48.743,
+     "cap": "**Stakeholder:** As your cashier, sweeping made me quit — and as your customer, nobody is on Till 1!",
+     "who": "stake"
+    },
+    {
+     "id": "cht1",
+     "start": 49.083,
+     "end": 55.867,
+     "cap": "**Break-Even:** Intervention time: Taylor, Maslow, Herzberg, rewards, hierarchies, delegation, centralisation, and leadership!",
+     "who": "chart"
+    },
+    {
+     "id": "title",
+     "start": 56.207,
+     "end": 59.94,
+     "cap": "**MARGIN CALLERS** — Episode 4: The Delegation Dodge.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "theories",
+   "title": "Taylor, Maslow & Herzberg",
+   "short": "Theories",
+   "card": true,
+   "start": 61.74,
+   "end": 167.897,
+   "lines": [
+    {
+     "id": "kpi",
+     "start": 63.54,
+     "end": 75.231,
+     "cap": "**Ms Ng:** **Motivation** drives staff towards firm goals — lifting **labour productivity** (output per worker), cutting **labour turnover** (% leaving yearly), lowering **absenteeism** (lost days), and boosting quality.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "harb",
+     "start": 75.571,
+     "end": 85.768,
+     "cap": "**Margin:** At **Harbour Fresh Ltd**, 10 of 40 pickers quit: **25% turnover** — at **£1,800** each, wasting **£18,000**!",
+     "who": "margin"
+    },
+    {
+     "id": "tay",
+     "start": 86.108,
+     "end": 95.388,
+     "cap": "**Break-Even:** **F.W. Taylor** (1911) said money alone motivates, using **time-and-motion studies** (timed simple steps) and **differential piece-rate** pay per unit.",
+     "who": "chart"
+    },
+    {
+     "id": "stitch",
+     "start": 95.728,
+     "end": 111.088,
+     "cap": "**Margin:** **StitchCo** pays £2.40 per shirt (£0 base). **175 shirts** earn **£420**, yet rushing spikes defects **2% to 9%**! Piece-rate fails in nursing, teaching, or R&D.",
+     "who": "margin"
+    },
+    {
+     "id": "mas1",
+     "start": 111.428,
+     "end": 130.244,
+     "cap": "**Ms Ng:** **Maslow** (1943) built a **five-tier pyramid** — **Please Stay Safe, Every Star!**: **Physiological** (wage, breaks), **Safety** (contracts, PPE, pension), **Social** (teamwork), **Esteem** (praise, status), **Self-actualisation** (creative potential). Satisfied tiers stop motivating; target the next tier up!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "herz1",
+     "start": 130.584,
+     "end": 139.395,
+     "cap": "Call-centre puzzle: pay rises **15%** with air-conditioned break rooms. Complaints are cut in half — yet enthusiasm stays flat.",
+     "who": "narr"
+    },
+    {
+     "id": "herz2",
+     "start": 139.735,
+     "end": 155.543,
+     "cap": "**Ms Ng:** **Herzberg** (Two-Factor Theory, 1959)! **Hygiene factors** — pay, conditions, policy, supervision, security — only **prevent dissatisfaction** (neutral zero). Satisfaction needs **motivators**: achievement, recognition, interesting work, responsibility, and promotion!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "scale",
+     "start": 155.883,
+     "end": 166.997,
+     "cap": "**Stakeholder:** Paper 1 cafés (**under 50 staff**) use praise and seasonal menu design; Paper 2 banks (**over 250 staff**) pair competitive pay with promotion tracks!",
+     "who": "stake"
+    }
+   ]
+  },
+  {
+   "id": "financial",
+   "title": "Financial rewards & pay maths",
+   "short": "Financial pay",
+   "card": true,
+   "start": 167.897,
+   "end": 280.732,
+   "lines": [
+    {
+     "id": "jewel",
+     "start": 169.697,
+     "end": 182.412,
+     "cap": "One estate agency pays £20,000 salary plus **2% commission**. A rival jeweller uses **100% commission** (£0 base) — staff fight over walk-ins and three jewellers quit.",
+     "who": "narr"
+    },
+    {
+     "id": "sec",
+     "start": 182.752,
+     "end": 191.84,
+     "cap": "**Stakeholder:** Pure commission wrecks **Maslow's safety need** and sparks rivalry! Blending **base salary** with **commission** hits the Grade-9 hybrid sweet spot.",
+     "who": "stake"
+    },
+    {
+     "id": "base",
+     "start": 192.18,
+     "end": 207.071,
+     "cap": "**Ms Ng:** Eight **remuneration** (financial pay) methods. **Time-rate** pays per hour — protecting quality, needing supervision. **Piece-rate** pays per unit — fast, risking defects. **Annual salary** gives twelve fixed payments for security, without linking to extra effort.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "inc",
+     "start": 207.411,
+     "end": 222.216,
+     "cap": "**Kai:** **Commission** pays a sales percentage — driving revenue, risking pushy **misselling**. **Performance-Related Pay (PRP)** and **bonuses** reward hitting **KPI** (Key Performance Indicator) targets, though unfair appraisals cause resentment.",
+     "who": "kai"
+    },
+    {
+     "id": "corp",
+     "start": 222.556,
+     "end": 233.799,
+     "cap": "**Ms Ng:** **Profit sharing** — like **John Lewis Partnership** — aligns staff with profit. **Share ownership** grants discounted shares for loyalty; **fringe benefits** (perks) add non-cash healthcare, cars, or discounts.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "trap",
+     "start": 234.139,
+     "end": 247.067,
+     "cap": "**Break-Even:** Paper 1 trap: NEVER advise **share ownership** for a **sole trader** or **partnership** — no shares exist; only **Ltds and PLCs** do! Plus commission turns fixed pay into **variable cost**, cutting **break-even output**.",
+     "who": "chart"
+    },
+    {
+     "id": "priya",
+     "start": 247.407,
+     "end": 263.876,
+     "cap": "**Margin:** Commission maths! Priya earns **£1,600** basic plus **4%** above **£10,000**. On **£35,000**: subtract £10,000 for **£25,000**; 4% is **£1,000**; total **£2,600**!",
+     "who": "margin"
+    },
+    {
+     "id": "ot",
+     "start": 264.216,
+     "end": 279.832,
+     "cap": "**Margin:** Overtime maths! A baker works 35 hours at **£12** (**£420**) plus 8 overtime hours at **1.5×** (**£18/hr**, **£144**): gross wage **£564**!",
+     "who": "margin"
+    }
+   ]
+  },
+  {
+   "id": "nonfin",
+   "title": "Non-financial motivation & redesign",
+   "short": "Non-financial",
+   "card": true,
+   "start": 280.732,
+   "end": 374.196,
+   "lines": [
+    {
+     "id": "till",
+     "start": 282.532,
+     "end": 290.553,
+     "cap": "A supermarket boss tells cashiers: 'To enrich your jobs, pack bags on Till 2 and sweep trolleys too!' Morale drops immediately.",
+     "who": "narr"
+    },
+    {
+     "id": "trio",
+     "start": 290.893,
+     "end": 300.664,
+     "cap": "**Ms Ng:** Remember **Switch · Stretch · Step-Up**! **Job Rotation** switches staff between same-level tasks — reception, concierge, breakfast — cutting boredom and building **multi-skilled cover**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "enlg",
+     "start": 301.004,
+     "end": 312.417,
+     "cap": "**Stakeholder:** **Job Enlargement** stretches **horizontally** — extra chores at the SAME low skill tier, like sweeping trolleys or restocking mini-bars. Staff resent it as unpaid workload!",
+     "who": "stake"
+    },
+    {
+     "id": "enrh",
+     "start": 312.757,
+     "end": 323.488,
+     "cap": "**Ms Ng:** True **Job Enrichment** (Herzberg) steps **vertically** UP — higher skill, autonomy, and authority, like resolving complaints, authorising refunds up to £20, or mentoring — though needing **training**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "emp",
+     "start": 323.828,
+     "end": 335.412,
+     "cap": "**Kai:** **Empowerment** gives frontline autonomy — **Ritz-Carlton** lets staff spend **$2,000** rescuing a guest's stay without asking a boss, boosting **esteem**, though untrained staff risk errors.",
+     "who": "kai"
+    },
+    {
+     "id": "team",
+     "start": 335.752,
+     "end": 346.931,
+     "cap": "**Break-Even:** **Autonomous teamworking** (**cell production**) meets Maslow's **social** need. **Toyota** cells rotate every two hours, pull the **Andon** cord for quality, and drive **Kaizen** — plus praise and promotion.",
+     "who": "chart"
+    },
+    {
+     "id": "roi",
+     "start": 347.271,
+     "end": 363.463,
+     "cap": "**Margin:** Enrichment ROI! Training **12** tech staff at **£600** costs **£7,200**. Resignations fall **5 to 1** — **4** fewer save **£4,500** each (**£18,000**): **£10,800** Year 1 net gain!",
+     "who": "margin"
+    },
+    {
+     "id": "caveat",
+     "start": 363.803,
+     "end": 373.296,
+     "cap": "**Ms Ng:** Golden 9-mark rule: non-financial rewards FAIL if **hygiene factors** are broken! Underpaid staff resent 'Employee of the Month' badges until base pay is fair.",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "structure",
+   "title": "Hierarchies, span & delegation",
+   "short": "Org charts",
+   "card": true,
+   "start": 374.196,
+   "end": 478.561,
+   "lines": [
+    {
+     "id": "ceo",
+     "start": 375.996,
+     "end": 388.796,
+     "cap": "A 6-layer supermarket cuts two tiers to save **£900,000**. Managers' **span of control** jumps **4 to 14**, and the CEO says: 'Delegate stock orders so you aren't accountable!'",
+     "who": "narr"
+    },
+    {
+     "id": "vocab",
+     "start": 389.136,
+     "end": 401.381,
+     "cap": "**Ms Ng:** Four org-chart terms across **HR, Finance, Marketing, and Operations**. **Hierarchy** is the management layers. **Chain of command** is the vertical line orders travel down — long chains slow and distort messages.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "span",
+     "start": 401.721,
+     "end": 411.001,
+     "cap": "**Break-Even:** **Span of control** counts subordinates reporting **directly** to one manager — ONLY immediate links below that box! **Delayering** cuts middle layers to flatten the chart.",
+     "who": "chart"
+    },
+    {
+     "id": "tall",
+     "start": 411.341,
+     "end": 422.627,
+     "cap": "**Ms Ng:** Layers and span move inversely! **Tall structures** (many layers, narrow span 2–3) give close control for unskilled or high-risk work and promotion rungs — yet slow comms and inflate salaries.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "flat",
+     "start": 422.967,
+     "end": 434.081,
+     "cap": "**Kai:** **Flat structures** (few layers, wide span 7–10) cut overheads and speed frontline comms — empowering skilled staff, though risking burnout and fewer title promotions!",
+     "who": "kai"
+    },
+    {
+     "id": "deleg",
+     "start": 434.421,
+     "end": 445.643,
+     "cap": "**Ms Ng:** Fix Kai's title blunder! **Delegation** passes **authority** down to a subordinate, while **ultimate responsibility** stays with the manager! **Authority Goes Down, Accountability Stays Crowned.**",
+     "who": "ms_ng"
+    },
+    {
+     "id": "eng",
+     "start": 445.983,
+     "end": 458.527,
+     "cap": "**Break-Even:** Org-chart count! One MD manages **4** Directors, **5** Team Leaders each (**20**), and **6** Operatives each (**120**). Total: **145** staff — yet MD **span of control** is **4**!",
+     "who": "chart"
+    },
+    {
+     "id": "delay",
+     "start": 458.867,
+     "end": 477.661,
+     "cap": "**Margin:** Delayering payback — like **Asda**! Cutting **15** managers on **£48,000** saves **£720,000**, minus **£18,000** redundancy each (**£270,000**): **£450,000** net Year 1, **£720,000** Year 2+!",
+     "who": "margin"
+    }
+   ]
+  },
+  {
+   "id": "leadership",
+   "title": "Centralisation, leadership & AJIM",
+   "short": "Leadership & AJIM",
+   "card": true,
+   "start": 478.561,
+   "end": 576.656,
+   "lines": [
+    {
+     "id": "bite",
+     "start": 480.361,
+     "end": 490.175,
+     "cap": "Burger chain **BiteKing** runs 40 countries from London with identical beef menus (**centralised**). UK and US sales soar, yet India and Japan flop.",
+     "who": "narr"
+    },
+    {
+     "id": "cent",
+     "start": 490.515,
+     "end": 502.547,
+     "cap": "**Stakeholder:** **Centralised** head-office control gives **brand consistency**, crisis speed, and **purchasing economies of scale** (bulk discounts) — yet misses local tastes and demotivates branch managers!",
+     "who": "stake"
+    },
+    {
+     "id": "decent",
+     "start": 502.887,
+     "end": 517.137,
+     "cap": "**Ms Ng:** **Decentralised** branches adapt fast locally and empower managers, risking inconsistency. **McDonald's** uses a **hybrid**: centralise branding, hygiene, and potatoes; decentralise India's **McAloo Tikki** and Japan's **Teriyaki Burger**!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "bulk",
+     "start": 517.477,
+     "end": 536.507,
+     "cap": "**Margin:** Bulk-buying maths! **20** cafés buy **150 kg** monthly at **£14/kg** (**£42,000**). A **15%** central discount saves **£6,300**; minus **£3,200** van delivery equals **£3,100** net monthly saving!",
+     "who": "margin"
+    },
+    {
+     "id": "lead1",
+     "start": 536.847,
+     "end": 550.351,
+     "cap": "**Ms Ng:** Three leadership styles. **Autocratic** gives **one-way downward** orders — best in crises or unskilled teams, risking turnover. **Democratic** uses **two-way consultation** and delegation — lifting esteem, yet slower when urgent.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "lead2",
+     "start": 550.691,
+     "end": 560.76,
+     "cap": "**Kai:** **Laissez-faire** ('let it be') sets goals and steps back — thriving at **Valve** and **Supercell** pods of 5 to 10 experts, yet drifting if KPIs are unclear!",
+     "who": "kai"
+    },
+    {
+     "id": "exam",
+     "start": 561.1,
+     "end": 575.756,
+     "cap": "**Break-Even:** **4BS1** exam craft! **3-mark Explain** needs point, because, therefore — NO context! For **6, 9, and 12 marks**, weave AO2 context and end with **AJIM**: Answer, Justify both sides, It depends on, Most important factor!",
+     "who": "chart"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 576.656,
+   "end": 651.603,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 578.456,
+     "end": 583.853,
+     "cap": "**Ms Ng:** Four memory hooks and six Edexcel 4BS1 traps — nail these before Exam Day.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "hooks",
+     "start": 584.193,
+     "end": 594.689,
+     "cap": "**Kai:** Maslow: **Please Stay Safe, Every Star!** Redesign: **Switch · Stretch · Step-Up**. Delegation: **Authority Goes Down, Accountability Stays Crowned**. And **AJIM**!",
+     "who": "kai"
+    },
+    {
+     "id": "t1",
+     "start": 595.029,
+     "end": 605.291,
+     "cap": "**Ms Ng:** Trap 1: calling pay or break rooms **Herzberg motivators**! They are **hygiene factors** stopping dissatisfaction — motivation needs recognition, responsibility, or enrichment.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "t2",
+     "start": 605.631,
+     "end": 615.679,
+     "cap": "**Stakeholder:** Trap 2: calling extra chores **job enrichment**! Trolley sweeping is horizontal **job enlargement** — enrichment adds vertical challenge and authority.",
+     "who": "stake"
+    },
+    {
+     "id": "t3",
+     "start": 616.019,
+     "end": 623.741,
+     "cap": "**Break-Even:** Trap 3: recommending **share ownership** for a **sole trader** or **partnership** — no shares exist! And subtract the **commission threshold** first.",
+     "who": "chart"
+    },
+    {
+     "id": "t4",
+     "start": 624.081,
+     "end": 632.423,
+     "cap": "**Kai:** Trap 4: claiming **delegation** passes away blame! Authority goes down; **ultimate responsibility** stays crowned with the manager!",
+     "who": "kai"
+    },
+    {
+     "id": "t5",
+     "start": 632.763,
+     "end": 641.787,
+     "cap": "**Margin:** Trap 5: counting every worker for **span of control** — count **direct reports ONLY**! And weigh Year 1 **redundancy costs** when **delayering**.",
+     "who": "margin"
+    },
+    {
+     "id": "t6",
+     "start": 642.127,
+     "end": 650.703,
+     "cap": "**Ms Ng:** Trap 6: calling **autocratic** always bad, or sitting on the fence in 9-mark **Justify**! Judge by urgency, skill, and cash with **AJIM**.",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 651.603,
+   "end": 790.425,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 653.403,
+     "end": 659.141,
+     "cap": "**Kai:** Five rapid 4BS1 questions! Say each answer before the timer ring closes.",
+     "who": "kai"
+    },
+    {
+     "id": "q1",
+     "start": 659.481,
+     "end": 666.457,
+     "cap": "**Ms Ng:** Question 1: Pay rises 15% and break rooms improve, yet enthusiasm stays flat. Under **Herzberg**, why?",
+     "who": "ms_ng"
+    },
+    {
+     "id": "a1",
+     "start": 670.797,
+     "end": 680.12,
+     "cap": "**Ms Ng:** Pay and conditions are **hygiene factors** — stopping dissatisfaction only! Extra effort needs **motivators** like recognition, responsibility, or enrichment.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "q2",
+     "start": 680.46,
+     "end": 690.7,
+     "cap": "**Margin:** Question 2: Marcus earns **£1,800** plus **5% commission** above **£8,000**. Sales hit **£24,000**. Total pay?",
+     "who": "margin"
+    },
+    {
+     "id": "a2",
+     "start": 695.04,
+     "end": 704.256,
+     "cap": "**Margin:** **£2,600**! Subtract £8,000 (£16,000), take 5% (**£800**), then add £1,800!",
+     "who": "margin"
+    },
+    {
+     "id": "q3",
+     "start": 704.596,
+     "end": 711.871,
+     "cap": "**Stakeholder:** Question 3: Cashiers scan groceries, pack bags, AND sweep trolleys — rotation, enlargement, or enrichment?",
+     "who": "stake"
+    },
+    {
+     "id": "a3",
+     "start": 716.211,
+     "end": 723.891,
+     "cap": "**Stakeholder:** **Job enlargement** — horizontal extra tasks at the same skill level! **Enrichment** adds vertical challenge and authority.",
+     "who": "stake"
+    },
+    {
+     "id": "q4",
+     "start": 724.231,
+     "end": 736.988,
+     "cap": "**Break-Even:** Question 4: A CEO manages 3 Regional Directors, 6 Store Managers each, 8 Assistants each. What is a **Regional Director's span of control**, and if they delegate rotas, who keeps responsibility?",
+     "who": "chart"
+    },
+    {
+     "id": "a4",
+     "start": 741.328,
+     "end": 747.429,
+     "cap": "**Break-Even:** Span equals **6** (direct reports only) — and **ultimate responsibility** stays with the **Regional Director**!",
+     "who": "chart"
+    },
+    {
+     "id": "q5",
+     "start": 747.769,
+     "end": 752.996,
+     "cap": "**Ms Ng:** Question 5: Why can't a sole trader issue shares — and when does **autocratic** leadership win?",
+     "who": "ms_ng"
+    },
+    {
+     "id": "a5",
+     "start": 757.336,
+     "end": 765.507,
+     "cap": "**Kai:** Sole traders are **unincorporated** with **no shares**! And **autocratic** wins in **urgent crises** or **unskilled, high-risk** teams.",
+     "who": "kai"
+    },
+    {
+     "id": "outro",
+     "start": 765.847,
+     "end": 771.479,
+     "cap": "**Ms Ng:** Sharp work! Now open **Practise** for the Quick check, drills, and AI-marked 4BS1 questions.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting1",
+     "start": 771.819,
+     "end": 779.349,
+     "cap": "**Ms Ng:** Revised People plan approved, Kai: fair base pay plus bonus, real enrichment on seasonal recipes, and a flat 2-layer café!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting2",
+     "start": 779.689,
+     "end": 789.225,
+     "cap": "**Kai:** Awesome! Margin, I'm delegating my homework to you — wait, I STILL keep ultimate responsibility?! Fine, I'll write that AJIM essay myself!",
+     "who": "kai"
+    }
+   ]
+  }
+ ],
+ "total": 790.425
+}

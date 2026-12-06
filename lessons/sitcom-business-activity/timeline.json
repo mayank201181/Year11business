@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Unlimited Trouble",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 67.436,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.155,
+     "cap": "Room B4, Singapore. Enterprise Studio. Five weeks before Edexcel IGCSE Business 4BS1.",
+     "who": "narr"
+    },
+    {
+     "id": "kai1",
+     "start": 9.495,
+     "end": 16.897,
+     "cap": "**Kai:** Picture this, Ms Ng: four staff, one iced-matcha stall — and Tuesday I float as a **PLC** for maximum profit!",
+     "who": "kai"
+    },
+    {
+     "id": "ng1",
+     "start": 17.237,
+     "end": 26.027,
+     "cap": "**Ms Ng:** Sit down, Kai. A four-person stall cannot float as a **PLC** — and with **unlimited liability**, unpaid debts risk your personal savings!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "ng2",
+     "start": 26.367,
+     "end": 36.329,
+     "cap": "**Ms Ng:** Circle two **4BS1** clues in ten seconds: size — **Paper 1** is **under 50 staff**, **Paper 2** is **over 250** — and **legal ownership**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "margin1",
+     "start": 36.669,
+     "end": 44.157,
+     "cap": "**Margin:** I am Margin. Skip **cash flow** while chasing instant profit, and bailiffs padlock your matcha van by Friday!",
+     "who": "margin"
+    },
+    {
+     "id": "stake1",
+     "start": 44.497,
+     "end": 52.519,
+     "cap": "**Stakeholder:** I am Stakeholder! Customers want cheap drinks, workers want higher pay, shareholders want dividends — welcome to conflict!",
+     "who": "stake"
+    },
+    {
+     "id": "chart1",
+     "start": 52.859,
+     "end": 61.285,
+     "cap": "**Break-Even:** Emergency rescue time: SMART objectives, stakeholders, the ownership ladder, franchises, sectors, and **AJIM** exam chains!",
+     "who": "chart"
+    },
+    {
+     "id": "title",
+     "start": 61.625,
+     "end": 65.636,
+     "cap": "**MARGIN CALLERS** — Episode 1: Unlimited Trouble.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "objectives",
+   "title": "Objectives & SMART targets",
+   "short": "Objectives",
+   "card": true,
+   "start": 67.436,
+   "end": 174.895,
+   "lines": [
+    {
+     "id": "paradox",
+     "start": 69.236,
+     "end": 86.068,
+     "cap": "**Ms Ng:** Riddle me this. Maya quits her £48,000 banking job to run a four-staff Bristol bakery making **£19,000** profit — and celebrates. A 14,000-staff supermarket **PLC** makes **£85 million**, and sacks its CEO. Why?",
+     "who": "ms_ng"
+    },
+    {
+     "id": "why",
+     "start": 86.408,
+     "end": 98.867,
+     "cap": "**Break-Even:** Because success is measured against **business objectives** — stated, measurable targets! Maya's Year 1 goal was **survival** plus independence, while the PLC missed its **£140 million** target.",
+     "who": "chart"
+    },
+    {
+     "id": "fin",
+     "start": 99.207,
+     "end": 110.364,
+     "cap": "**Margin:** **Financial objectives** are **survival**, **profit maximisation** (total revenue minus total costs), **sales growth**, **market share**, and **financial security**.",
+     "who": "margin"
+    },
+    {
+     "id": "nonfin",
+     "start": 110.704,
+     "end": 122.843,
+     "cap": "**Kai:** **Non-financial objectives** are **social and ethical aims**, **personal satisfaction and challenge**, plus **independence and control** — refusing outside investors so nobody outvotes you!",
+     "who": "kai"
+    },
+    {
+     "id": "smart",
+     "start": 123.183,
+     "end": 130.095,
+     "cap": "**Ms Ng:** Ditch vague wishes like 'sell more'. Set **SMART** targets: **S**pecific, **M**easurable, **A**chievable, **R**elevant, and **T**ime-bound.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "kopi",
+     "start": 130.435,
+     "end": 150.915,
+     "cap": "**Margin:** **Kopi Craft Ltd** (32 staff) targeted **12% market share** — a firm's percentage of total market sales. Divide **£660,000** sales by the **£5,000,000** market, times 100: **13.2%**, beating target by **1.2 percentage points**!",
+     "who": "margin"
+    },
+    {
+     "id": "evolve",
+     "start": 151.255,
+     "end": 162.839,
+     "cap": "**Break-Even:** Objectives evolve! A **start-up** seeks **survival**; a growing **SME** shifts to **profit and sales**; a Paper 2 **PLC** chases **market share** and **dividends** — profits paid to shareholders.",
+     "who": "chart"
+    },
+    {
+     "id": "shock",
+     "start": 163.179,
+     "end": 173.995,
+     "cap": "**Ms Ng:** Rising interest rates, inflation, or a **multinational** rival can push firms back to **survival**, while converting from **Ltd** to **PLC** adds pressure for short-term dividends.",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "stakeholders",
+   "title": "Stakeholders & conflicts",
+   "short": "Stakeholders",
+   "card": true,
+   "start": 174.895,
+   "end": 273.779,
+   "lines": [
+    {
+     "id": "def",
+     "start": 176.695,
+     "end": 189.729,
+     "cap": "**Stakeholder:** A **stakeholder** is anyone with a direct interest in — and affected by — a business. Every **shareholder** is a stakeholder, but workers, customers, and locals are stakeholders without owning a single share!",
+     "who": "stake"
+    },
+    {
+     "id": "velo",
+     "start": 190.069,
+     "end": 200.715,
+     "cap": "Flashpoint: **VeloPlc** spends £40 million on robotic arms replacing **180 workers**, cutting unit costs by **22%**.",
+     "who": "narr"
+    },
+    {
+     "id": "velo2",
+     "start": 201.055,
+     "end": 212.297,
+     "cap": "**Stakeholder:** Instant tug-of-war! **Shareholders** cheer higher profits and **customers** welcome lower prices, while **employees** fight redundancy and the **local community** loses shop spending.",
+     "who": "stake"
+    },
+    {
+     "id": "groups",
+     "start": 212.637,
+     "end": 223.475,
+     "cap": "**Ms Ng:** **Internal stakeholders** sit inside the firm: **owners**, **managers**, and **employees**. **External stakeholders** sit outside: **customers**, **suppliers**, **banks**, **local community**, and **government**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "clash",
+     "start": 223.815,
+     "end": 237.66,
+     "cap": "**Kai:** Every choice sparks trade-offs: 90-day supplier terms aid buyer cash flow yet starve suppliers; cheaper ingredients boost margins yet risk quality; a late-night depot adds jobs yet brings lorry noise.",
+     "who": "kai"
+    },
+    {
+     "id": "hotel",
+     "start": 238.0,
+     "end": 261.765,
+     "cap": "**Margin:** Quantify **Harbour Hotel Ltd**: 40 staff on £25,000 equals a **£1,000,000** wage bill; operating profit is **£220,000**. An **8% pay rise** costs **£80,000** (£2,000 each), cutting short-run profit by **36.4%** to **£140,000**!",
+     "who": "margin"
+    },
+    {
+     "id": "longrun",
+     "start": 262.105,
+     "end": 272.879,
+     "cap": "**Ms Ng:** Grade-9 **AJIM** pivot: weigh **short-run conflict** against **long-run alignment**. Fair wages cut turnover, lift customer service, and grow long-term shareholder profit!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "ownership",
+   "title": "Ownership & limited liability",
+   "short": "Ownership",
+   "card": true,
+   "start": 273.779,
+   "end": 406.348,
+   "lines": [
+    {
+     "id": "amir",
+     "start": 275.579,
+     "end": 295.269,
+     "cap": "Sole trader **Amir's Catering** invests £15,000, closes owing £95,000, and sells its vans for £20,000. Neighbour **Priya** puts £15,000 into shares of **Bento Box Ltd**, which also collapses owing £95,000 above assets.",
+     "who": "narr"
+    },
+    {
+     "id": "firewall",
+     "start": 295.609,
+     "end": 315.023,
+     "cap": "**Break-Even:** Behold the **legal firewall**! Amir is **unincorporated** — no separate legal identity — with **unlimited liability**, owing **£75,000** personally from savings or his home! Priya's **Ltd** is **incorporated** with **limited liability**: she pays **£0 extra**, losing only her £15,000 shares.",
+     "who": "chart"
+    },
+    {
+     "id": "ladder",
+     "start": 315.363,
+     "end": 331.555,
+     "cap": "**Ms Ng:** Climb the **Ownership Ladder**: **Sole Trader** (one owner, private, unlimited, no continuity), **Partnership** (2 to 20+ partners, shared skills, still unlimited), **Private Limited Company (Ltd)**, and **Public Limited Company (PLC)**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "deed",
+     "start": 331.895,
+     "end": 356.172,
+     "cap": "**Margin:** A **Deed of Partnership** legally fixes capital, duties, exits, and profit ratios — without one, profits split equally! Elena and Tariq split **£85,000** **3 to 2**: £17,000 per part gives Elena **£51,000** and Tariq **£34,000**. In **PhysioCare Ltd**, Elena's loss stops at her **£18,000** shares.",
+     "who": "margin"
+    },
+    {
+     "id": "ltd",
+     "start": 356.512,
+     "end": 371.68,
+     "cap": "**Kai:** An **Ltd** is ideal for growing Paper 1 firms: shares sell privately with board approval — like **Brompton Bicycle Ltd** guarding research, or **Gymshark Ltd** selling 21% while keeping **over 50% voting control**!",
+     "who": "kai"
+    },
+    {
+     "id": "plc",
+     "start": 372.02,
+     "end": 393.033,
+     "cap": "**Ms Ng:** A Paper 2 **PLC** raises vast equity via **flotation** (an Initial Public Offering on a Stock Exchange, needing **£50,000+** UK share capital) — bringing public accounts, **divorce between ownership and control** (shareholders own while salaried directors run strategy), and **hostile takeover** risk over **50%**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "trap",
+     "start": 393.373,
+     "end": 405.448,
+     "cap": "**Break-Even:** Never advise a 12-staff Paper 1 sole trader to become a **PLC** — choose **Ltd**! And **limited liability** shields **shareholders' personal assets**; the company still owes its corporate debts.",
+     "who": "chart"
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "title": "Franchises, social & public",
+   "short": "Franchise & Public",
+   "card": true,
+   "start": 406.348,
+   "end": 521.744,
+   "lines": [
+    {
+     "id": "zara",
+     "start": 408.148,
+     "end": 421.801,
+     "cap": "Zara has £60,000 for a chicken shop: launch her own brand keeping 100% of profit, or pay **£25,000** upfront plus an **8% revenue royalty** for **RoostKing**.",
+     "who": "narr"
+    },
+    {
+     "id": "flow",
+     "start": 422.141,
+     "end": 435.688,
+     "cap": "**Ms Ng:** Circle the ending! The **franchisor** (-OR, Owner) supplies the brand, national ads, and training. The **franchisee** (-EE, Entrepreneur paying the fee) pays upfront fees plus **royalties** — an ongoing percentage of **revenue**, not profit!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sides",
+     "start": 436.028,
+     "end": 454.908,
+     "cap": "**Kai:** Zara gets lower Year 1 risk and easier bank loans, yet on **£500,000** revenue she pays **£40,000 yearly** — even in a loss — with zero menu freedom! Franchisors like **Domino's** (over **90%** franchised in the UK and Ireland) expand fast on franchisee capital, risking rogue-branch damage.",
+     "who": "kai"
+    },
+    {
+     "id": "devgym",
+     "start": 455.248,
+     "end": 478.011,
+     "cap": "**Margin:** Dev's gym franchise earns **£320,000** revenue. An **8% royalty** plus **2% marketing levy** equals **10%** (**£32,000**). Add **£245,000** local costs for **£277,000** total, leaving **£43,000** operating profit.",
+     "who": "margin"
+    },
+    {
+     "id": "jv",
+     "start": 478.351,
+     "end": 491.193,
+     "cap": "**Stakeholder:** A **joint venture** pairs two firms in a shared entity to pool expertise and risk — though cultures can clash — while **lifestyle and online firms** use low-cost e-commerce to fund the owner's preferred life.",
+     "who": "stake"
+    },
+    {
+     "id": "social",
+     "start": 491.533,
+     "end": 503.587,
+     "cap": "**Stakeholder:** A **social enterprise** — like **Divine Chocolate** — is NOT a charity living on donations! It trades commercially, reinvesting most surpluses into a social or environmental mission.",
+     "who": "stake"
+    },
+    {
+     "id": "public",
+     "start": 503.927,
+     "end": 520.844,
+     "cap": "**Ms Ng:** **Public corporations** — state rail, national health services, BBC — are government-owned in the **public sector** for public service. **Privatisation** sells state firms to private buyers for investment, risking cuts to rural routes. A **PLC** is 100% **private sector**!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "sectors",
+   "title": "Sectors, size, failure & AJIM",
+   "short": "Sectors & Exam",
+   "card": true,
+   "start": 521.744,
+   "end": 633.983,
+   "lines": [
+    {
+     "id": "pst",
+     "start": 523.544,
+     "end": 536.003,
+     "cap": "**Break-Even:** Three sectors form an interdependent chain: **Primary** extracts raw materials (coffee farming), **Secondary** manufactures (roasting beans), and **Tertiary** provides services (high-street cafés).",
+     "who": "chart"
+    },
+    {
+     "id": "shift",
+     "start": 536.343,
+     "end": 560.087,
+     "cap": "**Margin:** **Industrialisation** grows manufacturing; **de-industrialisation** shifts **75%+** of developed jobs and GDP into services. In Country X's **$400bn** GDP, minus $24bn primary and $96bn secondary leaves **$280bn** tertiary — **70%** of GDP!",
+     "who": "margin"
+    },
+    {
+     "id": "size",
+     "start": 560.427,
+     "end": 572.885,
+     "cap": "**Ms Ng:** Four valid **business size** measures: **employees**, **revenue**, **capital employed**, and **market share**. Never use **profit** — a giant airline can lose £200m while a ten-person fund makes £20m!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "oak",
+     "start": 573.225,
+     "end": 589.588,
+     "cap": "**Margin:** **OakCraft Ltd** holds **£400,000** in profitable hotel orders yet goes bust on Friday! Paying timber and wages now while hotels take **90-day credit** causes **cash-flow insolvency**: **profit is not cash!**",
+     "who": "margin"
+    },
+    {
+     "id": "fail",
+     "start": 589.928,
+     "end": 602.685,
+     "cap": "**Kai:** Other failure killers: **under-capitalisation**, poor research, weak cost control, and **failing to innovate** like **Kodak and Blockbuster** — plus external shocks like recessions, higher interest rates, and rivals.",
+     "who": "kai"
+    },
+    {
+     "id": "cmd",
+     "start": 603.025,
+     "end": 616.529,
+     "cap": "**Ms Ng:** Master **4BS1** command words: **Outline** (2 marks) = point plus **AO2 context**; **Explain** (3 marks) = point plus **two linked AO3 steps**; **Analyse** (6 marks) = two contextual chains!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "chain",
+     "start": 616.869,
+     "end": 633.083,
+     "cap": "**Break-Even:** Ditch generic lines like 'this raises sales'! Quote exact products, staff counts, and figures — and close **9-mark Justify** and **12-mark Evaluate** essays with **AJIM**: **A**nswer, **J**ustify both sides in context, **I**t depends on, **M**ost important factor!",
+     "who": "chart"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 633.983,
+   "end": 709.868,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 635.783,
+     "end": 641.329,
+     "cap": "**Ms Ng:** Four memory hooks and six Edexcel 4BS1 traps — nail these to protect your grade.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "hooks",
+     "start": 641.669,
+     "end": 653.296,
+     "cap": "**Kai:** **SMART** targets. Ladder: **S → P → Ltd → PLC**. Sectors: **Extract → Make → Serve**. And **AJIM** for 9 and 12 marks!",
+     "who": "kai"
+    },
+    {
+     "id": "t1",
+     "start": 653.636,
+     "end": 660.591,
+     "cap": "**Ms Ng:** Trap 1: telling a Paper 1 firm under 50 staff to float as a **PLC**. Always recommend a private **Ltd**!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "t2",
+     "start": 660.931,
+     "end": 669.251,
+     "cap": "**Margin:** Trap 2: calling a **PLC** 'public sector'. PLCs are **private sector**; state bodies are **public corporations**!",
+     "who": "margin"
+    },
+    {
+     "id": "t3",
+     "start": 669.591,
+     "end": 681.004,
+     "cap": "**Stakeholder:** Trap 3: mixing up **franchisor** and **franchisee**. **-OR** owns the brand; **-EE** pays the fee — wrong side scores **zero**!",
+     "who": "stake"
+    },
+    {
+     "id": "t4",
+     "start": 681.344,
+     "end": 689.557,
+     "cap": "**Break-Even:** Trap 4: saying **limited liability** erases company debts. Corporate assets still pay debts; it protects **shareholders' personal assets**!",
+     "who": "chart"
+    },
+    {
+     "id": "t5",
+     "start": 689.897,
+     "end": 700.585,
+     "cap": "**Kai:** Trap 5: confusing **profit** with **cash** or **business size**! Cash-flow insolvency kills profitable firms, and size uses staff, revenue, capital, or share.",
+     "who": "kai"
+    },
+    {
+     "id": "t6",
+     "start": 700.925,
+     "end": 708.968,
+     "cap": "**Ms Ng:** Trap 6: dropping **AO2 case-study context** or writing one-sided essays without an **AJIM** 'It depends on' verdict!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 709.868,
+   "end": 835.891,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 711.668,
+     "end": 718.921,
+     "cap": "**Kai:** Five rapid Edexcel 4BS1 questions! Say each answer out loud before the timer ring closes.",
+     "who": "kai"
+    },
+    {
+     "id": "q1",
+     "start": 719.261,
+     "end": 730.035,
+     "cap": "**Margin:** Question 1: A retailer sells £360,000 in a £2,400,000 regional market. What is its **market share** percentage?",
+     "who": "margin"
+    },
+    {
+     "id": "a1",
+     "start": 734.375,
+     "end": 744.529,
+     "cap": "**Margin:** **15%**! Divide £360,000 by £2,400,000 to get 0.15, then multiply by 100.",
+     "who": "margin"
+    },
+    {
+     "id": "q2",
+     "start": 744.869,
+     "end": 748.389,
+     "cap": "**Stakeholder:** Question 2: How does a **stakeholder** differ from a **shareholder**?",
+     "who": "stake"
+    },
+    {
+     "id": "a2",
+     "start": 752.729,
+     "end": 760.217,
+     "cap": "**Stakeholder:** A **shareholder** owns shares in an Ltd or PLC; a **stakeholder** is anyone affected by the business!",
+     "who": "stake"
+    },
+    {
+     "id": "q3",
+     "start": 760.557,
+     "end": 766.317,
+     "cap": "**Break-Even:** Question 3: Which two ownership forms carry **unlimited liability**, risking personal assets?",
+     "who": "chart"
+    },
+    {
+     "id": "a3",
+     "start": 770.657,
+     "end": 776.481,
+     "cap": "**Break-Even:** **Sole traders** and ordinary **partnerships** — unincorporated, with no separate legal identity!",
+     "who": "chart"
+    },
+    {
+     "id": "q4",
+     "start": 776.821,
+     "end": 781.92,
+     "cap": "**Ms Ng:** Question 4: Why can franchise **royalties** hurt a franchisee even in a loss-making month?",
+     "who": "ms_ng"
+    },
+    {
+     "id": "a4",
+     "start": 786.26,
+     "end": 792.127,
+     "cap": "**Kai:** Royalties are a percentage of **revenue**, not profit — payable even when costs exceed sales!",
+     "who": "kai"
+    },
+    {
+     "id": "q5",
+     "start": 792.467,
+     "end": 798.611,
+     "cap": "**Ms Ng:** Question 5: Name the **one invalid metric** you must NEVER use for business size — plus two valid ones.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "a5",
+     "start": 802.951,
+     "end": 808.668,
+     "cap": "**Margin:** Never use **profit**! Use **employees**, **revenue**, **capital employed**, or **market share**.",
+     "who": "margin"
+    },
+    {
+     "id": "outro",
+     "start": 809.008,
+     "end": 815.429,
+     "cap": "**Ms Ng:** Sharp work! Now open **Practise** for the Quick check, drills, and AI-marked Edexcel 4BS1 questions.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting1",
+     "start": 815.769,
+     "end": 824.644,
+     "cap": "**Ms Ng:** Your revised pitch is approved! Welcome to **Kai's Matcha Ltd** — four staff, Year 1 survival target, keeping 60% voting shares!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting2",
+     "start": 824.984,
+     "end": 834.691,
+     "cap": "**Kai:** Yes! Wait — Margin, a hotel owes me £500 on 90-day credit, so that is cash in my till today, right? …Why is Margin turning red?",
+     "who": "kai"
+    }
+   ]
+  }
+ ],
+ "total": 835.891
+}

@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Just in Time for Trouble",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 68.119,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.365,
+     "cap": "Room B4, Singapore. Enterprise Studio. Four weeks before Edexcel IGCSE Business 4BS1.",
+     "who": "narr"
+    },
+    {
+     "id": "kai1",
+     "start": 8.705,
+     "end": 19.735,
+     "cap": "**Kai:** Behold my launch, Ms Ng: a **£900 solar-heated umbrella** — zero surveys, **BOGOF** bargain-bin flyers, off a zero-stock **JIT** mass line!",
+     "who": "kai"
+    },
+    {
+     "id": "ng1",
+     "start": 20.075,
+     "end": 27.883,
+     "cap": "**Ms Ng:** Freeze, Kai! **Marketing** satisfies customer needs profitably; **Operations** turns inputs into quality goods at competitive unit cost.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "ng2",
+     "start": 28.223,
+     "end": 36.628,
+     "cap": "**Ms Ng:** From **Paper 1** SMEs under **50 staff** to **Paper 2** PLCs over **250**, luxury marketing fails on cheap mass assembly!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "margin1",
+     "start": 36.968,
+     "end": 45.139,
+     "cap": "**Margin:** I am Margin. Cut prices without checking **Price Elasticity**, or confuse **total cost** with **unit cost**, and marks vanish!",
+     "who": "margin"
+    },
+    {
+     "id": "stake1",
+     "start": 45.479,
+     "end": 53.159,
+     "cap": "**Stakeholder:** I am Stakeholder! Buyers want quality, staff hate boring flow lines, and zero safety stock halts on one port strike!",
+     "who": "stake"
+    },
+    {
+     "id": "chart1",
+     "start": 53.499,
+     "end": 61.648,
+     "cap": "**Break-Even:** Rescue plan: research, **PED**, the **4Ps**, **Boston Matrix**, **Life Cycle**, **Job, Batch, Flow**, **JIT**, scale curves, and **TQM**!",
+     "who": "chart"
+    },
+    {
+     "id": "title",
+     "start": 61.988,
+     "end": 66.319,
+     "cap": "**MARGIN CALLERS** — Episode 7: Just in Time for Trouble.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": "Research, sampling & segmentation",
+   "short": "Research",
+   "card": true,
+   "start": 68.119,
+   "end": 161.264,
+   "lines": [
+    {
+     "id": "orient",
+     "start": 69.919,
+     "end": 81.652,
+     "cap": "**Ms Ng:** Leila's dad spent **£18,000** inventing a heated umbrella first — **product-orientated** (like Dyson, high flop risk). Leila asks buyers first — **market-orientated**, cutting failure risk!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "prisec",
+     "start": 81.992,
+     "end": 94.493,
+     "cap": "**Stakeholder:** Asking **40 commuters** is **Primary (field)** — tailored surveys, yet costly. Met Office and Mintel reports are **Secondary (desk)** — cheap, yet outdated; rival websites are **Secondary**!",
+     "who": "stake"
+    },
+    {
+     "id": "quant",
+     "start": 94.833,
+     "end": 109.98,
+     "cap": "**Margin:** **Quantitative** data counts numbers ('74% pay £3.50'); **Qualitative** focus groups explain why ('plasticky packaging'). Paper 1 firms mix free ONS stats with Instagram polls and loyalty data!",
+     "who": "margin"
+    },
+    {
+     "id": "bias",
+     "start": 110.32,
+     "end": 122.117,
+     "cap": "**Kai:** Firms test a random, quota, or stratified **sample** — yet asking **40 Brighton commuters at 8:30 am** causes **sampling bias**, excluding retirees, school runs, and drivers!",
+     "who": "kai"
+    },
+    {
+     "id": "niche",
+     "start": 122.457,
+     "end": 133.828,
+     "cap": "**Break-Even:** **Mass markets** (**Colgate**) bring high volume and scale amid fierce rivalry. **Niche markets** (**vegan climbing shoes**) charge premium prices with less rivalry, yet risk giant rivals!",
+     "who": "chart"
+    },
+    {
+     "id": "seg",
+     "start": 134.168,
+     "end": 145.795,
+     "cap": "**Ms Ng:** **Market segmentation** avoids wasted ads across four bases: **Demographic** (age, family), **Geographic** (region, climate), **Income**, and **Behavioural / Lifestyle** (loyalty, hobbies, eco values).",
+     "who": "ms_ng"
+    },
+    {
+     "id": "pet",
+     "start": 146.135,
+     "end": 160.364,
+     "cap": "**Margin:** Example: **250 dog owners** surveyed. **68%** want grain-free kibble (**170 owners**); **40%** of those pay over £35 (**68 owners** — **27.2%** of the sample)!",
+     "who": "margin"
+    }
+   ]
+  },
+  {
+   "id": "ped",
+   "title": "Market share, dynamics & PED",
+   "short": "Share & PED",
+   "card": true,
+   "start": 161.264,
+   "end": 265.865,
+   "lines": [
+    {
+     "id": "share",
+     "start": 163.064,
+     "end": 178.04,
+     "cap": "**Margin:** **Market Share (%) = Firm's Sales ÷ Total Market × 100**. In a **£240m** UK oat-milk market, **Oatly** sells **£78m** — **32.5%** share, winning shelf power and bulk discounts!",
+     "who": "margin"
+    },
+    {
+     "id": "dyn",
+     "start": 178.38,
+     "end": 190.049,
+     "cap": "**Kai:** Markets are **dynamic** — shifting tastes sank slow adapters like **Kodak** and **Blockbuster**. Trap: if your sales rise **5%** while the market jumps **20%**, your market share **falls**!",
+     "who": "kai"
+    },
+    {
+     "id": "cinema",
+     "start": 190.389,
+     "end": 205.387,
+     "cap": "Price-rise test! **Cinema A** raises captive popcorn **10%**: volume dips **2%**, revenue **jumps**. **Smoothie Stall B** raises price **10%** near four rivals: volume crashes **25%**, revenue **collapses**!",
+     "who": "narr"
+    },
+    {
+     "id": "peddef",
+     "start": 205.727,
+     "end": 221.407,
+     "cap": "**Break-Even:** **Price Elasticity (PED) = %ΔQ ÷ %ΔP**. **Inelastic** (< 1, steep — few substitutes, strong USP) rewards a **price rise**. **Elastic** (> 1, shallow — many substitutes) rewards a **price cut**!",
+     "who": "chart"
+    },
+    {
+     "id": "hook",
+     "start": 221.747,
+     "end": 233.075,
+     "cap": "**Ms Ng:** Memory hook: **Inelastic = IN-step** with price (price up, revenue up); **Elastic = Opposite** (price down, revenue up). Branding makes demand **more inelastic**, widening **Gross Profit Margin**!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "stream",
+     "start": 233.415,
+     "end": 253.447,
+     "cap": "**Margin:** Example: cutting a streaming app **10%** (**£10 to £9**) lifts users **25%** (**100k to 125k**). **PED = −2.5** (elastic!): revenue climbs from **£1,000,000** to **£1,125,000** — up **£125,000**!",
+     "who": "margin"
+    },
+    {
+     "id": "trap",
+     "start": 253.787,
+     "end": 264.965,
+     "cap": "**Break-Even:** Grade-9 alert! Price cuts shrink revenue on **price-inelastic** goods — and on elastic goods, 25,000 extra buyers raise **Total Variable Costs**, so NEVER assume **profit** rises!",
+     "who": "chart"
+    }
+   ]
+  },
+  {
+   "id": "fourps",
+   "title": "4Ps, Boston Matrix & life cycle",
+   "short": "4Ps & Portfolio",
+   "card": true,
+   "start": 265.865,
+   "end": 372.727,
+   "lines": [
+    {
+     "id": "wheel",
+     "start": 267.665,
+     "end": 280.828,
+     "cap": "**Ms Ng:** All **4Ps — Product, Price, Place, Promotion** — must align! Selling a **£9,000 Rolex** via **BOGOF** flyers in **pound-shop bins** wrecks luxury image! **Design Mix** balances **Function, Aesthetics, and Cost**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "plc",
+     "start": 281.168,
+     "end": 293.2,
+     "cap": "**Break-Even:** **Product Life Cycle**: **Development → Intro → Growth → Maturity → Decline**. Launch **Extension Strategies** at Maturity — new flavours or uses, like **Lucozade** pivoting from tonic to sports drink!",
+     "who": "chart"
+    },
+    {
+     "id": "boston",
+     "start": 293.54,
+     "end": 306.191,
+     "cap": "**Margin:** **Boston Matrix** (**Share vs Growth**): **Cash Cows** (high share, low growth) generate net cash to fund **Stars** (heavy spend!) and **Question Marks**, while **Dogs** exit — like **Apple's** iPhone!",
+     "who": "margin"
+    },
+    {
+     "id": "price1",
+     "start": 306.531,
+     "end": 317.837,
+     "cap": "**Kai:** Six pricing strategies! **Cost-Plus** adds markup to unit cost; **Skimming** launches high on patented tech; **Penetration** launches low for mass share, squeezing early GPM.",
+     "who": "kai"
+    },
+    {
+     "id": "price2",
+     "start": 318.177,
+     "end": 328.929,
+     "cap": "**Ms Ng:** Plus **Competitive** (matching rivals), **Promotional** (temporary markdowns), and **Predatory Pricing** (below cost to bankrupt rivals — **illegal** in many jurisdictions! Never confuse with Skimming!).",
+     "who": "ms_ng"
+    },
+    {
+     "id": "cplus",
+     "start": 329.269,
+     "end": 343.115,
+     "cap": "**Margin:** Cost-Plus example: a backpack costs **£18** materials and labour plus **£6** overheads — **£24 unit cost**. Add **45% markup** (**£10.80**) for **£34.80**!",
+     "who": "margin"
+    },
+    {
+     "id": "place",
+     "start": 343.455,
+     "end": 356.447,
+     "cap": "**Stakeholder:** **Place**: **Producer → Wholesaler → Retailer → Consumer** breaks bulk for wide reach, yet middlemen take margin. **Direct E-Commerce** (**Gymshark**) keeps **100% margin** and data, funding delivery!",
+     "who": "stake"
+    },
+    {
+     "id": "promo",
+     "start": 356.787,
+     "end": 371.827,
+     "cap": "**Kai:** **Promotion**: **Above-the-Line (ATL)** paid mass media (TV, billboards — too costly for Paper 1 SMEs!) vs **Below-the-Line (BTL)** targeted offers: BOGOF, vouchers, loyalty cards, PR, and influencers!",
+     "who": "kai"
+    }
+   ]
+  },
+  {
+   "id": "operations",
+   "title": "Job, batch, flow & lean JIT",
+   "short": "Operations & JIT",
+   "card": true,
+   "start": 372.727,
+   "end": 467.152,
+   "lines": [
+    {
+     "id": "jbf",
+     "start": 374.527,
+     "end": 386.431,
+     "cap": "**Break-Even:** **Job** crafts one-offs (wedding cakes, **Morgan** — highest unit cost). **Batch** runs groups then resets (80 croissants, then buns). **Flow** runs 24/7 (**Coca-Cola**, **Tesla** — lowest cost, rigid!).",
+     "who": "chart"
+    },
+    {
+     "id": "caplab",
+     "start": 386.771,
+     "end": 398.12,
+     "cap": "**Ms Ng:** **Capital-intensive** plants use robotics (low unit cost at scale); **labour-intensive** services rely on skilled staff like tailors. Never prescribe Flow lines to an 8-staff Paper 1 shop!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "prod",
+     "start": 398.46,
+     "end": 413.884,
+     "cap": "**Margin:** **Labour Productivity = Output ÷ Workers** — NOT output alone! **Factory A** makes 10,000 shoes with 200 staff (**50 each**); **Factory B** makes 8,000 with 100 (**80 each**) — cutting **labour cost per unit**!",
+     "who": "margin"
+    },
+    {
+     "id": "solar",
+     "start": 414.224,
+     "end": 430.288,
+     "cap": "**Margin:** Example: **40 workers** build **1,400 solar panels** weekly (**35 each**). After **Kaizen** training, **35 workers** build **1,575 panels** (**45 each**) — a **28.57%** productivity jump!",
+     "who": "margin"
+    },
+    {
+     "id": "lean",
+     "start": 430.628,
+     "end": 443.343,
+     "cap": "**Stakeholder:** **Lean production** (**Toyota**) cuts waste of time, defects, and stock. **Kaizen** empowers daily worker suggestions (killed by autocrats!); **Cell production** builds multi-skilled teams.",
+     "who": "stake"
+    },
+    {
+     "id": "jit",
+     "start": 443.683,
+     "end": 453.859,
+     "cap": "**Break-Even:** **Buffer Stock** insures against delays but ties up rent and cash. **Just-in-Time (JIT)** delivers parts **right as needed** — slashing storage costs and freeing working capital!",
+     "who": "chart"
+    },
+    {
+     "id": "jittrap",
+     "start": 454.199,
+     "end": 466.252,
+     "cap": "**Kai:** Beware: pure **JIT** has zero cushion! A **48-hour port strike** stops Coca-Cola's can line — and small deliveries lose **bulk discounts**, so carmakers rebuilt microchip **buffer stocks**.",
+     "who": "kai"
+    }
+   ]
+  },
+  {
+   "id": "scale",
+   "title": "Scale economies & quality (TQM)",
+   "short": "Scale & Quality",
+   "card": true,
+   "start": 467.152,
+   "end": 573.268,
+   "lines": [
+    {
+     "id": "curve",
+     "start": 468.952,
+     "end": 484.099,
+     "cap": "**Break-Even:** Leila's U-curve! Scaling to 20,000 loaves cuts **Average Unit Cost** (**Total Cost ÷ Output**) from **£1.40 to £0.65** (**Economies**); 14 factories push it to **£0.92** (**Diseconomies**). ALWAYS write **average cost per unit**!",
+     "who": "chart"
+    },
+    {
+     "id": "kayak",
+     "start": 484.439,
+     "end": 505.132,
+     "cap": "**Margin:** Kayak proof! At **4,000 units**: **£36k** fixed plus **£45 × 4,000** = **£216k** (**£54 each**). At **12,000**: **£60k** plus **£38 × 12,000** = **£516k** Total Cost — YET unit cost drops **£11** to **£43**!",
+     "who": "margin"
+    },
+    {
+     "id": "intext",
+     "start": 505.472,
+     "end": 520.107,
+     "cap": "**Ms Ng:** Six **Internal Economies** (**Really Fun Monkeys Play Tennis Monthly**): Risk, Financial, Managerial, Purchasing, Technical, Marketing (£2m ad = **£2** vs **£20/unit**). **External** grow in clusters like **Silicon Valley**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "disecon",
+     "start": 520.447,
+     "end": 534.292,
+     "cap": "**Stakeholder:** Past **Minimum Efficient Scale**, **Diseconomies** hit via the **3 C's**: **C**ommunication, **C**oordination, and **C**og alienation! Small Paper 1 shops beat giants via **niche focus, personal service, and quality**.",
+     "who": "stake"
+    },
+    {
+     "id": "qcqa",
+     "start": 534.632,
+     "end": 545.171,
+     "cap": "**Break-Even:** **Quality Control (QC)** checks finished samples **at the end** — after scrap wasted materials. **Quality Assurance (QA)** builds self-checking into **every stage**, preventing waste at source!",
+     "who": "chart"
+    },
+    {
+     "id": "tqm",
+     "start": 545.511,
+     "end": 559.057,
+     "cap": "**Ms Ng:** **Total Quality Management (TQM)** embeds zero defects — like Toyota's **Andon** stop cord — driving **Defect Rate** (**Defective ÷ Total × 100**) to zero! **JIT needs TQM**, plus **staff training**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "ajim",
+     "start": 559.397,
+     "end": 572.368,
+     "cap": "**Ms Ng:** **4BS1** rule: **Outline (2 marks)** reserves 1 mark for **AO2 context**. On **9-mark Justify** and **12-mark Evaluate**, deploy **AJIM**: **A**nswer, **J**ustify, **I**t depends on, **M**ost important factor!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 573.268,
+   "end": 652.247,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 575.068,
+     "end": 580.721,
+     "cap": "**Ms Ng:** Four memory hooks and six Edexcel 4BS1 traps — lock these in to safeguard your grade.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "hooks",
+     "start": 581.061,
+     "end": 594.032,
+     "cap": "**Kai:** **PED:** Inelastic = IN-step, Elastic = Opposite. **Economies:** Really Fun Monkeys Play Tennis Monthly. **Diseconomies:** 3 C's. **Quality:** Control at the End; Assurance All Along!",
+     "who": "kai"
+    },
+    {
+     "id": "t1",
+     "start": 594.372,
+     "end": 602.799,
+     "cap": "**Margin:** Trap 1: writing 'total costs fall' on Economies of Scale! Total costs always rise — ALWAYS write **average cost per unit**!",
+     "who": "margin"
+    },
+    {
+     "id": "t2",
+     "start": 603.139,
+     "end": 612.035,
+     "cap": "**Break-Even:** Trap 2: blurring QC and QA. **QC** catches scrap at the **end**; **QA / TQM** prevents defects at **every stage**!",
+     "who": "chart"
+    },
+    {
+     "id": "t3",
+     "start": 612.375,
+     "end": 622.423,
+     "cap": "**Ms Ng:** Trap 3: saying price cuts always raise revenue or profit. Only if **price elastic** (|PED| > 1) — and extra units raise **Total Variable Costs**!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "t4",
+     "start": 622.763,
+     "end": 631.381,
+     "cap": "**Stakeholder:** Trap 4: calling a **Star** the top net cash generator — that is the **Cash Cow**! And rival websites count as **Secondary**, never Primary!",
+     "who": "stake"
+    },
+    {
+     "id": "t5",
+     "start": 631.721,
+     "end": 640.319,
+     "cap": "**Kai:** Trap 5: confusing **Total Output** with **Labour Productivity** (Output ÷ Workers), or claiming **JIT** wins bulk discounts!",
+     "who": "kai"
+    },
+    {
+     "id": "t6",
+     "start": 640.659,
+     "end": 651.347,
+     "cap": "**Ms Ng:** Trap 6: prescribing Flow lines or £5m ATL TV ads to an 8-person Paper 1 shop, clashing the **4Ps**, or dropping **AO2 context** and **AJIM**!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 652.247,
+   "end": 791.752,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 654.047,
+     "end": 661.065,
+     "cap": "**Kai:** Five rapid Edexcel 4BS1 questions! Say each answer out loud before the timer ring closes.",
+     "who": "kai"
+    },
+    {
+     "id": "q1",
+     "start": 661.405,
+     "end": 673.565,
+     "cap": "**Margin:** Question 1: A bakery raises sourdough price **20%** and quantity demanded falls **8%**. What is **|PED|**, and does Total Revenue rise or fall?",
+     "who": "margin"
+    },
+    {
+     "id": "a1",
+     "start": 677.905,
+     "end": 687.719,
+     "cap": "**Margin:** **0.4** (8% ÷ 20% = 0.4, under 1, **price inelastic**) — raising price makes **Total Revenue rise**!",
+     "who": "margin"
+    },
+    {
+     "id": "q2",
+     "start": 688.059,
+     "end": 695.845,
+     "cap": "**Stakeholder:** Question 2: Which **Boston Matrix** quadrant has high share in a low-growth market and generates the biggest **net cash surplus**?",
+     "who": "stake"
+    },
+    {
+     "id": "a2",
+     "start": 700.185,
+     "end": 705.391,
+     "cap": "**Stakeholder:** A **Cash Cow**! Its surplus cash funds rising **Stars** and R&D **Question Marks**.",
+     "who": "stake"
+    },
+    {
+     "id": "q3",
+     "start": 705.731,
+     "end": 714.989,
+     "cap": "**Margin:** Question 3: A desk lamp has a **£16** total unit cost with a **35% cost-plus markup**. What is its selling price?",
+     "who": "margin"
+    },
+    {
+     "id": "a3",
+     "start": 719.329,
+     "end": 727.927,
+     "cap": "**Kai:** **£21.60**! Thirty-five per cent of £16 is **£5.60**; add £5.60 to £16 for **£21.60**!",
+     "who": "kai"
+    },
+    {
+     "id": "q4",
+     "start": 728.267,
+     "end": 734.517,
+     "cap": "**Break-Even:** Question 4: **25 technicians** build **300 bicycles** a month. What is monthly **labour productivity**?",
+     "who": "chart"
+    },
+    {
+     "id": "a4",
+     "start": 738.857,
+     "end": 744.724,
+     "cap": "**Break-Even:** **12 bicycles per worker**! Divide total output (**300**) by workers (**25**) — never stop at total output!",
+     "who": "chart"
+    },
+    {
+     "id": "q5",
+     "start": 745.064,
+     "end": 752.04,
+     "cap": "**Ms Ng:** Question 5: What exact cost falls under **Economies of Scale**, and how does **Quality Assurance** differ from **Quality Control**?",
+     "who": "ms_ng"
+    },
+    {
+     "id": "a5",
+     "start": 756.38,
+     "end": 763.612,
+     "cap": "**Ms Ng:** **Average unit cost** falls! And **Quality Assurance** prevents defects at **every stage**, while **Quality Control** catches faults at the **end**.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "outro",
+     "start": 763.952,
+     "end": 770.117,
+     "cap": "**Ms Ng:** Sharp work! Now open **Practise** for the Quick check, drills, and AI-marked Edexcel 4BS1 questions.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting1",
+     "start": 770.457,
+     "end": 779.119,
+     "cap": "**Ms Ng:** Your revised pitch is approved, Kai! A **market-orientated** niche rain-sleeve, tested locally, **Batch-produced** with **Quality Assurance** and direct e-commerce!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting2",
+     "start": 779.459,
+     "end": 790.552,
+     "cap": "**Kai:** Awesome! Now I am shutting the storeroom for pure **JIT** in monsoon season — plus £2 pound-shop **BOGOF** coupons! …Why is Ms Ng grabbing the red stamp?",
+     "who": "kai"
+    }
+   ]
+  }
+ ],
+ "total": 791.752
+}

@@ -1,0 +1,521 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Too SPICED to Handle",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 50.904,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 5.912,
+     "cap": "Room B4, Singapore. Five weeks before Edexcel 4BS1 IGCSE Business.",
+     "who": "narr"
+    },
+    {
+     "id": "kai1",
+     "start": 6.252,
+     "end": 15.767,
+     "cap": "**Kai:** Easy nine-marker, Ms Ng! Cornwall Cider Ltd ships to France, so it is a **Multinational**. A **strong pound** makes exports cheaper, and **quotas** raise tax!",
+     "who": "kai"
+    },
+    {
+     "id": "ng1",
+     "start": 16.107,
+     "end": 22.72,
+     "cap": "**Ms Ng:** Three textbook blunders in one breath, Kai — and zero **AO2 context**, meaning zero case-study application.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "margin1",
+     "start": 23.06,
+     "end": 30.697,
+     "cap": "**Margin:** No firm lives in a bubble! Exchange rates, interest rates, and taxes can double or wipe out profit overnight.",
+     "who": "margin"
+    },
+    {
+     "id": "stake1",
+     "start": 31.037,
+     "end": 38.675,
+     "cap": "**Stakeholder:** As a shopper, cheap imports win! Switching to local owner, giant foreign plants crush me — and as an activist, boycott!",
+     "who": "stake"
+    },
+    {
+     "id": "chart1",
+     "start": 39.015,
+     "end": 45.393,
+     "cap": "**Break-Even:** And before Kai signs a £96,000 city lease, let's guard his fixed costs and break-even output!",
+     "who": "chart"
+    },
+    {
+     "id": "title",
+     "start": 45.733,
+     "end": 49.104,
+     "cap": "**MARGIN CALLERS** — Episode 2: Too SPICED to Handle.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Business location decisions",
+   "short": "Location",
+   "card": true,
+   "start": 50.904,
+   "end": 146.993,
+   "lines": [
+    {
+     "id": "tri",
+     "start": 52.704,
+     "end": 65.803,
+     "cap": "**Ms Ng:** Location depends on **activity**. A luxury **hairdresser** pays **£75,000** high-street rent for walk-in **footfall**; a **steelworks** sits **40 miles out** by a port because it is **bulk-reducing** — heavier inputs than finished steel.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "foot",
+     "start": 66.143,
+     "end": 75.167,
+     "cap": "**Kai:** While a rural Welsh graphic-design barn is **footloose** — untied to raw materials or passing shoppers, needing only **fibre broadband** and low rent!",
+     "who": "kai"
+    },
+    {
+     "id": "radar",
+     "start": 75.507,
+     "end": 86.664,
+     "cap": "**Break-Even:** Weigh seven drivers: **market**, **raw materials**, **labour skills** (Cambridge or Singapore research versus lower-wage assembly), **land rent**, **transport and broadband**, **competitors**, and **government grants**.",
+     "who": "chart"
+    },
+    {
+     "id": "cluster",
+     "start": 87.004,
+     "end": 101.852,
+     "cap": "**Stakeholder:** Luxury watch shops use **clustering** — sitting side by side so comparison shopping draws crowds! And **regional grants** lure **Foreign Direct Investment (FDI)** — foreign firms building plants locally — if worker skills match.",
+     "who": "stake"
+    },
+    {
+     "id": "loom1",
+     "start": 102.192,
+     "end": 119.685,
+     "cap": "**Margin:** **Loom & Thread Ltd**: **£900 − £500 = £400** contribution/sofa. **Site City** sells **400 sofas** (**£160k**) minus **£176k** fixed (**£96k** rent + **£80k** wages): a **£16,000 loss**!",
+     "who": "margin"
+    },
+    {
+     "id": "loom2",
+     "start": 120.025,
+     "end": 135.215,
+     "cap": "**Break-Even:** **Site Retail Park** sells **370 sofas** (**£148k**) minus **£136k** fixed (**£42k** rent + **£14k** vans + **£80k** wages): **£12,000 profit** — **£28,000 better** despite **30 fewer sales**!",
+     "who": "chart"
+    },
+    {
+     "id": "ctx",
+     "start": 135.555,
+     "end": 146.093,
+     "cap": "**Ms Ng:** Drop generic lists! A Paper 1 café needs footfall; a Paper 2 warehouse needs motorway hubs. Weigh **fixed costs** against **revenue**, and cite **delivery** in **AJIM**!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "title": "Globalisation & multinationals",
+   "short": "Global & MNCs",
+   "card": true,
+   "start": 146.993,
+   "end": 256.885,
+   "lines": [
+    {
+     "id": "def",
+     "start": 148.793,
+     "end": 164.516,
+     "cap": "**Ms Ng:** **Globalisation** is growing global economic integration via trade, capital, tech, and migration. An **MNC** (**Multinational Corporation**) operates in **more than one country**. Cornwall Cider exports from one UK orchard — an **exporter**, NOT an MNC!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "drivers",
+     "start": 164.856,
+     "end": 180.067,
+     "cap": "**Kai:** Four drivers built it: **containerisation and air freight** cutting shipping costs; **cloud tech**; **WTO tariff cuts** and blocs (**EU, ASEAN, USMCA**); plus rising middle-class markets in Asia and Latin America!",
+     "who": "kai"
+    },
+    {
+     "id": "why",
+     "start": 180.407,
+     "end": 191.329,
+     "cap": "**Break-Even:** Firms become multinationals for lower costs, growth, risk spreading, and **bypassing tariffs** — like **Nissan Sunderland**, **Toyota Burnaston**, and **Apple and Foxconn** in **Vietnam and India**!",
+     "who": "chart"
+    },
+    {
+     "id": "scale",
+     "start": 191.669,
+     "end": 207.563,
+     "cap": "**Stakeholder:** A US giant opens a **3,500-worker** Vietnamese shoe plant paying **18% above** local wages. **Host gains:** jobs and a local **multiplier effect**, **skills transfer**, **taxes and roads**, plus **export earnings**!",
+     "who": "stake"
+    },
+    {
+     "id": "risks",
+     "start": 207.903,
+     "end": 223.881,
+     "cap": "**Stakeholder:** Now **host risks!** Huge **economies of scale** (lower unit costs) squeeze local workshops out. Weak laws risk **pollution or abuse**, **transfer pricing** avoids tax, plants make **footloose exits**, and **profit repatriation** sends profits home!",
+     "who": "stake"
+    },
+    {
+     "id": "auto",
+     "start": 224.221,
+     "end": 245.725,
+     "cap": "**Margin:** **GlobalAuto Plc** in Country H: **$120m** revenue minus **$84m** costs leaves **$36m** profit. After **15% tax** (**$5.4m**), **$30.6m** remains; **80%** repatriated sends **$24.48m** abroad, keeping **$6.12m**!",
+     "who": "margin"
+    },
+    {
+     "id": "bargain",
+     "start": 246.065,
+     "end": 255.985,
+     "cap": "**Ms Ng:** Top Paper 2 **AJIM** move: host governments attach **bargaining conditions** — local sourcing, training quotas, and emissions rules — before granting tax holidays!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "exchange",
+   "title": "Trade, protectionism & exchange rates",
+   "short": "SPICED & trade",
+   "card": true,
+   "start": 256.885,
+   "end": 359.952,
+   "lines": [
+    {
+     "id": "trade",
+     "start": 258.685,
+     "end": 272.829,
+     "cap": "**Ms Ng:** **Exports** bring money in; **imports** send money out. A **tariff** is an import tax — **20%** lifts a **£10,000** machine to **£12,000** and raises **tax revenue**. A **quota** is a physical volume cap raising **zero** tax!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "conv",
+     "start": 273.169,
+     "end": 290.428,
+     "cap": "**Kai:** An **exchange rate** prices one currency in another, like **£1 = $1.25**. **£ → $**: **multiply** (**£200 × 1.25 = $250**). **$ → £**: **divide** — so **$300** at **£1 = $1.20** is **300 ÷ 1.20 = £250**!",
+     "who": "kai"
+    },
+    {
+     "id": "seesaw",
+     "start": 290.768,
+     "end": 307.024,
+     "cap": "**Break-Even:** Write **SPICED** and **WPIDEC** first! **Appreciation** (stronger pound) is **SPICED**: **Strong Pound, Imports Cheaper, Exports Dearer**. **Depreciation** is **WPIDEC**: **Weak Pound, Imports Dearer, Exports Cheaper** — lifting Edinburgh hotel tourism too!",
+     "who": "chart"
+    },
+    {
+     "id": "wool",
+     "start": 307.364,
+     "end": 323.641,
+     "cap": "**Stakeholder:** **Cotswold Wool Ltd** as **£1** rises **$1.20 to $1.50**: **$15** Chicago zips drop from **£12.50** to **£10.00** (**£2.50 cheaper**), while an **£80** UK jumper jumps from **$96** to **$120** (**$24 dearer**)!",
+     "who": "stake"
+    },
+    {
+     "id": "brit",
+     "start": 323.981,
+     "end": 344.483,
+     "cap": "**Margin:** **BritAudio Ltd** as **£1** rises **$1.20→$1.50** & **€1.15→€1.30**: **$60** cones + **10% tariff** drop **£55 → £44** (**£11 saved**), while **£400** amps climb **€460 → €520** (**€60 dearer**)!",
+     "who": "margin"
+    },
+    {
+     "id": "ped",
+     "start": 344.823,
+     "end": 359.052,
+     "cap": "**Ms Ng:** Grade-9 insight: firms that **import inputs AND export goods** get a partial offset! And check **PED** (**Price Elasticity of Demand**): **price-inelastic** patented medical or luxury exports resist SPICED because buyers lack substitutes!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "policy",
+   "title": "Government policy & interest rates",
+   "short": "Tax & rates",
+   "card": true,
+   "start": 359.952,
+   "end": 472.383,
+   "lines": [
+    {
+     "id": "macro",
+     "start": 361.752,
+     "end": 374.467,
+     "cap": "**Ms Ng:** Governments target **growth**, **low unemployment**, **low inflation**, and a **healthy balance of payments** via **fiscal policy** (taxes and spending) and **monetary policy** (central-bank **interest rates** — borrowing cost and saving reward).",
+     "who": "ms_ng"
+    },
+    {
+     "id": "fiscal",
+     "start": 374.807,
+     "end": 393.495,
+     "cap": "**Margin:** **Direct taxes** hit incomes and profits: **income tax** cuts **disposable income** (pay after tax); **corporation tax** cuts **retained profit** for R&D or dividends. **Indirect taxes** (**VAT, GST, excise**) raise checkout prices, hitting elastic goods hardest!",
+     "who": "margin"
+    },
+    {
+     "id": "spend",
+     "start": 393.835,
+     "end": 404.224,
+     "cap": "**Kai:** Meanwhile, **public spending** and **subsidies** on roads, rail, schools, green grants, and R&D tax credits fund supplier contracts, speed logistics, and train workers!",
+     "who": "kai"
+    },
+    {
+     "id": "ripple",
+     "start": 404.564,
+     "end": 421.012,
+     "cap": "**Break-Even:** A base-rate hike from **2% to 5.5%** raises variable loan costs, pausing factory investment if expected **ROCE** (Return on Capital Employed) lags behind — while costlier mortgages crash **£35k SUV** sales **22%**!",
+     "who": "chart"
+    },
+    {
+     "id": "ripple2",
+     "start": 421.352,
+     "end": 436.435,
+     "cap": "**Stakeholder:** Higher rates also draw foreign hot money, triggering **SPICED** for exporters! Yet squeezed families trade down, lifting budget **own-label pasta** **14%** — how **Aldi and Lidl** gained share in 2022–2024!",
+     "who": "stake"
+    },
+    {
+     "id": "crest",
+     "start": 436.775,
+     "end": 461.031,
+     "cap": "**Margin:** **Crestline Homes**: **£1.5m** variable loan, **£320k** operating profit. At **4%** (**£60k**) + **20% tax**, net profit is **£208,000**. At **7%** (**£105k**) + **25% tax**, it drops to **£161,250** — **£46,750 lower**!",
+     "who": "margin"
+    },
+    {
+     "id": "gear",
+     "start": 461.371,
+     "end": 471.483,
+     "cap": "**Ms Ng:** Higher rates do NOT hit every firm equally! Check **gearing** (debt reliance — debt-free firms pay **£0** interest!), **fixed versus variable loans**, and credit-funded demand!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "pestle",
+   "title": "PESTLE, ethics & pressure groups",
+   "short": "PESTLE & ethics",
+   "card": true,
+   "start": 472.383,
+   "end": 570.287,
+   "lines": [
+    {
+     "id": "radar",
+     "start": 474.183,
+     "end": 491.121,
+     "cap": "**Kai:** Scan external shocks with **PESTLE**: **P**olitical trade and subsidies; **E**conomic rates and inflation; **S**ocial ageing and vegan trends; **T**echnological AI, e-commerce, and **EPOS** inventory systems (shorter life cycles); **L**egal rules; **E**nvironmental net-zero and plastic taxes!",
+     "who": "kai"
+    },
+    {
+     "id": "law",
+     "start": 491.461,
+     "end": 503.685,
+     "cap": "**Ms Ng:** **Consumer protection laws** ensure safe goods, honest claims, and refunds — raising short-run testing costs while building trust. **Competition law** bans price-fixing **cartels** (rival collusion) and monopoly abuse.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "choclux",
+     "start": 504.025,
+     "end": 522.436,
+     "cap": "**Stakeholder:** **Law** is only the floor; **business ethics** goes voluntarily beyond it! **ChocLux Plc** broke zero labour laws, yet a **pressure group** (activist non-profit) posted rainforest drone video: in **72 hours**, **3 supermarkets delisted** it and shares fell **18%**!",
+     "who": "stake"
+    },
+    {
+     "id": "tactics",
+     "start": 522.776,
+     "end": 536.728,
+     "cap": "**Stakeholder:** Pressure groups like Greenpeace use **consumer boycotts**, **direct-action protests** at stores or AGMs, and **lobbying** for stricter laws. Avoid **greenwashing** — faking eco-claims brings fines and backlash!",
+     "who": "stake"
+    },
+    {
+     "id": "bean",
+     "start": 537.068,
+     "end": 559.575,
+     "cap": "**Margin:** Ethics can lift profit! **BeanPure Ltd** earned **50,000 × £4.80** (**£8 − £3.20**) = **£240k/mo**. Fairtrade adds **£0.80** cost (**£4**), lifts price to **£9** (**£5** contrib) and volume **+10%** (**55,000**) = **£275k** (**+£35k/mo**), like **Tony's Chocolonely**!",
+     "who": "margin"
+    },
+    {
+     "id": "eval",
+     "start": 559.915,
+     "end": 569.387,
+     "cap": "**Ms Ng:** Evaluate boycotts with nuance: they hit **visible consumer brands with close substitutes** (coffee, fashion, supermarkets) far harder than obscure **B2B** monopolies!",
+     "who": "ms_ng"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 570.287,
+   "end": 647.537,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 572.087,
+     "end": 575.991,
+     "cap": "**Ms Ng:** Four memory hooks and six Edexcel 4BS1 traps — lock them in.",
+     "who": "ms_ng"
+    },
+    {
+     "id": "hooks",
+     "start": 576.331,
+     "end": 592.373,
+     "cap": "**Kai:** **SPICED** (Strong Pound, Imports Cheaper, Exports Dearer), **WPIDEC** (Weak Pound, Imports Dearer, Exports Cheaper), **PESTLE** (Political, Economic, Social, Tech, Legal, Environmental), and **AJIM** (Answer, Justify, It depends, Most important)!",
+     "who": "kai"
+    },
+    {
+     "id": "t1",
+     "start": 592.713,
+     "end": 605.876,
+     "cap": "**Margin:** Trap 1: multiplying instead of dividing on **Foreign to Home** — at **£1 = $1.20**, **$300 ÷ 1.20 = £250**!",
+     "who": "margin"
+    },
+    {
+     "id": "t2",
+     "start": 606.216,
+     "end": 614.877,
+     "cap": "**Break-Even:** Trap 2: reversing **SPICED** and **WPIDEC**, or missing **two-way trade** when a firm both imports inputs and exports output.",
+     "who": "chart"
+    },
+    {
+     "id": "t3",
+     "start": 615.217,
+     "end": 621.041,
+     "cap": "**Ms Ng:** Trap 3: calling an exporter an **MNC**, or saying a **quota** raises tax — only a **tariff** does!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "t4",
+     "start": 621.381,
+     "end": 630.619,
+     "cap": "**Margin:** Trap 4: mixing taxes — **income tax** cuts disposable income; **corporation tax** is a **direct tax** on profit, NOT VAT!",
+     "who": "margin"
+    },
+    {
+     "id": "t5",
+     "start": 630.959,
+     "end": 638.041,
+     "cap": "**Break-Even:** Trap 5: saying higher **interest rates** hit all firms equally — check **gearing**, **fixed vs variable loans**, and **discounters**!",
+     "who": "chart"
+    },
+    {
+     "id": "t6",
+     "start": 638.381,
+     "end": 646.637,
+     "cap": "**Stakeholder:** Trap 6: generic location lists without **AO2 context**, or assuming **boycotts** work without visible brands and substitutes!",
+     "who": "stake"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 647.537,
+   "end": 772.216,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 649.337,
+     "end": 655.289,
+     "cap": "**Kai:** Five rapid Edexcel 4BS1 questions! Say each answer before the timer closes.",
+     "who": "kai"
+    },
+    {
+     "id": "q1",
+     "start": 655.629,
+     "end": 662.733,
+     "cap": "**Break-Even:** Question 1: What term names a business — like a rural design studio — NOT tied to raw materials or high-street footfall?",
+     "who": "chart"
+    },
+    {
+     "id": "a1",
+     "start": 667.073,
+     "end": 671.212,
+     "cap": "**Break-Even:** A **footloose business** — free to pick the best broadband, skills, and low rent!",
+     "who": "chart"
+    },
+    {
+     "id": "q2",
+     "start": 671.552,
+     "end": 676.053,
+     "cap": "**Ms Ng:** Question 2: How do an import **tariff** and a **quota** differ on government tax revenue?",
+     "who": "ms_ng"
+    },
+    {
+     "id": "a2",
+     "start": 680.393,
+     "end": 686.303,
+     "cap": "**Ms Ng:** A **tariff** is a customs tax raising **tax revenue**; a **quota** is a volume cap raising **zero** tax!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "q3",
+     "start": 686.643,
+     "end": 698.931,
+     "cap": "**Margin:** Question 3: At **£1 = $1.25**, what does a **$500** US invoice cost in pounds — and if the pound **appreciates**, does that pound cost rise or fall?",
+     "who": "margin"
+    },
+    {
+     "id": "a3",
+     "start": 703.271,
+     "end": 713.98,
+     "cap": "**Margin:** Divide **$500 ÷ 1.25 = £400**! If the pound appreciates (**SPICED**), imports get **cheaper**, so the pound cost **falls**!",
+     "who": "margin"
+    },
+    {
+     "id": "q4",
+     "start": 714.32,
+     "end": 721.168,
+     "cap": "**Stakeholder:** Question 4: Name the **direct tax** on company profits, and explain why **Aldi** can gain when interest rates rise.",
+     "who": "stake"
+    },
+    {
+     "id": "a4",
+     "start": 725.508,
+     "end": 733.465,
+     "cap": "**Stakeholder:** **Corporation tax**! Higher rates lift mortgages, squeezing disposable income so families trade down to budget discounters!",
+     "who": "stake"
+    },
+    {
+     "id": "q5",
+     "start": 733.805,
+     "end": 739.907,
+     "cap": "**Ms Ng:** Question 5: What term means faking eco-claims — and why can boycotts hurt a firm breaking zero laws?",
+     "who": "ms_ng"
+    },
+    {
+     "id": "a5",
+     "start": 744.247,
+     "end": 752.439,
+     "cap": "**Kai:** **Greenwashing**! Law is only the floor — viral boycotts and delistings punish ethical failures via lost sales and share drops!",
+     "who": "kai"
+    },
+    {
+     "id": "outro",
+     "start": 752.779,
+     "end": 759.029,
+     "cap": "**Ms Ng:** Sharp work. Now open **Practise** for the Quick check, drills, and AI-marked Edexcel 4BS1 questions!",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting1",
+     "start": 759.369,
+     "end": 764.297,
+     "cap": "**Ms Ng:** Full marks, Kai. Quick check — is Cornwall Cider Ltd STILL a Multinational?",
+     "who": "ms_ng"
+    },
+    {
+     "id": "sting2",
+     "start": 764.637,
+     "end": 771.016,
+     "cap": "**Kai:** Strictly an **exporter** — unless I open a French press to dodge tariffs, keep gearing low, and never get **SPICED**!",
+     "who": "kai"
+    }
+   ]
+  }
+ ],
+ "total": 772.216
+}
